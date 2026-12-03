@@ -1,1 +1,269 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>The Journal | The Expat Edits</title>
+
+<meta name="description" content="The Journal by The Expat Edits — travel stories, places, hotels and observations from life abroad.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style-new.css">
+<link rel="stylesheet" href="style-notes.css">
+
+<style>
+    /* JOURNAL LANDING PAGE */
+
+    .mobile-menu {
+        display: none;
+    }
+
+    @media (max-width: 768px) {
+        .mobile-menu {
+            position: absolute;
+            top: 100%;
+            left: 0;
+            width: 100%;
+            display: none;
+            padding: 22px 24px 28px;
+            background: #171717;
+            border-top: 1px solid rgba(255,255,255,0.08);
+            box-sizing: border-box;
+            z-index: 999;
+        }
+
+        .mobile-menu.open {
+            display: block;
+        }
+
+        .mobile-menu a {
+            display: block;
+            padding: 13px 0;
+            text-decoration: none;
+            font-family: "Inter", sans-serif;
+            font-size: 13px;
+            font-weight: 500;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+        }
+    }
+
+    .journal-landing {
+        min-height: 55vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        padding: 90px 24px 110px;
+        box-sizing: border-box;
+    }
+
+    .journal-landing-inner {
+        max-width: 760px;
+        margin: 0 auto;
+    }
+
+    .journal-landing .journal-eyebrow {
+        font-family: "Inter", sans-serif;
+        font-size: 10px;
+        font-weight: 500;
+        letter-spacing: 0.22em;
+        text-transform: uppercase;
+        color: #c5a04a;
+        margin-bottom: 20px;
+    }
+
+    .journal-landing h1 {
+        font-family: "Cormorant Garamond", serif;
+        font-size: clamp(48px, 8vw, 76px);
+        font-weight: 400;
+        line-height: 1;
+        margin: 0 0 24px;
+    }
+
+    .journal-landing .journal-intro {
+        font-family: "Inter", sans-serif;
+        font-size: 13px;
+        font-weight: 300;
+        line-height: 1.9;
+        letter-spacing: 0.025em;
+        max-width: 540px;
+        margin: 0 auto;
+        opacity: 0.75;
+    }
+
+    .journal-landing .journal-accent {
+        width: 42px;
+        height: 1px;
+        background: #c5a04a;
+        margin: 32px auto 0;
+    }
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="site-header">
+<div class="site-header-inner">
+
+    <a href="index.html" class="site-logo">
+        THE EXPAT EDITS
+    </a>
+
+    <!-- DESKTOP NAVIGATION -->
+    <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="editions.html">Editions</a>
+        <a href="journal.html">Journal</a>
+        <a href="partners.html">Partners</a>
+    </nav>
+
+    <!-- MOBILE MENU BUTTON -->
+    <button
+        class="menu-toggle"
+        type="button"
+        aria-label="Open navigation"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+    >
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+    <!-- MOBILE NAVIGATION -->
+    <nav
+        id="mobile-menu"
+        class="mobile-menu"
+        aria-label="Mobile navigation"
+    >
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="editions.html">Editions</a>
+        <a href="journal.html">Journal</a>
+        <a href="partners.html">Partners</a>
+    </nav>
+
+</div>
+</header>
+
+<!-- JOURNAL INTRODUCTION -->
+<main>
+<section class="journal-landing">
+    <div class="journal-landing-inner">
+
+        <p class="journal-eyebrow">
+            THE EXPAT EDITS
+        </p>
+
+        <h1>
+            The Journal
+        </h1>
+
+        <p class="journal-intro">
+            Stories, places and observations from a life spent
+            travelling. A collection of experiences, ideas and
+            moments that stay with us long after the journey ends.
+        </p>
+
+        <div class="journal-accent"></div>
+
+    </div>
+</section>
+</main>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+<div class="site-footer-inner">
+
+    <div class="footer-logo">
+        THE EXPAT EDITS
+    </div>
+
+    <p class="footer-description">
+        Travel, places &amp; observations from life abroad.
+    </p>
+
+    <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="editions.html">Editions</a>
+        <a href="journal.html">Journal</a>
+        <a href="partners.html">Partners</a>
+    </nav>
+
+    <a
+        href="https://www.instagram.com/theexpatedits/"
+        class="footer-social"
+        target="_blank"
+        rel="noopener noreferrer"
+    >
+        Instagram
+    </a>
+
+    <p class="footer-copyright">
+        © The Expat Edits
+    </p>
+
+</div>
+</footer>
+
+<!-- MOBILE MENU SCRIPT -->
+<script>
+    const menuToggle = document.querySelector(".menu-toggle");
+    const mobileMenu = document.querySelector("#mobile-menu");
+
+    if (menuToggle && mobileMenu) {
+
+        menuToggle.addEventListener("click", function () {
+
+            const isOpen = mobileMenu.classList.toggle("open");
+
+            menuToggle.setAttribute(
+                "aria-expanded",
+                isOpen
+            );
+
+            menuToggle.setAttribute(
+                "aria-label",
+                isOpen
+                    ? "Close navigation"
+                    : "Open navigation"
+            );
+
+        });
+
+        mobileMenu.querySelectorAll("a").forEach(function (link) {
+
+            link.addEventListener("click", function () {
+
+                mobileMenu.classList.remove("open");
+
+                menuToggle.setAttribute(
+                    "aria-expanded",
+                    "false"
+                );
+
+                menuToggle.setAttribute(
+                    "aria-label",
+                    "Open navigation"
+                );
+
+            });
+
+        });
+
+    }
+</script>
+
+</body>
+</html>
+

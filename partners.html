@@ -1,5 +1,1336 @@
 
 <!DOCTYPE html>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Hotels &amp; Experiences — The Expat Edits</title>
+
+    <meta name="description" content="A considered collection of hotels, boats and experiences from The Expat Edits, featuring places experienced across Asia and beyond.">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="The Expat Edits">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Hotels &amp; Experiences — The Expat Edits">
+    <meta property="og:description" content="Places we've stayed, sailed and experienced. Discover the hotels and experiences behind The Expat Edits.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style-new.css">
+
+
+    <style>
+
+        /* =====================================================
+           THE EXPAT EDITS
+           PARTNERS / HOTELS & EXPERIENCES
+        ====================================================== */
+
+        .partners-page {
+            padding-top: 120px;
+            padding-bottom: 70px;
+        }
+
+        .partners-intro {
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 65px 24px 55px;
+            text-align: center;
+        }
+
+        .partners-kicker {
+            margin-bottom: 14px;
+            font-size: 12px;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            opacity: 0.65;
+        }
+
+        .partners-title {
+            margin: 0 0 20px;
+            font-family: "Cormorant Garamond", serif;
+            font-size: clamp(48px, 7vw, 76px);
+            font-weight: 400;
+            line-height: 1;
+        }
+
+        .partners-intro p {
+            max-width: 650px;
+            margin: 0 auto;
+            font-size: 15px;
+            line-height: 1.75;
+            opacity: 0.78;
+        }
+
+        .partners-rule {
+            width: 100%;
+            height: 2px;
+            background: #d6b43c;
+            margin: 0 auto 55px;
+        }
+
+        .partners-region {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        .region-heading {
+            margin: 0 0 35px;
+            font-family: "Cormorant Garamond", serif;
+            font-size: clamp(46px, 6vw, 64px);
+            font-weight: 400;
+            line-height: 1;
+        }
+
+        .region-heading::after {
+            content: "";
+            display: block;
+            width: 42px;
+            height: 2px;
+            background: #d6b43c;
+            margin-top: 16px;
+        }
+
+        .partners-subheading {
+            margin: 0 0 18px;
+            font-family: "Cormorant Garamond", serif;
+            font-size: 30px;
+            font-weight: 400;
+            line-height: 1.1;
+        }
+
+        /* FEATURE IMAGES */
+
+        .partner-images {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 14px;
+            margin: 0 0 28px;
+            align-items: start;
+        }
+
+        .partner-images img {
+            display: block;
+            width: 100%;
+            height: auto;
+            object-fit: contain;
+        }
+
+        /* COUNTRY LIST */
+
+        .partner-country {
+            padding: 0 0 28px;
+            margin-bottom: 30px;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.10);
+        }
+
+        .partner-country:last-child {
+            margin-bottom: 0;
+        }
+
+        .partner-country h2 {
+            margin: 0 0 10px;
+            font-family: "Cormorant Garamond", serif;
+            font-size: 30px;
+            font-weight: 400;
+            line-height: 1.1;
+        }
+
+        /* PROPERTY ROWS */
+
+        .partner-property {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 30px;
+            padding: 9px 0;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+        }
+
+        .partner-property:last-child {
+            border-bottom: none;
+        }
+
+        .partner-property-name {
+            font-family: "Cormorant Garamond", serif;
+            font-size: 21px;
+            line-height: 1.3;
+        }
+
+        .partner-property-location {
+            font-size: 10px;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            opacity: 0.55;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .partner-property a {
+            color: inherit;
+            text-decoration: none;
+            transition: opacity 0.2s ease;
+        }
+
+        .partner-property a:hover {
+            opacity: 0.5;
+        }
+
+        .partner-property a::after {
+            content: "  →";
+            font-family: "Inter", sans-serif;
+            font-size: 11px;
+            opacity: 0.45;
+        }
+
+        /* =====================================================
+           JAVA HOTEL PROFILES
+        ====================================================== */
+
+        .java-hotel-profiles {
+            margin-top: 42px;
+            padding-top: 42px;
+            border-top: 1px solid rgba(0, 0, 0, 0.12);
+        }
+
+        .java-profiles-intro {
+            max-width: 680px;
+            margin-bottom: 34px;
+            font-size: 14px;
+            line-height: 1.8;
+            opacity: 0.72;
+        }
+
+        .java-hotel-profile {
+            padding: 30px 0 34px;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.10);
+            scroll-margin-top: 110px;
+        }
+
+        .java-hotel-profile:last-child {
+            border-bottom: none;
+        }
+
+        .java-hotel-profile h3 {
+            margin: 0 0 5px;
+            font-family: "Cormorant Garamond", serif;
+            font-size: 34px;
+            font-weight: 400;
+            line-height: 1.1;
+        }
+
+        .java-hotel-location {
+            margin-bottom: 18px;
+            font-size: 10px;
+            letter-spacing: 0.13em;
+            text-transform: uppercase;
+            opacity: 0.55;
+        }
+
+        .java-hotel-profile p {
+            max-width: 720px;
+            margin: 0 0 14px;
+            font-size: 14px;
+            line-height: 1.85;
+            opacity: 0.78;
+        }
+
+        .java-hotel-profile p:last-of-type {
+            margin-bottom: 18px;
+        }
+
+        .java-hotel-link {
+            display: inline-block;
+            margin-right: 22px;
+            padding-bottom: 4px;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.35);
+            color: inherit;
+            text-decoration: none;
+            font-size: 10px;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            transition: opacity 0.2s ease;
+        }
+
+        .java-hotel-link:hover {
+            opacity: 0.5;
+        }
+
+        /* BOATS & EXPERIENCES */
+
+        .partners-boats {
+            margin-top: 58px;
+            padding-top: 48px;
+            border-top: 1px solid rgba(0, 0, 0, 0.12);
+        }
+
+        .partners-boats .partner-images {
+            margin-bottom: 22px;
+        }
+
+        /* FUTURE REGION */
+
+        .partners-future {
+            max-width: 900px;
+            margin: 65px auto 0;
+            padding: 48px 24px 0;
+            border-top: 1px solid rgba(0, 0, 0, 0.12);
+        }
+
+        .partners-future p {
+            max-width: 560px;
+            margin: 0;
+            font-size: 14px;
+            line-height: 1.75;
+            opacity: 0.65;
+        }
+
+        /* WORK WITH US */
+
+        .partners-work {
+            max-width: 760px;
+            margin: 10px auto 0;
+            padding: 75px 24px 10px;
+            text-align: center;
+        }
+
+        .partners-work h2 {
+            margin: 0 0 18px;
+            font-family: "Cormorant Garamond", serif;
+            font-size: clamp(38px, 5vw, 54px);
+            font-weight: 400;
+        }
+
+        .partners-work p {
+            max-width: 620px;
+            margin: 0 auto 25px;
+            font-size: 15px;
+            line-height: 1.8;
+            opacity: 0.78;
+        }
+
+        .partners-contact {
+            display: inline-block;
+            margin-top: 5px;
+            padding-bottom: 5px;
+            border-bottom: 1px solid currentColor;
+            color: inherit;
+            text-decoration: none;
+            font-size: 12px;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+        }
+
+        .partners-contact:hover {
+            opacity: 0.55;
+        }
+
+        /* MOBILE NAVIGATION */
+
+        .mobile-nav {
+            display: none;
+        }
+
+        .mobile-nav.is-open {
+            display: flex;
+            flex-direction: column;
+            gap: 0;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            padding: 12px 24px 22px;
+            background: #fff;
+            border-top: 1px solid rgba(0, 0, 0, 0.08);
+            box-shadow: 0 12px 20px rgba(0, 0, 0, 0.08);
+        }
+
+        .mobile-nav a {
+            display: block;
+            padding: 13px 0;
+            color: inherit;
+            text-decoration: none;
+            font-size: 12px;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.07);
+        }
+
+        .mobile-nav a:last-child {
+            border-bottom: none;
+        }
+
+        .menu-toggle {
+            cursor: pointer;
+        }
+
+        /* MOBILE */
+
+        @media (max-width: 768px) {
+
+            .partners-page {
+                padding-top: 90px;
+                padding-bottom: 55px;
+            }
+
+            .partners-intro {
+                padding: 55px 22px 45px;
+            }
+
+            .partners-title {
+                font-size: 48px;
+            }
+
+            .partners-intro p {
+                font-size: 14px;
+                line-height: 1.75;
+            }
+
+            .partners-rule {
+                margin-bottom: 45px;
+            }
+
+            .partners-region {
+                padding: 0 20px;
+            }
+
+            .region-heading {
+                font-size: 48px;
+                margin-bottom: 28px;
+            }
+
+            .partners-subheading {
+                font-size: 28px;
+            }
+
+            .partner-images {
+                gap: 10px;
+                margin-bottom: 24px;
+            }
+
+            .partner-images img {
+                width: 100%;
+                height: auto;
+            }
+
+            .partner-country {
+                padding-bottom: 23px;
+                margin-bottom: 25px;
+            }
+
+            .partner-country h2 {
+                font-size: 28px;
+            }
+
+            .partner-property {
+                display: block;
+                padding: 8px 0;
+            }
+
+            .partner-property-name {
+                font-size: 20px;
+            }
+
+            .partner-property-location {
+                margin-top: 3px;
+                text-align: left;
+                font-size: 9px;
+            }
+
+            .java-hotel-profiles {
+                margin-top: 32px;
+                padding-top: 32px;
+            }
+
+            .java-hotel-profile {
+                padding: 25px 0 28px;
+                scroll-margin-top: 90px;
+            }
+
+            .java-hotel-profile h3 {
+                font-size: 31px;
+            }
+
+            .java-hotel-profile p {
+                font-size: 13px;
+                line-height: 1.8;
+            }
+
+            .java-hotel-link {
+                margin-bottom: 10px;
+            }
+
+            .partners-boats {
+                margin-top: 45px;
+                padding-top: 38px;
+            }
+
+            .partners-future {
+                margin-top: 50px;
+                padding: 38px 20px 0;
+            }
+
+            .partners-work {
+                padding: 60px 22px 10px;
+            }
+
+            .partners-work p {
+                font-size: 14px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+<!-- =====================================================
+     FIXED HEADER
+====================================================== -->
+
+<header class="site-header">
+
+    <div class="site-header-inner">
+
+        <a href="index.html" class="site-logo">
+            THE EXPAT EDITS
+        </a>
+
+        <nav class="site-nav">
+
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="editions.html">Editions</a>
+            <a href="journal.html">Journal</a>
+            <a href="partners.html">Partners</a>
+
+        </nav>
+
+        <button
+            class="menu-toggle"
+            type="button"
+            aria-label="Open navigation"
+            aria-expanded="false"
+            aria-controls="partners-mobile-nav"
+        >
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+    </div>
+
+    <nav class="mobile-nav" id="partners-mobile-nav">
+
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="editions.html">Editions</a>
+        <a href="journal.html">Journal</a>
+        <a href="partners.html">Partners</a>
+
+    </nav>
+
+</header>
+
+
+<!-- =====================================================
+     PARTNERS PAGE
+====================================================== -->
+
+<main class="partners-page">
+
+    <section class="partners-intro">
+
+        <div class="partners-kicker">
+            The Expat Edits
+        </div>
+
+        <h1 class="partners-title">
+            Hotels &amp; Experiences
+        </h1>
+
+        <p>
+            Places we've stayed, sailed and experienced.
+            The Expat Edits documents the hotels, boats and
+            experiences that become part of our travels.
+            Below is a selection of properties we've experienced
+            across Asia and beyond.
+        </p>
+
+    </section>
+
+
+    <div class="partners-rule"></div>
+
+
+    <!-- =================================================
+         ASIA
+    ================================================== -->
+
+    <section class="partners-region">
+
+        <h2 class="region-heading">
+            Asia
+        </h2>
+
+
+        <h3 class="partners-subheading">
+            Hotels &amp; Stays
+        </h3>
+
+
+        <div class="partner-images">
+
+            <img src="maldives5.jpeg" alt="Maldives">
+
+            <img src="java31.jpeg" alt="Java">
+
+        </div>
+
+
+        <!-- HONG KONG -->
+
+        <div class="partner-country">
+
+            <h2>Hong Kong</h2>
+
+            <div class="partner-property">
+                <div class="partner-property-name">
+                    <a href="hongkong.html">The Pottinger</a>
+                </div>
+                <div class="partner-property-location">Hong Kong</div>
+            </div>
+
+            <div class="partner-property">
+                <div class="partner-property-name">
+                    <a href="hongkong.html">The Hari</a>
+                </div>
+                <div class="partner-property-location">Hong Kong</div>
+            </div>
+
+        </div>
+
+
+        <!-- JAVA -->
+
+        <div class="partner-country">
+
+            <h2>Java</h2>
+
+            <div class="partner-property">
+                <div class="partner-property-name">
+                    <a href="#amanjiwo">Amanjiwo</a>
+                </div>
+                <div class="partner-property-location">Borobudur</div>
+            </div>
+
+            <div class="partner-property">
+                <div class="partner-property-name">
+                    <a href="#mesastila">MesaStila</a>
+                </div>
+                <div class="partner-property-location">Central Java</div>
+            </div>
+
+            <div class="partner-property">
+                <div class="partner-property-name">
+                    <a href="#le-temple">Le Temple</a>
+                </div>
+                <div class="partner-property-location">Borobudur</div>
+            </div>
+
+            <div class="partner-property">
+                <div class="partner-property-name">
+                    <a href="#plataran-borobudur">Plataran Borobudur</a>
+                </div>
+                <div class="partner-property-location">Borobudur</div>
+            </div>
+
+        </div>
+
+
+        <!-- JAVA HOTEL PROFILES -->
+
+        <section class="java-hotel-profiles" id="java-hotels">
+
+            <h3 class="partners-subheading">
+                A Closer Look
+            </h3>
+
+            <p class="java-profiles-intro">
+                Four properties that shaped our time in Central Java.
+                From a practical base for exploring Borobudur to
+                extraordinary settings in the surrounding countryside,
+                each offers a different way to experience this part
+                of the island.
+            </p>
+
+
+            <!-- LE TEMPLE -->
+
+            <article class="java-hotel-profile" id="le-temple">
+
+                <h3>Le Temple</h3>
+
+                <div class="java-hotel-location">
+                    Borobudur · Central Java
+                </div>
+
+                <p>
+                    We stayed at Le Temple while exploring Borobudur,
+                    and its location made it a very convenient base
+                    for visiting the temple and the surrounding area.
+                    The room configuration also worked well for our
+                    family, giving us the practical space we needed
+                    during our stay.
+                </p>
+
+                <p>
+                    The property has plenty of character and an
+                    appealing atmosphere. The one area we felt could
+                    be improved was the poolside arrangement, where
+                    more comfortable and practical seating would have
+                    made it easier to spend time relaxing outside.
+                </p>
+
+                <a class="java-hotel-link"
+                   href="https://hotel-le-temple.com/"
+                   target="_blank"
+                   rel="noopener">
+                    Hotel Website
+                </a>
+
+                <a class="java-hotel-link" href="java.html">
+                    Read the Java Edition
+                </a>
+
+            </article>
+
+
+            <!-- MESASTILA -->
+
+            <article class="java-hotel-profile" id="mesastila">
+
+                <h3>MesaStila</h3>
+
+                <div class="java-hotel-location">
+                    Central Java · Magelang
+                </div>
+
+                <p>
+                    Set among the mountains and coffee plantations
+                    of Central Java, MesaStila offers a very different
+                    experience from the properties around Borobudur.
+                    We particularly enjoyed the sense of space,
+                    the surrounding landscape and the opportunity
+                    to explore the historic coffee plantation.
+                </p>
+
+                <p>
+                    During our stay we were upgraded to the former
+                    owner's house, which made the experience especially
+                    memorable. The hammam was another highlight.
+                    MesaStila is somewhere to slow down and enjoy
+                    the setting rather than simply use as a base
+                    for sightseeing.
+                </p>
+
+                <a class="java-hotel-link"
+                   href="https://www.mesahotelsandresorts.com/mesastila/"
+                   target="_blank"
+                   rel="noopener">
+                    Hotel Website
+                </a>
+
+                <a class="java-hotel-link" href="java.html">
+                    Read the Java Edition
+                </a>
+
+            </article>
+
+
+            <!-- AMANJIWO -->
+
+            <article class="java-hotel-profile" id="amanjiwo">
+
+                <h3>Amanjiwo</h3>
+
+                <div class="java-hotel-location">
+                    Borobudur · Central Java
+                </div>
+
+                <p>
+                    Amanjiwo occupies one of the most remarkable
+                    settings in the Borobudur area. We visited for
+                    lunch rather than staying overnight, and the
+                    experience was memorable in its own right.
+                    The architecture, the sense of arrival and
+                    the relationship between the property and
+                    the surrounding landscape make it a special place.
+                </p>
+
+                <p>
+                    It is a property that feels closely connected
+                    to its setting and to the history of Borobudur.
+                    For anyone visiting this part of Java with
+                    the budget to experience it, we think it is
+                    well worth considering.
+                </p>
+
+                <a class="java-hotel-link"
+                   href="https://www.aman.com/resorts/amanjiwo"
+                   target="_blank"
+                   rel="noopener">
+                    Hotel Website
+                </a>
+
+                <a class="java-hotel-link" href="java.html">
+                    Read the Java Edition
+                </a>
+
+            </article>
+
+
+            <!-- PLATARAN BOROBUDUR -->
+
+            <article class="java-hotel-profile" id="plataran-borobudur">
+
+                <h3>Plataran Borobudur</h3>
+
+                <div class="java-hotel-location">
+                    Borobudur · Central Java
+                </div>
+
+                <p>
+                    Plataran was a place we particularly enjoyed
+                    visiting for lunch. Its setting, atmosphere
+                    and views across the Borobudur landscape made
+                    it one of the highlights of our time in the area.
+                </p>
+
+                <p>
+                    Having experienced the property, it is somewhere
+                    we would seriously consider staying on a return
+                    visit to Borobudur. For travellers choosing
+                    a base for exploring the temple and the wider
+                    region, Plataran would be high on our list.
+                </p>
+
+                <a class="java-hotel-link"
+                   href="https://plataran.com/property/plataran-borobudur/"
+                   target="_blank"
+                   rel="noopener">
+                    Hotel Website
+                </a>
+
+                <a class="java-hotel-link" href="java.html">
+                    Read the Java Edition
+                </a>
+
+            </article>
+
+        </section>
+
+
+        <!-- KOMODO -->
+
+        <div class="partner-country">
+
+            <h2>Komodo</h2>
+
+            <div class="partner-property">
+                <div class="partner-property-name">
+                    <a href="komodo.html">AYANA Komodo</a>
+                </div>
+                <div class="partner-property-location">Labuan Bajo</div>
+            </div>
+
+        </div>
+
+
+        <!-- SIEM REAP -->
+
+        <div class="partner-country">
+
+            <h2>Siem Reap</h2>
+
+            <div class="partner-property">
+                <div class="partner-property-name">
+                    <a href="cambodia.html">Navutu Dreams</a>
+                </div>
+                <div class="partner-property-location">Siem Reap</div>
+            </div>
+
+            <div class="partner-property">
+                <div class="partner-property-name">
+                    <a href="cambodia.html">Raffles</a>
+                </div>
+                <div class="partner-property-location">Siem Reap</div>
+            </div>
+
+        </div>
+
+
+        <!-- VIETNAM -->
+
+        <div class="partner-country">
+
+            <h2>Vietnam</h2>
+
+            <div class="partner-property">
+                <div class="partner-property-name">
+                    <a href="vietnam.html">La Sinfonia Del Rey Hotel &amp; Spa</a>
+                </div>
+                <div class="partner-property-location">Hanoi</div>
+            </div>
+
+            <div class="partner-property">
+                <div class="partner-property-name">
+                    <a href="vietnam.html">Grand Signature by M Village</a>
+                </div>
+                <div class="partner-property-location">Hoi An</div>
+            </div>
+
+        </div>
+
+
+        <!-- JAPAN -->
+
+        <div class="partner-country">
+
+            <h2>Japan</h2>
+
+            <div class="partner-property">
+                <div class="partner-property-name">
+                    <a href="japan.html">Hyatt</a>
+                </div>
+                <div class="partner-property-location">Japan</div>
+            </div>
+
+        </div>
+
+
+        <!-- LOMBOK -->
+
+        <div class="partner-country">
+
+            <h2>Lombok</h2>
+
+            <div class="partner-property">
+                <div class="partner-property-name">
+                    <a href="lombok.html">Lobster Bay</a>
+                </div>
+                <div class="partner-property-location">Lombok</div>
+            </div>
+
+            <div class="partner-property">
+                <div class="partner-property-name">
+                    <a href="lombok.html">Segara</a>
+                </div>
+                <div class="partner-property-location">Lombok</div>
+            </div>
+
+            <div class="partner-property">
+                <div class="partner-property-name">
+                    <a href="lombok.html">The Oberoi</a>
+                </div>
+                <div class="partner-property-location">Lombok</div>
+            </div>
+
+            <div class="partner-property">
+                <div class="partner-property-name">
+                    <a href="lombok.html">Pondok Santi</a>
+                </div>
+                <div class="partner-property-location">Gili Trawangan</div>
+            </div>
+
+        </div>
+
+
+        <!-- PHUKET -->
+
+        <div class="partner-country">
+
+            <h2>Phuket</h2>
+
+            <div class="partner-property">
+                <div class="partner-property-name">
+                    <a href="phuket.html">The InterContinental</a>
+                </div>
+                <div class="partner-property-location">Phuket</div>
+            </div>
+
+            <div class="partner-property">
+                <div class="partner-property-name">
+                    <a href="phuket.html">Sienna</a>
+                </div>
+                <div class="partner-property-location">Phuket</div>
+            </div>
+
+            <div class="partner-property">
+                <div class="partner-property-name">
+                    <a href="phuket.html">Rosewood</a>
+                </div>
+                <div class="partner-property-location">Phuket</div>
+            </div>
+
+        </div>
+
+
+        <!-- BANGKOK -->
+
+        <div class="partner-country">
+
+            <h2>Bangkok</h2>
+
+            <div class="partner-property">
+                <div class="partner-property-name">
+                    <a href="bangkok.html">Pullman</a>
+                </div>
+                <div class="partner-property-location">Bangkok</div>
+            </div>
+
+            <div class="partner-property">
+                <div class="partner-property-name">
+                    <a href="bangkok.html">Rosewood</a>
+                </div>
+                <div class="partner-property-location">Bangkok</div>
+            </div>
+
+        </div>
+
+
+        <!-- PENANG -->
+
+        <div class="partner-country">
+
+            <h2>Penang</h2>
+
+            <div class="partner-property">
+                <div class="partner-property-name">
+                    <a href="penang.html">Cheong Fatt Tze — The Blue Mansion</a>
+                </div>
+                <div class="partner-property-location">Penang</div>
+            </div>
+
+            <div class="partner-property">
+                <div class="partner-property-name">
+                    <a href="penang.html">Eastern &amp; Oriental</a>
+                </div>
+                <div class="partner-property-location">Penang</div>
+            </div>
+
+        </div>
+
+
+        <!-- KOH SAMUI -->
+
+        <div class="partner-country">
+
+            <h2>Koh Samui</h2>
+
+            <div class="partner-property">
+                <div class="partner-property-name">
+                    <a href="thailand.html">Kimpton</a>
+                </div>
+                <div class="partner-property-location">Koh Samui</div>
+            </div>
+
+        </div>
+
+
+        <!-- KOH PHANGAN -->
+
+        <div class="partner-country">
+
+            <h2>Koh Phangan</h2>
+
+            <div class="partner-property">
+                <div class="partner-property-name">
+                    <a href="thailand.html">Varivana</a>
+                </div>
+                <div class="partner-property-location">Koh Phangan</div>
+            </div>
+
+        </div>
+
+
+        <!-- KRABI -->
+
+        <div class="partner-country">
+
+            <h2>Krabi</h2>
+
+            <div class="partner-property">
+                <div class="partner-property-name">
+                    <a href="kohlanta.html">Pimalai</a>
+                </div>
+                <div class="partner-property-location">Krabi</div>
+            </div>
+
+        </div>
+
+
+        <!-- KOH TAO -->
+
+        <div class="partner-country">
+
+            <h2>Koh Tao</h2>
+
+            <div class="partner-property">
+                <div class="partner-property-name">
+                    <a href="thailand.html">Jamahkiri</a>
+                </div>
+                <div class="partner-property-location">Koh Tao</div>
+            </div>
+
+        </div>
+
+
+        <!-- MALDIVES -->
+
+        <div class="partner-country">
+
+            <h2>Maldives</h2>
+
+            <div class="partner-property">
+                <div class="partner-property-name">
+                    <a href="maldives.html">One&amp;Only Reethi Rah</a>
+                </div>
+                <div class="partner-property-location">Maldives</div>
+            </div>
+
+            <div class="partner-property">
+                <div class="partner-property-name">
+                    <a href="maldives.html">Coco Island</a>
+                </div>
+                <div class="partner-property-location">Maldives</div>
+            </div>
+
+        </div>
+
+
+        <!-- =================================================
+             BOATS & EXPERIENCES
+        ================================================== -->
+
+        <div class="partners-boats">
+
+            <h3 class="partners-subheading">
+                Boats &amp; Experiences
+            </h3>
+
+            <div class="partner-images">
+
+                <img src="komodohero.jpeg" alt="Komodo">
+
+                <img src="phuket2.jpeg" alt="Phuket">
+
+            </div>
+
+
+            <div class="partner-country">
+
+                <h2>Komodo</h2>
+
+                <div class="partner-property">
+                    <div class="partner-property-name">
+                        Samara Liveaboard
+                    </div>
+                    <div class="partner-property-location">Komodo</div>
+                </div>
+
+            </div>
+
+
+            <div class="partner-country">
+
+                <h2>Vietnam</h2>
+
+                <div class="partner-property">
+                    <div class="partner-property-name">
+                        Indochina Junk
+                    </div>
+                    <div class="partner-property-location">Bai Tu Long Bay</div>
+                </div>
+
+            </div>
+
+
+            <div class="partner-country">
+
+                <h2>Phuket</h2>
+
+                <div class="partner-property">
+                    <div class="partner-property-name">
+                        Tiger Marine
+                    </div>
+                    <div class="partner-property-location">Phuket</div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =================================================
+         EUROPE & MIDDLE EAST
+    ================================================== -->
+
+    <section class="partners-future">
+
+        <h2 class="region-heading">
+            Europe &amp; Middle East
+        </h2>
+
+        <p>
+            A growing collection of hotels, villas, boats and
+            experiences from further afield.
+        </p>
+
+    </section>
+
+
+    <!-- =================================================
+         WORK WITH US
+    ================================================== -->
+
+    <section class="partners-work">
+
+        <h2>Work With Us</h2>
+
+        <p>
+            We're opening The Expat Edits to selected hotels,
+            villas, boats and experiences whose stories fit
+            naturally with the places we cover.
+        </p>
+
+        <a href="mailto:theexpatedits@gmail.com" class="partners-contact">
+            Get in touch
+        </a>
+
+    </section>
+
+</main>
+
+
+<!-- =====================================================
+     FOOTER
+====================================================== -->
+
+<footer class="site-footer">
+
+    <div class="site-footer-inner">
+
+        <a href="index.html" class="footer-logo">
+            THE EXPAT EDITS
+        </a>
+
+        <p class="footer-description">
+            Travel, places &amp; observations from life abroad.
+        </p>
+
+        <nav class="footer-nav">
+
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="editions.html">Editions</a>
+            <a href="journal.html">Journal</a>
+            <a href="partners.html">Partners</a>
+
+        </nav>
+
+        <a
+            href="https://www.instagram.com/theexpatedits/"
+            class="footer-social"
+            target="_blank"
+            rel="noopener"
+        >
+            Instagram
+        </a>
+
+        <p class="footer-copyright">
+            © The Expat Edits
+        </p>
+
+    </div>
+
+</footer>
+
+
+<!-- =====================================================
+     MOBILE MENU
+====================================================== -->
+
+<script>
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const menuToggle = document.querySelector(".menu-toggle");
+    const mobileNav = document.querySelector(".mobile-nav");
+
+    if (!menuToggle || !mobileNav) return;
+
+    function closeMenu() {
+        mobileNav.classList.remove("is-open");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.setAttribute("aria-label", "Open navigation");
+    }
+
+    function openMenu() {
+        mobileNav.classList.add("is-open");
+        menuToggle.setAttribute("aria-expanded", "true");
+        menuToggle.setAttribute("aria-label", "Close navigation");
+    }
+
+    menuToggle.addEventListener("click", function () {
+
+        const isOpen = mobileNav.classList.contains("is-open");
+
+        if (isOpen) {
+            closeMenu();
+        } else {
+            openMenu();
+        }
+
+    });
+
+    mobileNav.querySelectorAll("a").forEach(function (link) {
+        link.addEventListener("click", closeMenu);
+    });
+
+    document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape") {
+            closeMenu();
+        }
+    });
+
+    window.addEventListener("resize", function () {
+        if (window.innerWidth > 768) {
+            closeMenu();
+        }
+    });
+
+});
+
+</script>
+
+</body>
+</html>
+
 <html lang="en">
 
 <head>

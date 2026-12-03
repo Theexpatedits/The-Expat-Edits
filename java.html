@@ -1,12 +1,19 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Java | The Expat Edits</title>
-<meta name="description" content="Discover Java with The Expat Edits. Our first-hand guide to Borobudur, coffee plantations, volcanic landscapes and memorable hotel experiences at Le Temple, MesaStila and Amanjiwo.">
+<title>Java, Indonesia | Borobudur, MesaStila &amp; Amanjiwo | The Expat Edits</title>
+<meta name="description" content="Explore Java through our first-hand travel story: sunrise at Borobudur, the coffee plantations and countryside around MesaStila, and memorable experiences at Le Temple, Plataran and Amanjiwo.">
+
+<meta name="robots" content="index, follow">
+<meta name="author" content="The Expat Edits">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Java, Indonesia | The Expat Edits">
+<meta property="og:description" content="Ancient temples, coffee country and the quieter side of Indonesia. Our first-hand journey through Java.">
+<meta property="og:image" content="javahero.jpeg">
+<meta property="og:image:alt" content="The ancient stone architecture of Borobudur in Java">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -366,6 +373,12 @@
     padding:35px 0 70px;
 }
 
+/* MOBILE NAVIGATION */
+
+.mobile-nav {
+    display:none;
+}
+
 /* TABLET */
 
 @media(max-width:1000px) {
@@ -525,6 +538,30 @@
         padding:30px 0 50px;
         gap:20px;
     }
+
+    .mobile-nav {
+        display:none;
+        position:absolute;
+        top:100%;
+        left:0;
+        right:0;
+        z-index:1000;
+        padding:25px 30px 30px;
+        background:#111;
+        border-top:1px solid rgba(255,255,255,.12);
+        border-bottom:1px solid rgba(255,255,255,.12);
+        flex-direction:column;
+        gap:22px;
+    }
+
+    .mobile-nav.is-open {
+        display:flex;
+    }
+
+    .mobile-nav a {
+        display:block;
+        text-decoration:none;
+    }
 }
 </style>
 </head>
@@ -535,21 +572,34 @@
 
 <header class="site-header">
     <div class="site-header-inner">
-        <a href="/" class="site-logo">THE EXPAT EDITS</a>
+        <a href="index.html" class="site-logo">THE EXPAT EDITS</a>
 
-        <nav class="site-nav">
-            <a href="editions.html">Editions</a>
-            <a href="index-new.html#journal">Journal</a>
-            <a href="index-new.html#map">Map</a>
+        <nav class="site-nav" aria-label="Main navigation">
+            <a href="index.html">Home</a>
             <a href="about.html">About</a>
+            <a href="editions.html">Editions</a>
+            <a href="journal.html">Journal</a>
+            <a href="partners.html">Partners</a>
         </nav>
 
-        <button class="menu-toggle" type="button" aria-label="Open navigation">
+        <button class="menu-toggle"
+                type="button"
+                aria-label="Open navigation"
+                aria-expanded="false"
+                aria-controls="mobile-navigation">
             <span></span>
             <span></span>
             <span></span>
         </button>
     </div>
+
+    <nav class="mobile-nav" id="mobile-navigation" aria-label="Mobile navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="editions.html">Editions</a>
+        <a href="journal.html">Journal</a>
+        <a href="partners.html">Partners</a>
+    </nav>
 </header>
 
 <main>
@@ -627,7 +677,11 @@
             <img src="java29.jpeg" alt="Le Temple hotel in Java" loading="lazy">
 
             <p class="java-hotel-location">BOROBUDUR</p>
-            <h3>Le Temple</h3>
+            <h3>
+                <a href="https://hotel-le-temple.com/" target="_blank" rel="noopener">
+                    Le Temple
+                </a>
+            </h3>
 
             <p>
                 Our base for exploring Borobudur. The location
@@ -646,6 +700,12 @@
                 <strong>Our edit:</strong> We enjoyed lunches at
                 Plataran and would choose to stay there if
                 returning to the area.
+                <p>
+                    <a href="partners.html#le-temple">Our Le Temple profile →</a>
+                </p>
+                <p>
+                    <a href="https://hotel-le-temple.com/" target="_blank" rel="noopener">Official website →</a>
+                </p>
             </div>
         </article>
 
@@ -653,7 +713,11 @@
             <img src="java30.jpeg" alt="MesaStila resort in the Java countryside" loading="lazy">
 
             <p class="java-hotel-location">COFFEE COUNTRY</p>
-            <h3>MesaStila</h3>
+            <h3>
+                <a href="https://www.mesahotelsandresorts.com/mesastila/" target="_blank" rel="noopener">
+                    MesaStila
+                </a>
+            </h3>
 
             <p>
                 One of our highlights in Java. We were fortunate
@@ -672,6 +736,12 @@
                 <strong>Our edit:</strong> Allow time to enjoy
                 the property itself. This is somewhere to slow
                 down rather than rush.
+                <p>
+                    <a href="partners.html#mesastila">Our MesaStila profile →</a>
+                </p>
+                <p>
+                    <a href="https://www.mesahotelsandresorts.com/mesastila/" target="_blank" rel="noopener">Official website →</a>
+                </p>
             </div>
         </article>
 
@@ -679,7 +749,11 @@
             <img src="java31.jpeg" alt="Amanjiwo property in Java" loading="lazy">
 
             <p class="java-hotel-location">NEAR BOROBUDUR</p>
-            <h3>Amanjiwo</h3>
+            <h3>
+                <a href="https://www.aman.com/resorts/amanjiwo" target="_blank" rel="noopener">
+                    Amanjiwo
+                </a>
+            </h3>
 
             <p>
                 We didn't stay at Amanjiwo, but enjoyed a
@@ -699,6 +773,12 @@
                 <strong>Our edit:</strong> Even if you aren't
                 staying, consider making time for lunch and
                 experiencing the property.
+                <p>
+                    <a href="partners.html#amanjiwo">Our Amanjiwo profile →</a>
+                </p>
+                <p>
+                    <a href="https://www.aman.com/resorts/amanjiwo" target="_blank" rel="noopener">Official website →</a>
+                </p>
             </div>
         </article>
 
@@ -1042,30 +1122,45 @@
 
         <article class="java-recommendation">
             <span class="java-recommendation-number">02</span>
-            <h3>Plataran</h3>
+            <h3>
+                <a href="https://plataran.com/property/plataran-borobudur/" target="_blank" rel="noopener">
+                    Plataran
+                </a>
+            </h3>
             <p>
                 We enjoyed our lunches there and would
                 choose to stay there if returning
                 to the Borobudur area.
+                <a href="partners.html#plataran-borobudur">Our Plataran profile →</a>
             </p>
         </article>
 
         <article class="java-recommendation">
             <span class="java-recommendation-number">03</span>
-            <h3>Amanjiwo</h3>
+            <h3>
+                <a href="https://www.aman.com/resorts/amanjiwo" target="_blank" rel="noopener">
+                    Amanjiwo
+                </a>
+            </h3>
             <p>
                 A memorable lunch and a special property
                 worth experiencing if the budget allows.
+                <a href="partners.html#amanjiwo">Our Amanjiwo profile →</a>
             </p>
         </article>
 
         <article class="java-recommendation">
             <span class="java-recommendation-number">04</span>
-            <h3>MesaStila</h3>
+            <h3>
+                <a href="https://www.mesahotelsandresorts.com/mesastila/" target="_blank" rel="noopener">
+                    MesaStila
+                </a>
+            </h3>
             <p>
                 One of our favourite stays. The property,
                 setting and unexpected upgrade made it
                 particularly memorable.
+                <a href="partners.html#mesastila">Our MesaStila profile →</a>
             </p>
         </article>
 
@@ -1154,7 +1249,7 @@
 <!-- END -->
 
 <section class="java-end">
-    <a href="/" class="text-link">← Back to Home</a>
+    <a href="index.html" class="text-link">← Back to Home</a>
     <a href="editions.html" class="text-link">View All Editions →</a>
 </section>
 
@@ -1167,17 +1262,18 @@
     <div class="site-footer-inner">
 
         <div>
-            <div class="footer-logo">THE EXPAT EDITS</div>
+            <a href="index.html" class="footer-logo">THE EXPAT EDITS</a>
             <p class="footer-description">
                 Travel, places &amp; observations from life abroad.
             </p>
         </div>
 
-        <nav class="footer-nav">
-            <a href="editions.html">Editions</a>
-            <a href="index-new.html#journal">Journal</a>
-            <a href="index-new.html#map">Map</a>
+        <nav class="footer-nav" aria-label="Footer navigation">
+            <a href="index.html">Home</a>
             <a href="about.html">About</a>
+            <a href="editions.html">Editions</a>
+            <a href="journal.html">Journal</a>
+            <a href="partners.html">Partners</a>
         </nav>
 
         <a href="https://www.instagram.com/theexpatedits/"
@@ -1191,6 +1287,45 @@
 
     </div>
 </footer>
+
+<script>
+/* MOBILE NAVIGATION */
+
+document.addEventListener("DOMContentLoaded", function () {
+    const menuToggle = document.querySelector(".menu-toggle");
+    const mobileNav = document.querySelector("#mobile-navigation");
+
+    if (!menuToggle || !mobileNav) return;
+
+    function closeMenu() {
+        mobileNav.classList.remove("is-open");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.setAttribute("aria-label", "Open navigation");
+    }
+
+    menuToggle.addEventListener("click", function () {
+        const isOpen = mobileNav.classList.toggle("is-open");
+
+        menuToggle.setAttribute("aria-expanded", String(isOpen));
+        menuToggle.setAttribute(
+            "aria-label",
+            isOpen ? "Close navigation" : "Open navigation"
+        );
+    });
+
+    mobileNav.querySelectorAll("a").forEach(function (link) {
+        link.addEventListener("click", closeMenu);
+    });
+
+    document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape") closeMenu();
+    });
+
+    window.addEventListener("resize", function () {
+        if (window.innerWidth > 768) closeMenu();
+    });
+});
+</script>
 
 </body>
 </html>

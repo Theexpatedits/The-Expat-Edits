@@ -474,6 +474,31 @@
 .ko-mobile-recommendation h3 { margin:8px 0 12px; }
 .ko-mobile-journal { padding:55px 0; }
 
+/* MOBILE NAVIGATION - MATCH JAVA */
+
+.site-header {
+    position:relative;
+    z-index:1000;
+}
+
+.site-nav {
+    display:none;
+}
+
+.mobile-nav {
+    display:none;
+    position:absolute;
+    top:100%;
+    left:0;
+    right:0;
+    z-index:1001;
+    flex-direction:column;
+}
+
+.mobile-nav.is-open {
+    display:flex;
+}
+
 }
 
 </style>
@@ -481,9 +506,7 @@
 
 <body class="edition-page">
 
-<!-- =====================================================
-     SHARED SITE HEADER
-====================================================== -->
+<!-- HEADER -->
 
 <header class="site-header">
 <div class="site-header-inner">
@@ -525,8 +548,6 @@
 ====================================================== -->
 
 <main class="komodo-desktop">
-
-<!-- OPENING -->
 
 <section class="ko-opening">
 
@@ -645,14 +666,12 @@
             </p>
 
             <div class="ko-hotel-note">
-
                 <p>
                     We also visited the Marriott in Labuan Bajo.
                     We found it a little too quiet for our tastes
                     and were very happy with our decision to stay
                     at Ayana.
                 </p>
-
             </div>
 
         </div>
@@ -782,18 +801,15 @@
     <div class="ko-destination-grid">
 
         <div class="ko-text ko-d1-text">
-
             <p class="section-label">THE ISLANDS</p>
             <h3>A landscape unlike anywhere else.</h3>
             <div class="ko-rule"></div>
-
             <p>
                 The islands have a character all of their own.
                 Dry hills, dramatic coastlines and clear blue
                 water create a landscape that changes around
                 every corner.
             </p>
-
         </div>
 
         <img class="ko-d1-img1"
@@ -812,23 +828,19 @@
              loading="lazy">
 
         <div class="ko-text ko-d2-text">
-
             <p class="section-label">BELOW THE SURFACE</p>
             <h3>An extraordinary underwater world.</h3>
             <div class="ko-rule"></div>
-
             <p>
                 Some of our favourite moments happened in the
                 water. The reefs were extraordinary, with
                 turtles, manta rays and smaller marine life
                 all part of the experience.
             </p>
-
             <p>
                 At one stop, baby sharks were swimming
                 between our feet.
             </p>
-
         </div>
 
         <img class="ko-d2-img2"
@@ -837,11 +849,9 @@
              loading="lazy">
 
         <div class="ko-text ko-d3-text">
-
             <p class="section-label">PINK BEACH</p>
             <h3>A remarkable stretch of coastline.</h3>
             <div class="ko-rule"></div>
-
             <p>
                 Pink Beach is exactly the kind of place that
                 makes Komodo feel almost unreal. The colour
@@ -849,7 +859,6 @@
                 hills creates a landscape unlike anywhere
                 else we've travelled.
             </p>
-
         </div>
 
         <img class="ko-d3-img1"
@@ -873,18 +882,15 @@
              loading="lazy">
 
         <div class="ko-text ko-d4-text">
-
             <p class="section-label">PADAR ISLAND</p>
             <h3>The view is worth the climb.</h3>
             <div class="ko-rule"></div>
-
             <p>
                 Padar is one of those places that looks almost
                 too perfect from above. The climb is worth the
                 effort for the extraordinary view across its
                 distinctive bays and the islands beyond.
             </p>
-
         </div>
 
         <img class="ko-d4-img2"
@@ -893,24 +899,20 @@
              loading="lazy">
 
         <div class="ko-text ko-d5-text">
-
             <p class="section-label">WILDLIFE</p>
             <h3>Dragons and the natural world.</h3>
             <div class="ko-rule"></div>
-
             <p>
                 Seeing Komodo dragons in their natural
                 environment was one of the experiences
                 that made the trip genuinely extraordinary.
             </p>
-
             <p>
                 We also saw turtles in the water and flying
                 foxes crossing the evening sky. The wildlife
                 is an important part of what makes this
                 destination so special.
             </p>
-
         </div>
 
         <img class="ko-d5-img1"
@@ -934,24 +936,20 @@
              loading="lazy">
 
         <div class="ko-text ko-d6-text">
-
             <p class="section-label">BACK ON LAND</p>
             <h3>Labuan Bajo.</h3>
             <div class="ko-rule"></div>
-
             <p>
                 Labuan Bajo is the gateway to Komodo National
                 Park. We enjoyed getting out to Le Bajo during
                 our stay, which gave us a different feel for
                 the town away from the hotel.
             </p>
-
             <p>
                 It is worth allowing a little time on land
                 rather than treating the town simply as
                 somewhere to arrive and depart.
             </p>
-
         </div>
 
         <img class="ko-d6-img2"
@@ -975,10 +973,8 @@
     <div class="ko-grid">
 
         <div class="ko-text" style="grid-column:1 / span 3; padding-top:25px;">
-
             <p class="section-label">ON THE WATER</p>
             <h3>The best way to see the islands.</h3>
-
             <p>
                 The boat gave us the freedom to explore at a
                 different pace. Some of the most memorable
@@ -986,7 +982,6 @@
                 landscape pass by and enjoying the quiet
                 stretches between destinations.
             </p>
-
         </div>
 
         <img style="grid-column:4 / span 4;"
@@ -1010,10 +1005,8 @@
              loading="lazy">
 
         <div class="ko-text" style="grid-column:5 / span 3; padding:20px 5px 0;">
-
             <p class="section-label">THE MEMORY</p>
             <h3>More than just the highlights.</h3>
-
             <p>
                 Pink Beach, Padar, dragons and coral reefs
                 are the obvious memories. But what stays
@@ -1022,7 +1015,6 @@
                 slowly between islands and waking
                 somewhere new.
             </p>
-
         </div>
 
         <img style="grid-column:8 / span 5; padding-top:40px;"
@@ -1049,26 +1041,20 @@
 <section class="ko-info">
 
     <div class="ko-info-heading">
-
         <p class="section-label">PLANNING YOUR VISIT</p>
-
         <h2>When to go and how to make the most of it.</h2>
-
         <p>
             Komodo is a destination where timing and a little
             planning make a real difference. Here are a few
             things worth considering before you book.
         </p>
-
     </div>
 
     <div class="ko-info-grid">
 
         <div class="ko-info-item">
-
             <p class="section-label">BEST TIME TO VISIT</p>
             <h3>April – October</h3>
-
             <p>
                 The dry season is generally the best period
                 for exploring Komodo. April to June brings
@@ -1076,78 +1062,62 @@
                 October can offer a quieter alternative
                 to the peak summer months.
             </p>
-
             <p>
                 July and August are popular, so expect
                 more visitors and higher demand for
                 accommodation and boats.
             </p>
-
         </div>
 
         <div class="ko-info-item">
-
             <p class="section-label">WEATHER &amp; CONDITIONS</p>
             <h3>Warm and tropical</h3>
-
             <p>
                 Expect warm temperatures throughout the
                 year. The drier months generally bring
                 sunnier days and more favourable conditions
                 for exploring the islands.
             </p>
-
             <p>
                 The wetter period typically falls between
                 November and March. Sea conditions can
                 vary, so keep some flexibility in your
                 sailing plans.
             </p>
-
         </div>
 
         <div class="ko-info-item">
-
             <p class="section-label">HOW LONG TO STAY</p>
             <h3>Five to six days</h3>
-
             <p>
                 We'd suggest allowing a couple of nights
                 at Ayana and then three days out on the
                 water aboard a liveaboard.
             </p>
-
             <p>
                 This gives you time to enjoy the hotel,
                 explore the national park and return to
                 Labuan Bajo without rushing the experience.
             </p>
-
         </div>
 
         <div class="ko-info-item">
-
             <p class="section-label">GETTING THERE</p>
             <h3>Via Labuan Bajo</h3>
-
             <p>
                 Labuan Bajo is the main gateway to Komodo
                 National Park. Its airport has domestic
                 connections, making it the natural
                 starting point for your visit.
             </p>
-
             <p>
                 Ayana makes a convenient base once you arrive.
             </p>
-
         </div>
 
         <div class="ko-info-item">
-
             <p class="section-label">GETTING AROUND</p>
             <h3>By boat</h3>
-
             <p>
                 The best way to experience the national
                 park is by water. A multi-day sailing
@@ -1155,26 +1125,21 @@
                 explore several islands and wake
                 somewhere different each morning.
             </p>
-
         </div>
 
         <div class="ko-info-item">
-
             <p class="section-label">WHO WILL LOVE IT</p>
             <h3>Adventure and relaxation</h3>
-
             <p>
                 Komodo works particularly well for
                 couples and families who enjoy a mix
                 of comfortable accommodation, wildlife,
                 snorkelling and adventure.
             </p>
-
             <p>
                 It is a wonderful alternative to a
                 conventional beach holiday.
             </p>
-
         </div>
 
     </div>
@@ -1186,95 +1151,75 @@
 <section class="ko-recommendations">
 
     <div class="ko-recommendations-heading">
-
         <p class="section-label">OUR RECOMMENDATIONS</p>
         <h2>Places &amp; experiences we loved.</h2>
-
     </div>
 
     <div class="ko-recommendation-list">
 
         <article class="ko-recommendation">
-
             <span class="ko-rec-number">01</span>
             <h3><a href="partners.html#partner-ayana-komodo">Ayana Komodo</a></h3>
-
             <p>
                 Our choice of hotel in Labuan Bajo. Modern,
                 well-appointed rooms, wonderful sea views
                 and a jetty that provides a lovely setting
                 for sundowners.
             </p>
-
         </article>
 
         <article class="ko-recommendation">
-
             <span class="ko-rec-number">02</span>
             <h3><a href="partners.html#partner-samara">Samara</a></h3>
-
             <p>
                 Our three-day sailing experience. Fantastic
                 staff, superb food and the opportunity to
                 wake up in a different bay every morning.
                 A real highlight of the trip.
             </p>
-
         </article>
 
         <article class="ko-recommendation">
-
             <span class="ko-rec-number">03</span>
             <h3>Padar Island</h3>
-
             <p>
                 The climb is worth the effort. The views
                 across the distinctive bays and surrounding
                 islands are among the most memorable
                 sights in Komodo.
             </p>
-
         </article>
 
         <article class="ko-recommendation">
-
             <span class="ko-rec-number">04</span>
             <h3>Pink Beach</h3>
-
             <p>
                 A remarkable stretch of coastline.
                 The pink sand against the clear water
                 makes this one of the most distinctive
                 places in the national park.
             </p>
-
         </article>
 
         <article class="ko-recommendation">
-
             <span class="ko-rec-number">05</span>
             <h3>Komodo dragons</h3>
-
             <p>
                 Seeing the dragons in their natural
                 environment is an experience that makes
                 a visit to the region particularly special.
                 Always explore with an authorised park guide.
             </p>
-
         </article>
 
         <article class="ko-recommendation">
-
             <span class="ko-rec-number">06</span>
             <h3>Le Bajo</h3>
-
             <p>
                 A good reason to get out and enjoy
                 another side of Labuan Bajo when
                 you're back on land.
             </p>
-
         </article>
 
     </div>
@@ -1286,10 +1231,8 @@
 <section class="ko-journal">
 
     <div>
-
         <p class="section-label">OUR EDIT</p>
         <h2>Stay on land. Explore by sea.</h2>
-
     </div>
 
     <div class="ko-journal-copy">
@@ -1325,17 +1268,14 @@
 <section class="ko-map">
 
     <div class="ko-map-inner">
-
         <p class="section-label">OUR MAP</p>
         <h2>Komodo.</h2>
-
         <p>
             The hotels, islands, beaches and experiences
             that made this one of our favourite trips.
             We'll continue building out our wider
             travel map as The Expat Edits grows.
         </p>
-
     </div>
 
 </section>
@@ -1343,10 +1283,8 @@
 <!-- END -->
 
 <section class="ko-end">
-
     <a href="index.html" class="text-link">← Back to Home</a>
     <a href="editions.html" class="text-link">View All Editions →</a>
-
 </section>
 
 </div>
@@ -1361,71 +1299,55 @@
 <!-- HERO -->
 
 <section class="edition-hero" style="background-image:url('komodohero.jpeg');">
-
     <div class="edition-hero-overlay">
-
         <p class="eyebrow">OUR KOMODO</p>
         <h1>Komodo</h1>
-
         <p class="edition-hero-subtitle">
             Islands, ocean &amp; one unforgettable adventure.
         </p>
-
     </div>
-
 </section>
 
 <!-- INTRO -->
 
 <section class="edition-intro section">
-
     <div class="container">
-
         <div class="edition-intro-inner">
 
             <p class="section-label">OUR KOMODO</p>
-
             <h2>A beautiful place to stay. An extraordinary place to explore.</h2>
 
             <div class="edition-intro-text">
-
                 <p>
                     Komodo was one of our favourite trips. We based
                     ourselves at Ayana Komodo in Labuan Bajo before
                     heading out for three days sailing between
                     the islands aboard Samara.
                 </p>
-
                 <p>
                     The combination worked wonderfully: a beautiful
                     hotel overlooking the Flores Sea, followed by
                     the freedom of waking in a different bay
                     each morning.
                 </p>
-
                 <p>
                     From Ayana's spectacular setting to the
                     extraordinary landscapes, marine life and
                     wildlife of Komodo National Park, this is
                     a destination that rewards taking your time.
                 </p>
-
             </div>
 
         </div>
-
     </div>
-
 </section>
 
 <!-- AYANA HOTEL -->
 
 <section class="ko-mobile-hotel section" id="partner-ayana-komodo-mobile">
-
     <div class="container">
 
         <p class="section-label">THE STAY</p>
-
         <h2>Ayana Komodo Waecicu Beach.</h2>
 
         <p>
@@ -1490,7 +1412,6 @@
              loading="lazy">
 
         <p class="section-label">THE SETTING</p>
-
         <h3>Views, open water and a perfect sundowner spot.</h3>
 
         <p>
@@ -1506,13 +1427,11 @@
         </p>
 
     </div>
-
 </section>
 
 <!-- SAMARA -->
 
 <section class="ko-mobile-samara section" id="partner-samara-mobile">
-
     <div class="container">
 
         <p class="section-label">THE EXPERIENCE</p>
@@ -1562,13 +1481,11 @@
         </p>
 
     </div>
-
 </section>
 
 <!-- DESTINATION STORY -->
 
 <section class="ko-mobile-story section">
-
     <div class="container">
 
         <div class="section-heading">
@@ -1577,17 +1494,14 @@
         </div>
 
         <div class="ko-mobile-story-copy">
-
             <p class="section-label">THE ISLANDS</p>
             <h3>A landscape unlike anywhere else.</h3>
-
             <p>
                 The islands have a character all of their own.
                 Dry hills, dramatic coastlines and clear blue
                 water create a landscape that changes around
                 every corner.
             </p>
-
         </div>
 
         <img src="komodo8.jpeg"
@@ -1599,22 +1513,18 @@
              loading="lazy">
 
         <div class="ko-mobile-story-copy">
-
             <p class="section-label">BELOW THE SURFACE</p>
             <h3>An extraordinary underwater world.</h3>
-
             <p>
                 Some of our favourite moments happened in the
                 water. The reefs were extraordinary, with
                 turtles, manta rays and smaller marine life
                 all part of the experience.
             </p>
-
             <p>
                 At one stop, baby sharks were swimming
                 between our feet.
             </p>
-
         </div>
 
         <img src="komodo15.jpeg"
@@ -1626,10 +1536,8 @@
              loading="lazy">
 
         <div class="ko-mobile-story-copy">
-
             <p class="section-label">PINK BEACH</p>
             <h3>A remarkable stretch of coastline.</h3>
-
             <p>
                 Pink Beach is exactly the kind of place that
                 makes Komodo feel almost unreal. The colour
@@ -1637,7 +1545,6 @@
                 hills creates a landscape unlike anywhere
                 else we've travelled.
             </p>
-
         </div>
 
         <img src="komodo2.jpeg"
@@ -1653,17 +1560,14 @@
              loading="lazy">
 
         <div class="ko-mobile-story-copy">
-
             <p class="section-label">PADAR ISLAND</p>
             <h3>The view is worth the climb.</h3>
-
             <p>
                 Padar is one of those places that looks almost
                 too perfect from above. The climb is worth the
                 effort for the extraordinary view across its
                 distinctive bays and the islands beyond.
             </p>
-
         </div>
 
         <img src="komodo1.jpeg"
@@ -1675,23 +1579,19 @@
              loading="lazy">
 
         <div class="ko-mobile-story-copy">
-
             <p class="section-label">WILDLIFE</p>
             <h3>Dragons and the natural world.</h3>
-
             <p>
                 Seeing Komodo dragons in their natural
                 environment was one of the experiences
                 that made the trip genuinely extraordinary.
             </p>
-
             <p>
                 We also saw turtles in the water and flying
                 foxes crossing the evening sky. The wildlife
                 is an important part of what makes this
                 destination so special.
             </p>
-
         </div>
 
         <img src="komodo6.jpeg"
@@ -1707,23 +1607,19 @@
              loading="lazy">
 
         <div class="ko-mobile-story-copy">
-
             <p class="section-label">BACK ON LAND</p>
             <h3>Labuan Bajo.</h3>
-
             <p>
                 Labuan Bajo is the gateway to Komodo National
                 Park. We enjoyed getting out to Le Bajo during
                 our stay, which gave us a different feel for
                 the town away from the hotel.
             </p>
-
             <p>
                 It is worth allowing a little time on land
                 rather than treating the town simply as
                 somewhere to arrive and depart.
             </p>
-
         </div>
 
         <img src="komodo18.jpeg"
@@ -1735,10 +1631,8 @@
              loading="lazy">
 
         <div class="ko-mobile-story-copy">
-
             <p class="section-label">THE JOURNEY</p>
             <h3>More moments from the water.</h3>
-
             <p>
                 The boat gave us the freedom to explore
                 at a different pace. Some of the most
@@ -1747,7 +1641,6 @@
                 and enjoying the quiet stretches
                 between destinations.
             </p>
-
         </div>
 
         <img src="komodo23.jpeg"
@@ -1767,10 +1660,8 @@
              loading="lazy">
 
         <div class="ko-mobile-story-copy">
-
             <p class="section-label">THE MEMORY</p>
             <h3>More than just the highlights.</h3>
-
             <p>
                 Pink Beach, Padar, dragons and coral reefs
                 are the obvious memories. But what stays
@@ -1779,7 +1670,6 @@
                 slowly between islands and waking
                 somewhere new.
             </p>
-
         </div>
 
         <img src="komodo25.jpeg"
@@ -1795,13 +1685,11 @@
              loading="lazy">
 
     </div>
-
 </section>
 
 <!-- PLANNING YOUR VISIT -->
 
 <section class="ko-mobile-info section">
-
     <div class="container">
 
         <p class="section-label">PLANNING YOUR VISIT</p>
@@ -1814,10 +1702,8 @@
         </p>
 
         <div class="ko-mobile-info-item">
-
             <p class="section-label">BEST TIME TO VISIT</p>
             <h3>April – October</h3>
-
             <p>
                 The dry season is generally the best period
                 for exploring Komodo. April to June brings
@@ -1825,78 +1711,62 @@
                 October can offer a quieter alternative
                 to the peak summer months.
             </p>
-
             <p>
                 July and August are popular, so expect
                 more visitors and higher demand for
                 accommodation and boats.
             </p>
-
         </div>
 
         <div class="ko-mobile-info-item">
-
             <p class="section-label">WEATHER &amp; CONDITIONS</p>
             <h3>Warm and tropical</h3>
-
             <p>
                 Expect warm temperatures throughout the
                 year. The drier months generally bring
                 sunnier days and more favourable conditions
                 for exploring the islands.
             </p>
-
             <p>
                 The wetter period typically falls between
                 November and March. Sea conditions can
                 vary, so keep some flexibility in your
                 sailing plans.
             </p>
-
         </div>
 
         <div class="ko-mobile-info-item">
-
             <p class="section-label">HOW LONG TO STAY</p>
             <h3>Five to six days</h3>
-
             <p>
                 We'd suggest allowing a couple of nights
                 at Ayana and then three days out on the
                 water aboard a liveaboard.
             </p>
-
             <p>
                 This gives you time to enjoy the hotel,
                 explore the national park and return to
                 Labuan Bajo without rushing the experience.
             </p>
-
         </div>
 
         <div class="ko-mobile-info-item">
-
             <p class="section-label">GETTING THERE</p>
             <h3>Via Labuan Bajo</h3>
-
             <p>
                 Labuan Bajo is the main gateway to Komodo
                 National Park. Its airport has domestic
                 connections, making it the natural
                 starting point for your visit.
             </p>
-
             <p>
                 Ayana makes a convenient base once you arrive.
             </p>
-
         </div>
 
         <div class="ko-mobile-info-item">
-
             <p class="section-label">GETTING AROUND</p>
             <h3>By boat</h3>
-
             <p>
                 The best way to experience the national
                 park is by water. A multi-day sailing
@@ -1904,36 +1774,29 @@
                 explore several islands and wake
                 somewhere different each morning.
             </p>
-
         </div>
 
         <div class="ko-mobile-info-item">
-
             <p class="section-label">WHO WILL LOVE IT</p>
             <h3>Adventure and relaxation</h3>
-
             <p>
                 Komodo works particularly well for
                 couples and families who enjoy a mix
                 of comfortable accommodation, wildlife,
                 snorkelling and adventure.
             </p>
-
             <p>
                 It is a wonderful alternative to a
                 conventional beach holiday.
             </p>
-
         </div>
 
     </div>
-
 </section>
 
 <!-- RECOMMENDATIONS -->
 
 <section class="ko-mobile-recommendations section">
-
     <div class="container">
 
         <div class="section-heading">
@@ -1942,98 +1805,76 @@
         </div>
 
         <article class="ko-mobile-recommendation">
-
             <p class="story-number">01</p>
-
             <h3><a href="partners.html#partner-ayana-komodo">Ayana Komodo</a></h3>
-
             <p>
                 Our choice of hotel in Labuan Bajo. Modern,
                 well-appointed rooms, wonderful sea views
                 and a jetty that provides a lovely setting
                 for sundowners.
             </p>
-
         </article>
 
         <article class="ko-mobile-recommendation">
-
             <p class="story-number">02</p>
-
             <h3><a href="partners.html#partner-samara">Samara</a></h3>
-
             <p>
                 Our three-day sailing experience. Fantastic
                 staff, superb food and the opportunity to
                 wake up in a different bay every morning.
                 A real highlight of the trip.
             </p>
-
         </article>
 
         <article class="ko-mobile-recommendation">
-
             <p class="story-number">03</p>
             <h3>Padar Island</h3>
-
             <p>
                 The climb is worth the effort. The views
                 across the distinctive bays and surrounding
                 islands are among the most memorable
                 sights in Komodo.
             </p>
-
         </article>
 
         <article class="ko-mobile-recommendation">
-
             <p class="story-number">04</p>
             <h3>Pink Beach</h3>
-
             <p>
                 A remarkable stretch of coastline.
                 The pink sand against the clear water
                 makes this one of the most distinctive
                 places in the national park.
             </p>
-
         </article>
 
         <article class="ko-mobile-recommendation">
-
             <p class="story-number">05</p>
             <h3>Komodo dragons</h3>
-
             <p>
                 Seeing the dragons in their natural
                 environment is an experience that makes
                 a visit to the region particularly special.
                 Always explore with an authorised park guide.
             </p>
-
         </article>
 
         <article class="ko-mobile-recommendation">
-
             <p class="story-number">06</p>
             <h3>Le Bajo</h3>
-
             <p>
                 A good reason to get out and enjoy
                 another side of Labuan Bajo when
                 you're back on land.
             </p>
-
         </article>
 
     </div>
-
 </section>
 
 <!-- OUR EDIT -->
 
 <section class="ko-mobile-journal section">
-
     <div class="container">
 
         <p class="section-label">OUR EDIT</p>
@@ -2062,15 +1903,12 @@
         </p>
 
     </div>
-
 </section>
 
 <!-- MAP -->
 
 <section class="edition-map section">
-
     <div class="container">
-
         <div class="edition-map-inner">
 
             <p class="section-label">OUR MAP</p>
@@ -2084,24 +1922,20 @@
             </p>
 
         </div>
-
     </div>
-
 </section>
 
 <!-- END -->
 
 <section class="edition-end">
-
     <a href="index.html" class="text-link">← Back to Home</a>
     <a href="editions.html" class="text-link">View All Editions →</a>
-
 </section>
 
 </main>
 
 <!-- =====================================================
-     SHARED SITE FOOTER
+     FOOTER
 ====================================================== -->
 
 <footer class="site-footer">
@@ -2121,13 +1955,11 @@
     </div>
 
     <nav class="footer-nav">
-
         <a href="index.html">Home</a>
         <a href="about.html">About</a>
         <a href="editions.html">Editions</a>
         <a href="journal.html">Journal</a>
         <a href="partners.html">Partners</a>
-
     </nav>
 
     <a href="https://www.instagram.com/theexpatedits/"
@@ -2146,33 +1978,33 @@
 </footer>
 
 <!-- =====================================================
-     MOBILE NAVIGATION
+     MOBILE NAVIGATION - JAVA STYLE
 ====================================================== -->
 
 <script>
 document.addEventListener("DOMContentLoaded", function () {
 
     const menuToggle = document.querySelector(".menu-toggle");
-    const mobileNav = document.querySelector(".mobile-nav");
+    const mobileNav = document.getElementById("mobile-navigation");
 
     if (!menuToggle || !mobileNav) return;
 
     function closeMenu() {
-        mobileNav.classList.remove("active");
-        menuToggle.classList.remove("active");
+        mobileNav.classList.remove("is-open");
+        menuToggle.classList.remove("is-open");
         menuToggle.setAttribute("aria-expanded", "false");
         menuToggle.setAttribute("aria-label", "Open navigation");
     }
 
     function openMenu() {
-        mobileNav.classList.add("active");
-        menuToggle.classList.add("active");
+        mobileNav.classList.add("is-open");
+        menuToggle.classList.add("is-open");
         menuToggle.setAttribute("aria-expanded", "true");
         menuToggle.setAttribute("aria-label", "Close navigation");
     }
 
     menuToggle.addEventListener("click", function () {
-        if (mobileNav.classList.contains("active")) {
+        if (mobileNav.classList.contains("is-open")) {
             closeMenu();
         } else {
             openMenu();

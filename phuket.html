@@ -5,8 +5,18 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Phuket | The Expat Edits</title>
-<meta name="description" content="Our Phuket guide. From the InterContinental and Kamala to Café del Mar, boat days, Bang Tao sunsets, restaurants and the growing music scene.">
+<title>Phuket Travel Guide | Hotels, Beaches &amp; Boat Days — The Expat Edits</title>
+<meta name="description" content="Our first-hand Phuket guide, from the InterContinental in Kamala and Café del Mar to boat days, Bang Tao sunsets, Baan Rim Pa and Rosewood Phuket.">
+
+<meta property="og:title" content="Phuket | The Expat Edits">
+<meta property="og:description" content="Beach days, boat trips and nights of music. Our personal guide to Phuket.">
+<meta property="og:type" content="article">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Phuket | The Expat Edits">
+<meta name="twitter:description" content="Beach days, boat trips and nights of music. Our personal guide to Phuket.">
+
+<meta name="theme-color" content="#090909">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,58 +29,70 @@
 
 /* =========================================================
    PHUKET
-   HOTEL-LED EDITORIAL EDITION
-   KOMODO MASTER ARCHITECTURE
+   KOMODO-STYLE EDITORIAL EDITION
 ========================================================= */
 
-.phuket-desktop { display:block; }
-.phuket-mobile { display:none; }
+.phuket-page {
+    --ph-width:min(1400px,calc(100% - 80px));
+    --ph-wide:min(1500px,calc(100% - 80px));
+    --ph-gap:24px;
+    --ph-line:rgba(255,255,255,.13);
+    --ph-line-strong:rgba(255,255,255,.2);
+}
 
-.ph-opening,
-.ph-editorial,
-.ph-info,
-.ph-recommendations,
-.ph-journal,
-.ph-map,
-.ph-end { box-sizing:border-box; }
-
-.ph-editorial img {
+.phuket-page img {
     display:block;
     width:100%;
     height:auto;
 }
 
-.ph-editorial-section { padding:70px 0; }
+.phuket-page .ph-container {
+    width:var(--ph-width);
+    margin:0 auto;
+}
 
-.ph-text p { margin-top:0; }
-.ph-text h2,
-.ph-text h3 { margin-top:0; }
+.phuket-page .ph-label {
+    font-size:.68rem;
+    letter-spacing:.16em;
+    text-transform:uppercase;
+    opacity:.68;
+    margin:0 0 17px;
+}
 
-.ph-rule {
+.phuket-page .ph-rule {
     width:42px;
     height:1px;
-    margin:20px 0;
     background:currentColor;
-    opacity:.65;
+    opacity:.6;
+    margin:22px 0;
 }
 
-.ph-opening-intro-copy { max-width:560px; }
+.phuket-page .ph-copy p {
+    margin-top:0;
+}
+
+.phuket-page .ph-section {
+    padding:90px 0;
+    border-top:1px solid var(--ph-line);
+}
+
+.phuket-page .ph-section-heading {
+    max-width:760px;
+    margin-bottom:55px;
+}
+
+.phuket-page .ph-section-heading h2 {
+    margin-top:0;
+    margin-bottom:20px;
+}
+
+.phuket-page .ph-section-heading p:last-child {
+    max-width:650px;
+}
 
 /* =========================================================
-   DESKTOP
+   OPENING
 ========================================================= */
-
-@media (min-width:769px) {
-
-:root {
-    --ph-width:min(1400px,calc(100% - 80px));
-    --ph-wide:min(1500px,calc(100% - 80px));
-    --ph-gap:22px;
-    --ph-line:rgba(255,255,255,.12);
-    --ph-line-strong:rgba(255,255,255,.16);
-}
-
-/* OPENING */
 
 .ph-opening {
     width:var(--ph-wide);
@@ -82,93 +104,86 @@
     align-items:center;
 }
 
-.ph-opening-hero {
+.ph-hero {
     position:relative;
     overflow:hidden;
-    width:100%;
     background:#090909;
 }
 
-.ph-opening-hero img {
-    display:block;
+.ph-hero img {
     width:100%;
     height:auto;
 }
 
-.ph-opening-hero::after {
+.ph-hero::after {
     content:"";
     position:absolute;
-    z-index:1;
     left:0;
     right:0;
     bottom:0;
-    height:38%;
+    height:42%;
     pointer-events:none;
     background:linear-gradient(
         to bottom,
         rgba(9,9,9,0) 0%,
-        rgba(9,9,9,.25) 35%,
-        rgba(9,9,9,.82) 100%
+        rgba(9,9,9,.25) 40%,
+        rgba(9,9,9,.85) 100%
     );
 }
 
-.ph-opening-hero .edition-hero-overlay {
+.ph-hero-overlay {
     position:absolute;
     z-index:2;
     left:55px;
     right:55px;
-    bottom:50px;
+    bottom:48px;
+}
+
+.ph-hero-overlay h1 {
+    margin:8px 0 10px;
+}
+
+.ph-hero-overlay .eyebrow {
+    margin:0;
+}
+
+.ph-hero-overlay .edition-hero-subtitle {
+    margin:0;
 }
 
 .ph-opening-intro {
-    display:flex;
-    flex-direction:column;
-    justify-content:center;
-    padding:50px 35px 50px 5px;
+    padding:45px 35px 45px 5px;
 }
 
-.ph-opening-intro h2 { margin:0 0 28px; }
-
-.ph-opening-intro-copy p { margin:0 0 20px; }
-.ph-opening-intro-copy p:last-child { margin-bottom:0; }
-
-/* EDITORIAL CANVAS */
-
-.ph-editorial {
-    width:var(--ph-width);
-    margin:0 auto;
+.ph-opening-intro h2 {
+    margin:0 0 28px;
 }
 
-.ph-grid {
-    display:grid;
-    grid-template-columns:repeat(12,minmax(0,1fr));
-    column-gap:var(--ph-gap);
-    row-gap:55px;
-    align-items:start;
+.ph-opening-intro-copy {
+    max-width:560px;
 }
 
-.ph-grid img {
-    display:block;
-    width:100%;
-    height:auto;
+.ph-opening-intro-copy p {
+    margin:0 0 20px;
 }
 
-.ph-text { align-self:center; }
-.ph-text .section-label { margin-bottom:12px; }
-
-/* HOTEL FEATURE */
-
-.ph-hotel {
-    padding:90px 0 100px;
-    border-top:1px solid var(--ph-line);
+.ph-opening-intro-copy p:last-child {
+    margin-bottom:0;
 }
+
+/* =========================================================
+   HOTEL FEATURE
+========================================================= */
 
 .ph-hotel-heading {
-    max-width:750px;
-    margin-bottom:60px;
+    max-width:760px;
+    margin-bottom:55px;
 }
 
-.ph-hotel-heading h2 { margin-bottom:20px; }
+.ph-hotel-heading h2 {
+    margin-top:0;
+    margin-bottom:18px;
+}
 
 .ph-hotel-layout {
     display:grid;
@@ -184,18 +199,21 @@
     align-items:start;
 }
 
-.ph-hotel-images img {
-    display:block;
-    width:100%;
-    height:auto;
+.ph-hotel-images img:last-child {
+    margin-top:65px;
 }
 
-.ph-hotel-images img:last-child { margin-top:65px; }
+.ph-hotel-copy {
+    max-width:550px;
+}
 
-.ph-hotel-copy { max-width:550px; }
-.ph-hotel-copy h3 { margin-top:0; }
-.ph-hotel-copy p { margin-top:0; }
-.ph-hotel-copy .ph-rule { margin:24px 0; }
+.ph-hotel-copy h3 {
+    margin-top:0;
+}
+
+.ph-hotel-copy p {
+    margin-top:0;
+}
 
 .ph-hotel-note {
     margin-top:30px;
@@ -203,39 +221,35 @@
     border-top:1px solid var(--ph-line);
 }
 
-/* HOTEL SETTING */
+/* =========================================================
+   KAMALA LOCATION
+========================================================= */
 
-.ph-hotel-setting {
+.ph-location-grid {
     display:grid;
     grid-template-columns:repeat(12,minmax(0,1fr));
-    gap:22px;
+    column-gap:var(--ph-gap);
+    row-gap:35px;
     align-items:start;
-    padding:30px 0 90px;
 }
 
-.ph-setting-text {
+.ph-location-copy {
     grid-column:1 / span 3;
-    padding-top:30px;
+    padding-top:25px;
 }
 
-.ph-setting-img1 { grid-column:4 / span 4; }
+.ph-location-image-one {
+    grid-column:4 / span 4;
+}
 
-.ph-setting-img2 {
+.ph-location-image-two {
     grid-column:8 / span 5;
     padding-top:65px;
 }
 
-/* KAMALA AND MUSIC */
-
-.ph-music {
-    padding:90px 0;
-    border-top:1px solid var(--ph-line);
-}
-
-.ph-music-heading {
-    max-width:750px;
-    margin-bottom:55px;
-}
+/* =========================================================
+   MUSIC
+========================================================= */
 
 .ph-music-layout {
     display:grid;
@@ -244,7 +258,13 @@
     align-items:center;
 }
 
-.ph-music-copy { max-width:530px; }
+.ph-music-copy {
+    max-width:540px;
+}
+
+.ph-music-copy h3 {
+    margin-top:0;
+}
 
 .ph-music-images {
     display:grid;
@@ -253,112 +273,152 @@
     align-items:start;
 }
 
-.ph-music-images img {
-    display:block;
-    width:100%;
-    height:auto;
+.ph-music-images img:last-child {
+    margin-top:65px;
 }
 
-.ph-music-images img:last-child { margin-top:65px; }
+/* =========================================================
+   LIFE ON THE WATER
+========================================================= */
 
-/* DESTINATION STORY */
-
-.ph-destination {
-    padding:90px 0;
-    border-top:1px solid var(--ph-line);
+.ph-water-intro {
+    max-width:720px;
+    margin-bottom:50px;
 }
 
-.ph-destination-grid {
+.ph-water-grid {
     display:grid;
-    grid-template-columns:repeat(12,minmax(0,1fr));
-    column-gap:var(--ph-gap);
-    row-gap:55px;
+    grid-template-columns:1.15fr .85fr;
+    gap:24px;
     align-items:start;
 }
 
-.ph-destination-grid img {
-    width:100%;
-    height:auto;
-    display:block;
+.ph-water-secondary {
+    padding-top:75px;
 }
 
-.ph-d1-text { grid-column:1 / span 3; padding-top:25px; }
-.ph-d1-img1 { grid-column:4 / span 5; }
-.ph-d1-img2 { grid-column:9 / span 4; padding-top:60px; }
-
-.ph-d2-img1 { grid-column:1 / span 4; }
-.ph-d2-text { grid-column:5 / span 3; padding:20px 5px 0; }
-.ph-d2-img2 { grid-column:8 / span 5; padding-top:45px; }
-
-.ph-d3-text { grid-column:1 / span 3; padding-top:20px; }
-.ph-d3-img1 { grid-column:4 / span 4; }
-.ph-d3-img2 { grid-column:8 / span 2; padding-top:55px; }
-.ph-d3-img3 { grid-column:10 / span 3; padding-top:10px; }
-
-.ph-d4-img1 { grid-column:1 / span 4; padding-top:25px; }
-.ph-d4-text { grid-column:5 / span 3; padding:15px 8px 0; }
-.ph-d4-img2 { grid-column:8 / span 5; padding-top:50px; }
-
-/* MORE PHOTOGRAPHY */
-
-.ph-more {
-    padding:75px 0 100px;
-    border-top:1px solid var(--ph-line);
+.ph-water-secondary p {
+    max-width:430px;
+    margin-top:25px;
 }
 
-.ph-more-grid {
+/* =========================================================
+   ISLANDS AND BEACHES
+========================================================= */
+
+.ph-island-grid {
     display:grid;
     grid-template-columns:repeat(12,minmax(0,1fr));
-    column-gap:22px;
-    row-gap:45px;
+    gap:24px;
     align-items:start;
 }
 
-.ph-more-grid img {
-    display:block;
-    width:100%;
-    height:auto;
+.ph-island-copy {
+    grid-column:1 / span 3;
+    padding-top:25px;
 }
 
-.ph-more-text { grid-column:1 / span 3; padding-top:25px; }
-.ph-more-img1 { grid-column:4 / span 4; }
-.ph-more-img2 { grid-column:8 / span 4; padding-top:55px; }
-.ph-more-img3 { grid-column:1 / span 4; padding-top:25px; }
-.ph-more-img4 { grid-column:5 / span 4; }
-.ph-more-img5 { grid-column:9 / span 4; padding-top:45px; }
+.ph-island-image-one {
+    grid-column:4 / span 5;
+}
 
-/* TRAVEL INFORMATION */
+.ph-island-image-two {
+    grid-column:9 / span 4;
+    padding-top:65px;
+}
+
+/* =========================================================
+   BANG TAO
+========================================================= */
+
+.ph-bangtao-grid {
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:75px;
+    align-items:center;
+}
+
+.ph-bangtao-copy {
+    max-width:530px;
+}
+
+/* =========================================================
+   FOOD AND EXPERIENCES
+========================================================= */
+
+.ph-food-grid {
+    display:grid;
+    grid-template-columns:repeat(12,minmax(0,1fr));
+    gap:24px;
+    align-items:start;
+}
+
+.ph-food-intro {
+    grid-column:1 / span 3;
+    padding-top:25px;
+}
+
+.ph-food-image {
+    grid-column:4 / span 5;
+}
+
+.ph-food-copy {
+    grid-column:9 / span 4;
+    padding-top:45px;
+}
+
+.ph-food-copy h3 {
+    margin-top:0;
+}
+
+.ph-food-copy p {
+    max-width:420px;
+}
+
+/* =========================================================
+   PLANNING
+========================================================= */
 
 .ph-info {
-    margin:30px 0 70px;
-    padding:65px 0;
+    padding:75px 0;
     border-top:1px solid var(--ph-line);
     border-bottom:1px solid var(--ph-line);
+    margin:20px 0 70px;
 }
 
 .ph-info-heading {
-    max-width:650px;
-    margin-bottom:45px;
+    max-width:680px;
+    margin-bottom:50px;
 }
 
 .ph-info-grid {
     display:grid;
     grid-template-columns:repeat(3,1fr);
-    gap:65px;
+    gap:55px 65px;
 }
 
-.ph-info-item h3 { margin:10px 0 12px; }
-.ph-info-item p { max-width:370px; }
-.ph-info-item .section-label { margin-bottom:10px; }
+.ph-info-item h3 {
+    margin:8px 0 13px;
+}
 
-/* RECOMMENDATIONS */
+.ph-info-item p {
+    max-width:370px;
+}
 
-.ph-recommendations { padding:30px 0 100px; }
+/* =========================================================
+   RECOMMENDATIONS
+========================================================= */
 
-.ph-recommendations-heading { margin-bottom:50px; }
+.ph-recommendations {
+    padding:30px 0 100px;
+}
+
+.ph-recommendations-heading {
+    margin-bottom:50px;
+}
 
 .ph-recommendation-list {
-    max-width:1000px;
+    max-width:1050px;
     border-top:1px solid var(--ph-line-strong);
 }
 
@@ -367,7 +427,7 @@
     grid-template-columns:70px 280px 1fr;
     column-gap:35px;
     align-items:start;
-    padding:30px 0;
+    padding:29px 0;
     border-bottom:1px solid var(--ph-line-strong);
 }
 
@@ -385,10 +445,12 @@
 
 .ph-recommendation p {
     margin:0;
-    max-width:550px;
+    max-width:560px;
 }
 
-/* OUR EDIT */
+/* =========================================================
+   OUR EDIT
+========================================================= */
 
 .ph-journal {
     display:grid;
@@ -399,21 +461,26 @@
     border-top:1px solid var(--ph-line);
 }
 
-.ph-journal-copy p { margin-top:0; }
+.ph-journal-copy p {
+    margin-top:0;
+}
 
-/* MAP */
+/* =========================================================
+   MAP AND END
+========================================================= */
 
-.ph-map { padding:80px 0 70px; }
-.ph-map-inner { max-width:650px; }
+.ph-map {
+    padding:80px 0 70px;
+}
 
-/* END */
+.ph-map-inner {
+    max-width:680px;
+}
 
 .ph-end {
     display:flex;
     justify-content:space-between;
     padding:35px 0 70px;
-}
-
 }
 
 /* =========================================================
@@ -422,45 +489,247 @@
 
 @media (max-width:768px) {
 
-.phuket-desktop { display:none; }
-.phuket-mobile { display:block; }
+.phuket-page {
+    --ph-width:calc(100% - 42px);
+    --ph-wide:100%;
+}
 
-.ph-mobile-hotel { padding:55px 0; }
-
-.ph-mobile-hotel img,
-.ph-mobile-music img,
-.ph-mobile-story img,
-.ph-mobile-more img {
-    display:block;
+.ph-opening {
     width:100%;
-    height:auto;
+    display:flex;
+    flex-direction:column;
+    gap:0;
+    padding:0 0 55px;
+    align-items:stretch;
+}
+
+.ph-hero {
+    width:100%;
+}
+
+.ph-hero-overlay {
+    left:25px;
+    right:25px;
+    bottom:25px;
+}
+
+.ph-opening-intro {
+    padding:45px 21px 10px;
+}
+
+.ph-opening-intro h2 {
     margin-bottom:22px;
 }
 
-.ph-mobile-hotel-copy { padding:25px 0 0; }
-.ph-mobile-music { padding:55px 0; }
-.ph-mobile-story { padding:55px 0; }
-.ph-mobile-story-copy { padding:20px 0 30px; }
-.ph-mobile-info { padding:55px 0; }
-.ph-mobile-info-item { margin-bottom:35px; }
-.ph-mobile-info-item:last-child { margin-bottom:0; }
-.ph-mobile-recommendations { padding:55px 0; }
-
-.ph-mobile-recommendation {
-    padding:25px 0;
-    border-bottom:1px solid rgba(255,255,255,.16);
+.ph-opening-intro-copy p {
+    margin-bottom:17px;
 }
 
-.ph-mobile-recommendation h3 { margin:8px 0 12px; }
-.ph-mobile-journal { padding:55px 0; }
-.ph-mobile-more { padding:55px 0; }
+.ph-section {
+    padding:58px 0;
+}
+
+.ph-section-heading {
+    margin-bottom:32px;
+}
+
+.ph-section-heading h2 {
+    margin-bottom:16px;
+}
+
+.ph-hotel-heading {
+    margin-bottom:30px;
+}
+
+.ph-hotel-layout {
+    display:flex;
+    flex-direction:column;
+    gap:28px;
+    align-items:stretch;
+}
+
+.ph-hotel-images {
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.ph-hotel-images img:last-child {
+    margin-top:0;
+}
+
+.ph-hotel-copy {
+    max-width:none;
+}
+
+.ph-hotel-note {
+    margin-top:22px;
+    padding-top:18px;
+}
+
+.ph-location-grid {
+    display:flex;
+    flex-direction:column;
+    gap:22px;
+}
+
+.ph-location-copy {
+    padding-top:0;
+}
+
+.ph-location-image-two {
+    padding-top:0;
+}
+
+.ph-music-layout {
+    display:flex;
+    flex-direction:column;
+    gap:30px;
+}
+
+.ph-music-copy {
+    max-width:none;
+}
+
+.ph-music-images {
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.ph-music-images img:last-child {
+    margin-top:0;
+}
+
+.ph-water-intro {
+    margin-bottom:30px;
+}
+
+.ph-water-grid {
+    display:flex;
+    flex-direction:column;
+    gap:22px;
+}
+
+.ph-water-secondary {
+    padding-top:0;
+}
+
+.ph-water-secondary p {
+    max-width:none;
+    margin-top:20px;
+}
+
+.ph-island-grid {
+    display:flex;
+    flex-direction:column;
+    gap:22px;
+}
+
+.ph-island-copy {
+    padding-top:0;
+}
+
+.ph-island-image-two {
+    padding-top:0;
+}
+
+.ph-bangtao-grid {
+    display:flex;
+    flex-direction:column;
+    gap:28px;
+}
+
+.ph-bangtao-copy {
+    max-width:none;
+}
+
+.ph-food-grid {
+    display:flex;
+    flex-direction:column;
+    gap:25px;
+}
+
+.ph-food-intro {
+    padding-top:0;
+}
+
+.ph-food-copy {
+    padding-top:0;
+}
+
+.ph-food-copy p {
+    max-width:none;
+}
+
+.ph-info {
+    margin:0 0 45px;
+    padding:55px 0;
+}
+
+.ph-info-heading {
+    margin-bottom:35px;
+}
+
+.ph-info-grid {
+    display:flex;
+    flex-direction:column;
+    gap:32px;
+}
+
+.ph-info-item p {
+    max-width:none;
+}
+
+.ph-recommendations {
+    padding:10px 0 60px;
+}
+
+.ph-recommendations-heading {
+    margin-bottom:30px;
+}
+
+.ph-recommendation {
+    display:block;
+    padding:24px 0;
+}
+
+.ph-rec-number {
+    display:block;
+    padding:0;
+    margin-bottom:10px;
+}
+
+.ph-recommendation h3 {
+    margin:0 0 11px;
+    font-size:1.25rem;
+}
+
+.ph-journal {
+    display:block;
+    padding:55px 0;
+}
+
+.ph-journal-copy {
+    margin-top:28px;
+}
+
+.ph-map {
+    padding:55px 0 45px;
+}
+
+.ph-end {
+    padding:25px 0 55px;
+    gap:20px;
+    flex-wrap:wrap;
+}
 
 }
 
 </style>
 </head>
 
-<body class="edition-page">
+<body class="edition-page phuket-page">
 
 <!-- =====================================================
      HEADER
@@ -478,90 +747,82 @@
 <a href="about.html">About</a>
 </nav>
 
-<button class="menu-toggle" type="button" aria-label="Open navigation">
+<button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
 <span></span>
 <span></span>
 <span></span>
 </button>
 
+<nav class="mobile-nav" aria-label="Mobile navigation">
+<a href="editions.html">Editions</a>
+<a href="index-new.html#journal">Journal</a>
+<a href="index-new.html#map">Map</a>
+<a href="about.html">About</a>
+</nav>
+
 </div>
 </header>
 
+<main>
+
 <!-- =====================================================
-     DESKTOP EDITION
+     OPENING
 ====================================================== -->
-
-<main class="phuket-desktop">
-
-<!-- OPENING -->
 
 <section class="ph-opening">
 
-<div class="ph-opening-hero">
+<div class="ph-hero">
 
 <img src="phukethero.jpeg" alt="Phuket and the Andaman Sea" loading="eager">
 
-<div class="edition-hero-overlay">
+<div class="ph-hero-overlay">
 <p class="eyebrow">THAILAND</p>
 <h1>Phuket</h1>
-<p class="edition-hero-subtitle">
-Beach days, boat trips &amp; nights of music.
-</p>
+<p class="edition-hero-subtitle">Beach days, boat trips &amp; nights of music.</p>
 </div>
 
 </div>
 
 <div class="ph-opening-intro">
 
-<p class="section-label">OUR PHUKET</p>
+<p class="ph-label">OUR PHUKET</p>
 
 <h2>A little bit of everything. And always a reason to return.</h2>
 
 <div class="ph-opening-intro-copy">
 
 <p>
-Phuket has become one of our favourite regular escapes from Singapore.
-It is close enough for a weekend away, but once we arrive there is
-always plenty to fill the days. Good hotels, great restaurants,
-beautiful beaches and an increasingly exciting music scene.
+Phuket has become one of our favourite regular escapes from Singapore. It is close enough for a weekend away, but once we arrive there is always plenty to fill the days. Good hotels, great restaurants, beautiful beaches and an increasingly exciting music scene.
 </p>
 
 <p>
-We particularly enjoy staying around Kamala, where the
-InterContinental gives us a fantastic base on the beach.
-Café del Mar is just nearby, and we have increasingly found ourselves
-planning weekends around the DJs playing there.
+We particularly enjoy staying around Kamala, where the InterContinental gives us a fantastic base on the beach. Café del Mar is nearby, and we have increasingly found ourselves planning weekends around the DJs playing there.
 </p>
 
 <p>
-But Phuket is not just about the evenings. We love hiring a boat
-with friends and family, exploring the islands and caves, swimming
-in the clear water and enjoying long afternoons on the beach.
-Add Bang Tao sunsets and some excellent places to eat, and it is
-easy to see why we keep coming back.
+But Phuket is not just about the evenings. We love hiring a boat with friends and family, exploring the islands and caves, swimming in the clear water and enjoying long afternoons on the beach. Add Bang Tao sunsets and some excellent places to eat, and it is easy to see why we keep coming back.
 </p>
 
 </div>
 </div>
 </section>
 
-<div class="ph-editorial">
+<div class="ph-container">
 
 <!-- =====================================================
-     THE STAY — INTERCONTINENTAL
+     THE STAY
 ====================================================== -->
 
-<section class="ph-hotel">
+<section class="ph-section">
 
 <div class="ph-hotel-heading">
 
-<p class="section-label">THE STAY</p>
+<p class="ph-label">THE STAY</p>
 
 <h2>InterContinental Phuket Resort.</h2>
 
 <p>
-Our preferred base around Kamala, and a location that makes
-a Phuket weekend particularly easy to enjoy.
+Our preferred base around Kamala, and a location that makes a Phuket weekend particularly easy to enjoy.
 </p>
 
 </div>
@@ -576,144 +837,109 @@ a Phuket weekend particularly easy to enjoy.
 
 </div>
 
-<div class="ph-hotel-copy">
+<div class="ph-hotel-copy ph-copy">
 
-<p class="section-label">OUR EXPERIENCE</p>
+<p class="ph-label">OUR EXPERIENCE</p>
 
 <h3>A superb location on the beach.</h3>
 
 <div class="ph-rule"></div>
 
 <p>
-The InterContinental is a hotel we particularly enjoy.
-Its position on Kamala Beach is a big part of the appeal.
-It gives us a lovely place to stay while keeping us close
-to some of the best spots to eat, drink and spend time
-around this part of Phuket.
+The InterContinental is a hotel we particularly enjoy. Its position on Kamala Beach is a big part of the appeal. It gives us a lovely place to stay while keeping us close to some of the best spots to eat, drink and spend time around this part of Phuket.
 </p>
 
 <p>
-We like the fact that we can enjoy a relaxed morning,
-have a coffee by the beach and then decide how the day
-will unfold. There is no need to travel far to find
-somewhere good for lunch or a drink.
+We like the fact that we can enjoy a relaxed morning, have a coffee by the beach and then decide how the day will unfold. There is no need to travel far to find somewhere good for lunch or a drink.
 </p>
 
 <p>
-Café del Mar is close by, which is another reason
-the location works so well for us. We can enjoy the
-beach during the day and then head out for music
-and an evening with friends.
+Café del Mar is close by, which is another reason the location works so well for us. We can enjoy the beach during the day and then head out for music and an evening with friends.
 </p>
 
 <p>
-For anyone visiting Phuket who wants a comfortable
-hotel with a great west-coast location, this is
-somewhere we would certainly recommend considering.
+For anyone visiting Phuket who wants a comfortable hotel with a great west-coast location, this is somewhere we would certainly recommend considering.
 </p>
 
 <div class="ph-hotel-note">
 <p>
-For us, the combination of the beach, the nearby
-restaurants and the atmosphere around Kamala
-makes this a particularly good base for a weekend
-in Phuket.
+For us, the combination of the beach, nearby restaurants and the atmosphere around Kamala makes this a particularly good base for a weekend in Phuket.
 </p>
 </div>
 
 </div>
 </div>
-</section>
-
-<!-- HOTEL SETTING -->
-
-<section class="ph-hotel-setting">
-
-<div class="ph-text ph-setting-text">
-
-<p class="section-label">THE LOCATION</p>
-
-<h3>Kamala, with everything close at hand.</h3>
-
-<div class="ph-rule"></div>
-
-<p>
-One of the best things about staying here is the
-choice nearby. You have the beach, places to eat,
-beach bars and Café del Mar all within easy reach.
-</p>
-
-<p>
-It is a location that lets you enjoy Phuket at
-your own pace, whether that means a quiet morning
-or a much livelier evening.
-</p>
-
-</div>
-
-<img class="ph-setting-img1" src="phuket15.jpeg" alt="The beach at Phuket" loading="lazy">
-
-<img class="ph-setting-img2" src="phuket13.jpeg" alt="Catch Beach Club" loading="lazy">
-
 </section>
 
 <!-- =====================================================
-     KAMALA AND MUSIC
+     KAMALA
 ====================================================== -->
 
-<section class="ph-music">
+<section class="ph-section">
 
-<div class="ph-music-heading">
-
-<p class="section-label">THE MUSIC</p>
-
-<h2>Phuket is becoming the Ibiza of Asia.</h2>
-
+<div class="ph-section-heading">
+<p class="ph-label">THE LOCATION</p>
+<h2>Kamala, with everything close at hand.</h2>
 <p>
-One of the reasons we love coming to Phuket for weekends
-is the growing music scene. There are some fantastic
-international acts coming through, and it has become
-a real part of the island's appeal for us.
+One of the best things about staying here is the choice nearby. You have the beach, places to eat, beach bars and Café del Mar all within easy reach. It is a location that lets you enjoy Phuket at your own pace, whether that means a quiet morning or a much livelier evening.
 </p>
+</div>
 
+<div class="ph-location-grid">
+
+<div class="ph-location-copy ph-copy">
+<h3>A good place to settle into the island.</h3>
+<div class="ph-rule"></div>
+<p>
+Kamala works particularly well for us because it offers a little of everything without feeling as though you need to spend the whole day travelling around. The beach is right there, and there are plenty of options nearby when it is time to eat, have a drink or head out for the evening.
+</p>
+</div>
+
+<img class="ph-location-image-one" src="phuket15.jpeg" alt="The beach and coastline at Phuket" loading="lazy">
+
+<img class="ph-location-image-two" src="phuket13.jpeg" alt="Catch Beach Club in Phuket" loading="lazy">
+
+</div>
+</section>
+
+<!-- =====================================================
+     MUSIC
+====================================================== -->
+
+<section class="ph-section">
+
+<div class="ph-section-heading">
+<p class="ph-label">THE MUSIC</p>
+<h2>Phuket is becoming the Ibiza of Asia.</h2>
+<p>
+One of the reasons we love coming to Phuket for weekends is the growing music scene. There are some fantastic international acts coming through, and it has become a real part of the island's appeal for us.
+</p>
 </div>
 
 <div class="ph-music-layout">
 
-<div class="ph-music-copy">
+<div class="ph-music-copy ph-copy">
 
-<p class="section-label">KAMALA NIGHTS</p>
+<p class="ph-label">KAMALA NIGHTS</p>
 
 <h3>Beach afternoons that turn into nights out.</h3>
 
 <div class="ph-rule"></div>
 
 <p>
-Café del Mar is one of our favourite places to spend
-time when we are in Phuket. It is right by Kamala
-Beach and has become a familiar part of our weekends
-on the island.
+Café del Mar is one of our favourite places to spend time when we are in Phuket. It is right by Kamala Beach and has become a familiar part of our weekends on the island.
 </p>
 
 <p>
-We particularly enjoy travelling over when there
-is a DJ we want to see. Phuket is attracting more
-and more international names, and the quality
-of the acts coming through is making the island
-increasingly exciting for anyone who enjoys
-electronic music.
+We particularly enjoy travelling over when there is a DJ we want to see. Phuket is attracting more and more international names, and the quality of the acts coming through is making the island increasingly exciting for anyone who enjoys electronic music.
 </p>
 
 <p>
-It is a different sort of weekend from Singapore.
-You can spend the afternoon by the sea, enjoy
-a good dinner and then find yourself dancing
-well into the evening.
+It is a different sort of weekend from Singapore. You can spend the afternoon by the sea, enjoy a good dinner and then find yourself dancing well into the evening.
 </p>
 
 <p>
-For us, that combination is a big part of what
-makes Phuket so appealing.
+For us, that combination is a big part of what makes Phuket so appealing.
 </p>
 
 </div>
@@ -729,219 +955,182 @@ makes Phuket so appealing.
 </section>
 
 <!-- =====================================================
-     DESTINATION STORY
+     LIFE ON THE WATER
 ====================================================== -->
 
-<section class="ph-destination">
+<section class="ph-section">
 
-<div class="section-heading">
-<p>BEYOND THE HOTEL</p>
-<h2>Discovering Phuket.</h2>
-</div>
+<div class="ph-water-intro">
 
-<div class="ph-destination-grid">
+<p class="ph-label">LIFE ON THE WATER</p>
 
-<!-- BOAT DAYS -->
-
-<div class="ph-text ph-d1-text">
-
-<p class="section-label">LIFE ON THE WATER</p>
-
-<h3>Our favourite way to explore.</h3>
-
-<div class="ph-rule"></div>
+<h2>Our favourite way to explore.</h2>
 
 <p>
-We love hiring a boat when we are in Phuket,
-particularly when we have friends and family
-with us. It gives everyone the freedom to
-explore the coastline, find quieter spots
-and spend the day swimming.
-</p>
-
-<p>
-Some of our favourite memories have been
-made away from the main beaches.
+Some of our best Phuket days have been spent away from the main beaches. We love hiring a boat with friends and family, giving everyone the freedom to explore the coastline, find quieter spots and spend the day swimming.
 </p>
 
 </div>
 
-<img class="ph-d1-img1" src="phuket2.jpeg" alt="A boat hired for exploring Phuket" loading="lazy">
+<div class="ph-water-grid">
 
-<img class="ph-d1-img2" src="phuket6.jpeg" alt="Boating with friends and family" loading="lazy">
+<img src="phuket2.jpeg" alt="A boat hired for exploring Phuket" loading="lazy">
 
-<!-- CAVES AND ISLANDS -->
+<div class="ph-water-secondary ph-copy">
 
-<img class="ph-d2-img1" src="phuket4.jpeg" alt="Limestone caves and clear water near Phuket" loading="lazy">
-
-<div class="ph-text ph-d2-text">
-
-<p class="section-label">THE CAVES</p>
-
-<h3>A different side of the Andaman Sea.</h3>
-
-<div class="ph-rule"></div>
+<img src="phuket6.jpeg" alt="Boating with friends and family around Phuket" loading="lazy">
 
 <p>
-Getting out on the water opens up a completely
-different side of the region. We have enjoyed
-exploring the cave areas, dramatic limestone
-landscapes and beautiful stretches of water.
-</p>
-
-<p>
-Being able to stop for a swim in that clear
-blue-green sea is one of the real highlights.
+Getting out on the water changes the pace of a trip. There is time to take in the scenery, stop for a swim and enjoy the day without having to follow a fixed plan.
 </p>
 
 </div>
+</div>
+</section>
 
-<img class="ph-d2-img2" src="phuket5.jpeg" alt="Exploring the green waters and limestone scenery" loading="lazy">
+<!-- =====================================================
+     CAVES AND ISLANDS
+====================================================== -->
 
-<!-- BEACHES -->
+<section class="ph-section">
 
-<div class="ph-text ph-d3-text">
+<div class="ph-section-heading">
+<p class="ph-label">THE ISLANDS</p>
+<h2>A different side of the Andaman Sea.</h2>
+<p>
+Getting out on the water opens up a completely different side of the region. We have enjoyed exploring the cave areas, dramatic limestone landscapes and beautiful stretches of water. Being able to stop for a swim in that clear blue-green sea is one of the real highlights.
+</p>
+</div>
 
-<p class="section-label">THE ISLANDS</p>
+<div class="ph-island-grid">
 
+<div class="ph-island-copy ph-copy">
 <h3>Somewhere to slow down.</h3>
-
 <div class="ph-rule"></div>
-
 <p>
-There is something special about finding
-a quiet stretch of beach away from the
-busier parts of the island.
+There is something special about finding a quiet stretch of beach away from the busier parts of the island. A boat day gives you the chance to enjoy the scenery, swim and spend time together without having to follow a fixed plan.
 </p>
+</div>
 
-<p>
-A boat day gives you the chance to enjoy
-the scenery, swim and spend time together
-without having to follow a fixed plan.
-</p>
+<img class="ph-island-image-one" src="phuket4.jpeg" alt="Limestone caves and clear water near Phuket" loading="lazy">
+
+<img class="ph-island-image-two" src="phuket5.jpeg" alt="Exploring the green waters and limestone scenery" loading="lazy">
 
 </div>
 
-<img class="ph-d3-img1" src="phuket7.jpeg" alt="A tropical island near Phuket" loading="lazy">
+<div class="ph-water-grid" style="margin-top:55px;">
 
-<img class="ph-d3-img2" src="phuket3.jpeg" alt="Exploring Phuket and its local surroundings" loading="lazy">
+<img src="phuket7.jpeg" alt="A tropical island near Phuket" loading="lazy">
 
-<img class="ph-d3-img3" src="phuket1.jpeg" alt="Thai food in Phuket" loading="lazy">
-
-<!-- BANG TAO -->
-
-<img class="ph-d4-img1" src="phuket12.jpeg" alt="Sunset on Bang Tao Beach" loading="lazy">
-
-<div class="ph-text ph-d4-text">
-
-<p class="section-label">BANG TAO</p>
-
-<h3>Sunsets worth staying for.</h3>
-
-<div class="ph-rule"></div>
-
+<div class="ph-water-secondary ph-copy">
+<img src="phuket3.jpeg" alt="Local surroundings and island life in Phuket" loading="lazy">
 <p>
-We also enjoy spending time around Bang Tao.
-It has a different feel from Kamala, with
-good restaurants, beach spots and a relaxed
-atmosphere.
+The best part is often having the time to stop, look around and enjoy wherever the day takes you.
 </p>
-
-<p>
-The sunsets here are particularly lovely.
-Image 12 captures exactly why it is worth
-staying on the beach as the day comes to
-an end.
-</p>
-
 </div>
-
-<img class="ph-d4-img2" src="phuket15.jpeg" alt="The coastline and beach at Phuket" loading="lazy">
 
 </div>
 </section>
 
 <!-- =====================================================
-     FOOD AND PLACES
+     BANG TAO
 ====================================================== -->
 
-<section class="ph-more">
+<section class="ph-section">
 
-<div class="section-heading">
-<p>FOOD &amp; EXPERIENCES</p>
-<h2>Good food, good company and a few favourites.</h2>
-</div>
+<div class="ph-bangtao-grid">
 
-<div class="ph-more-grid">
+<div class="ph-bangtao-copy ph-copy">
 
-<div class="ph-text ph-more-text">
+<p class="ph-label">BANG TAO</p>
 
-<p class="section-label">THE DINING SCENE</p>
-
-<h3>Make time to explore beyond the hotel.</h3>
+<h2>Sunsets worth staying for.</h2>
 
 <div class="ph-rule"></div>
 
 <p>
-Phuket has some excellent places to eat.
-We enjoy trying different restaurants
-when we visit, from Thai food with
-a view to relaxed lunches by the sea.
+We also enjoy spending time around Bang Tao. It has a different feel from Kamala, with good restaurants, beach spots and a relaxed atmosphere.
+</p>
+
+<p>
+The sunsets here are particularly lovely. It is worth staying on the beach as the day comes to an end, taking in the changing light and enjoying a slower end to the afternoon.
 </p>
 
 </div>
 
-<img class="ph-more-img1" src="phuket10.jpeg" alt="Dining and hospitality in Phuket" loading="lazy">
+<img src="phuket12.jpeg" alt="Sunset on Bang Tao Beach" loading="lazy">
 
-<img class="ph-more-img2" src="phuket13.jpeg" alt="Catch Beach Club in Phuket" loading="lazy">
+</div>
+</section>
 
-<img class="ph-more-img3" src="phuket1.jpeg" alt="Thai food in Phuket" loading="lazy">
+<!-- =====================================================
+     FOOD AND EXPERIENCES
+====================================================== -->
 
-<div class="ph-text ph-more-img4">
+<section class="ph-section">
 
-<p class="section-label">OUR RESTAURANT PICKS</p>
+<div class="ph-section-heading">
+
+<p class="ph-label">FOOD &amp; EXPERIENCES</p>
+
+<h2>Good food, good company and a few favourites.</h2>
+
+<p>
+Phuket has some excellent places to eat. We enjoy trying different restaurants when we visit, from Thai food with a view to relaxed lunches by the sea. It is worth making time to explore beyond the hotel.
+</p>
+
+</div>
+
+<div class="ph-food-grid">
+
+<div class="ph-food-intro ph-copy">
+
+<h3>The dining scene.</h3>
+
+<div class="ph-rule"></div>
+
+<p>
+Whether it is a long lunch or dinner overlooking the water, some of our favourite moments in Phuket have been as much about the setting as the food.
+</p>
+
+</div>
+
+<img class="ph-food-image" src="phuket1.jpeg" alt="Thai food in Phuket" loading="lazy">
+
+<div class="ph-food-copy ph-copy">
+
+<p class="ph-label">A FEW FAVOURITES</p>
 
 <h3>Baan Rim Pa.</h3>
 
 <p>
-Baan Rim Pa is a restaurant we would
-recommend to anyone visiting Phuket.
-Set high on the cliff, it offers
-wonderful views across the sea and
-is a particularly lovely place to enjoy
-Thai food as the sun goes down.
+Baan Rim Pa is a restaurant we would recommend to anyone visiting Phuket. Set high on the cliff, it offers wonderful views across the sea and is a particularly lovely place to enjoy Thai food as the sun goes down.
 </p>
 
 <p>
-It is the sort of setting that makes
-dinner feel like part of the experience
-rather than simply somewhere to eat.
+It is the sort of setting that makes dinner feel like part of the experience rather than simply somewhere to eat.
 </p>
 
-</div>
-
-<div class="ph-text ph-more-img5">
-
-<p class="section-label">A LONG LUNCH</p>
+<div class="ph-rule"></div>
 
 <h3>Rosewood Phuket.</h3>
 
 <p>
-We also enjoy heading to the Rosewood
-for lunch. It is a lovely setting and
-somewhere we like taking friends when
-they visit Phuket.
+We also enjoy heading to the Rosewood for lunch. It is a lovely setting and somewhere we like taking friends when they visit Phuket.
 </p>
 
 <p>
-It makes for a particularly enjoyable
-afternoon, whether you are staying
-there or simply visiting for a meal.
+It makes for a particularly enjoyable afternoon, whether you are staying there or simply visiting for a meal.
 </p>
 
 </div>
 
 </div>
+
+<div style="max-width:700px;margin:55px auto 0;">
+<img src="phuket10.jpeg" alt="Dining and hospitality in Phuket" loading="lazy">
+</div>
+
 </section>
 
 <!-- =====================================================
@@ -952,15 +1141,12 @@ there or simply visiting for a meal.
 
 <div class="ph-info-heading">
 
-<p class="section-label">PLANNING YOUR VISIT</p>
+<p class="ph-label">PLANNING YOUR VISIT</p>
 
 <h2>How to make the most of Phuket.</h2>
 
 <p>
-Phuket works particularly well as a short break,
-but there is plenty to do if you allow yourself
-a little more time. These are a few things
-we would consider when planning a visit.
+Phuket works particularly well as a short break, but there is plenty to do if you allow yourself a little more time. These are a few things we would consider when planning a visit.
 </p>
 
 </div>
@@ -968,88 +1154,51 @@ we would consider when planning a visit.
 <div class="ph-info-grid">
 
 <div class="ph-info-item">
-
-<p class="section-label">WHERE TO STAY</p>
+<p class="ph-label">WHERE TO STAY</p>
 <h3>Kamala Beach</h3>
-
 <p>
-We particularly like the InterContinental.
-The location makes it easy to enjoy the beach,
-restaurants and nearby beach clubs without
-spending too much time travelling around.
+We particularly like the InterContinental. The location makes it easy to enjoy the beach, restaurants and nearby beach clubs without spending too much time travelling around.
 </p>
-
 </div>
 
 <div class="ph-info-item">
-
-<p class="section-label">OTHER AREAS</p>
+<p class="ph-label">OTHER AREAS</p>
 <h3>Bang Tao</h3>
-
 <p>
-Bang Tao offers a different atmosphere,
-with a good choice of restaurants,
-beach spots and beautiful sunsets.
-It is well worth spending time here.
+Bang Tao offers a different atmosphere, with a good choice of restaurants, beach spots and beautiful sunsets. It is well worth spending time here.
 </p>
-
 </div>
 
 <div class="ph-info-item">
-
-<p class="section-label">BEST TIME TO VISIT</p>
+<p class="ph-label">BEST TIME TO VISIT</p>
 <h3>November – April</h3>
-
 <p>
-The dry season generally offers the
-most reliable beach weather, with
-warmer, sunnier days and more favourable
-conditions for getting out on the water.
+The dry season generally offers the most reliable beach weather, with warmer, sunnier days and more favourable conditions for getting out on the water.
 </p>
-
 </div>
 
 <div class="ph-info-item">
-
-<p class="section-label">GETTING THERE</p>
+<p class="ph-label">GETTING THERE</p>
 <h3>Easy from Singapore</h3>
-
 <p>
-One of Phuket's biggest advantages
-for us is how easy it is to reach
-from Singapore. It is a very practical
-destination for a long weekend.
+One of Phuket's biggest advantages for us is how easy it is to reach from Singapore. It is a very practical destination for a long weekend.
 </p>
-
 </div>
 
 <div class="ph-info-item">
-
-<p class="section-label">GETTING AROUND</p>
+<p class="ph-label">GETTING AROUND</p>
 <h3>By car and by boat</h3>
-
 <p>
-A car or driver makes it easier to
-explore different parts of the island.
-For the coastline and surrounding
-islands, hiring a boat is a highlight.
+A car or driver makes it easier to explore different parts of the island. For the coastline and surrounding islands, hiring a boat is a highlight.
 </p>
-
 </div>
 
 <div class="ph-info-item">
-
-<p class="section-label">WHO WILL LOVE IT</p>
+<p class="ph-label">WHO WILL LOVE IT</p>
 <h3>Families, friends and couples</h3>
-
 <p>
-Phuket has a lot to offer different
-types of travellers. From family
-boat days and beach time to restaurants,
-hotels and music, there is plenty
-to make a trip your own.
+Phuket has a lot to offer different types of travellers. From family boat days and beach time to restaurants, hotels and music, there is plenty to make a trip your own.
 </p>
-
 </div>
 
 </div>
@@ -1063,7 +1212,8 @@ to make a trip your own.
 
 <div class="ph-recommendations-heading">
 
-<p class="section-label">OUR RECOMMENDATIONS</p>
+<p class="ph-label">OUR RECOMMENDATIONS</p>
+
 <h2>Places &amp; experiences we return to.</h2>
 
 </div>
@@ -1074,11 +1224,7 @@ to make a trip your own.
 <span class="ph-rec-number">01</span>
 <h3>InterContinental Phuket</h3>
 <p>
-Our preferred base around Kamala.
-A superb beach location, close to
-great places to eat and drink, and
-a lovely hotel from which to enjoy
-this part of Phuket.
+Our preferred base around Kamala. A superb beach location, close to great places to eat and drink, and a lovely hotel from which to enjoy this part of Phuket.
 </p>
 </article>
 
@@ -1086,10 +1232,7 @@ this part of Phuket.
 <span class="ph-rec-number">02</span>
 <h3>Café del Mar</h3>
 <p>
-One of our favourite places for
-music and evenings out. We enjoy
-planning weekends around the
-international DJs who come through.
+One of our favourite places for music and evenings out. We enjoy planning weekends around the international DJs who come through.
 </p>
 </article>
 
@@ -1097,10 +1240,7 @@ international DJs who come through.
 <span class="ph-rec-number">03</span>
 <h3>Baan Rim Pa</h3>
 <p>
-A wonderful setting on the cliff,
-with views across the sea and
-excellent Thai food. Particularly
-special as the sun goes down.
+A wonderful setting on the cliff, with views across the sea and excellent Thai food. Particularly special as the sun goes down.
 </p>
 </article>
 
@@ -1108,9 +1248,7 @@ special as the sun goes down.
 <span class="ph-rec-number">04</span>
 <h3>Rosewood Phuket</h3>
 <p>
-A lovely place to visit for lunch.
-We enjoy taking friends here to
-experience the hotel and its setting.
+A lovely place to visit for lunch. We enjoy taking friends here to experience the hotel and its setting.
 </p>
 </article>
 
@@ -1118,10 +1256,7 @@ experience the hotel and its setting.
 <span class="ph-rec-number">05</span>
 <h3>Bang Tao Beach</h3>
 <p>
-A great change of scene from
-Kamala, with good restaurants,
-beach spots and some beautiful
-sunsets.
+A great change of scene from Kamala, with good restaurants, beach spots and some beautiful sunsets.
 </p>
 </article>
 
@@ -1129,10 +1264,7 @@ sunsets.
 <span class="ph-rec-number">06</span>
 <h3>Boat days</h3>
 <p>
-Hire a boat with friends and family
-and explore the coastline, caves
-and islands. Swimming in the
-clear water is a real highlight.
+Hire a boat with friends and family and explore the coastline, caves and islands. Swimming in the clear water is a real highlight.
 </p>
 </article>
 
@@ -1140,11 +1272,7 @@ clear water is a real highlight.
 <span class="ph-rec-number">07</span>
 <h3>Phuket's music scene</h3>
 <p>
-Keep an eye on the DJ calendar.
-The island is attracting some
-fantastic international acts and
-is becoming an increasingly
-exciting destination for music.
+Keep an eye on the DJ calendar. The island is attracting some fantastic international acts and is becoming an increasingly exciting destination for music.
 </p>
 </article>
 
@@ -1159,7 +1287,7 @@ exciting destination for music.
 
 <div>
 
-<p class="section-label">OUR EDIT</p>
+<p class="ph-label">OUR EDIT</p>
 
 <h2>Phuket. A weekend that can be whatever you want it to be.</h2>
 
@@ -1168,39 +1296,23 @@ exciting destination for music.
 <div class="ph-journal-copy">
 
 <p>
-We keep returning to Phuket because it gives us
-exactly what we want from a short escape from
-Singapore. It is easy to reach, there are some
-great places to stay and there is always
-something happening.
+We keep returning to Phuket because it gives us exactly what we want from a short escape from Singapore. It is easy to reach, there are some great places to stay and there is always something happening.
 </p>
 
 <p>
-The InterContinental in Kamala is our preferred
-base. We love being on the beach, having good
-restaurants close by and being within easy reach
-of Café del Mar. The music scene is becoming
-a real attraction, and we enjoy travelling over
-when there are DJs we particularly want to see.
+The InterContinental in Kamala is our preferred base. We love being on the beach, having good restaurants close by and being within easy reach of Café del Mar. The music scene is becoming a real attraction, and we enjoy travelling over when there are DJs we particularly want to see.
 </p>
 
 <p>
-But some of our best days are spent on the water.
-Hiring a boat with friends and family, exploring
-the caves and islands and finding somewhere
-to swim is hard to beat.
+But some of our best days are spent on the water. Hiring a boat with friends and family, exploring the caves and islands and finding somewhere to swim is hard to beat.
 </p>
 
 <p>
-Then there is Bang Tao, the sunsets, Baan Rim Pa
-and the occasional long lunch at Rosewood.
-Phuket offers so many different ways to spend
-a few days away.
+Then there is Bang Tao, the sunsets, Baan Rim Pa and the occasional long lunch at Rosewood. Phuket offers so many different ways to spend a few days away.
 </p>
 
 <p>
-For us, it is one of those destinations that
-never really gets old. We will keep coming back.
+For us, it is one of those destinations that never really gets old. We will keep coming back.
 </p>
 
 </div>
@@ -1214,15 +1326,12 @@ never really gets old. We will keep coming back.
 
 <div class="ph-map-inner">
 
-<p class="section-label">OUR MAP</p>
+<p class="ph-label">OUR MAP</p>
 
 <h2>Phuket.</h2>
 
 <p>
-Kamala, Bang Tao and the coastline and places
-we keep returning to. From our favourite hotel
-and restaurants to the beaches, boat trips
-and music venues that make Phuket special.
+Kamala, Bang Tao and the coastline and places we keep returning to. From our favourite hotel and restaurants to the beaches, boat trips and music venues that make Phuket special.
 </p>
 
 </div>
@@ -1236,683 +1345,6 @@ and music venues that make Phuket special.
 </section>
 
 </div>
-</main>
-
-<!-- =====================================================
-     MOBILE EDITION
-====================================================== -->
-
-<main class="phuket-mobile">
-
-<!-- HERO -->
-
-<section class="edition-hero" style="background-image:url('phukethero.jpeg');">
-
-<div class="edition-hero-overlay">
-<p class="eyebrow">THAILAND</p>
-<h1>Phuket</h1>
-<p class="edition-hero-subtitle">
-Beach days, boat trips &amp; nights of music.
-</p>
-</div>
-
-</section>
-
-<!-- INTRO -->
-
-<section class="edition-intro section">
-
-<div class="container">
-
-<div class="edition-intro-inner">
-
-<p class="section-label">OUR PHUKET</p>
-
-<h2>A little bit of everything. And always a reason to return.</h2>
-
-<div class="edition-intro-text">
-
-<p>
-Phuket has become one of our favourite regular
-escapes from Singapore. It is close enough for
-a weekend away, but once we arrive there is
-always plenty to fill the days. Good hotels,
-great restaurants, beautiful beaches and an
-increasingly exciting music scene.
-</p>
-
-<p>
-We particularly enjoy staying around Kamala,
-where the InterContinental gives us a fantastic
-base on the beach. Café del Mar is just nearby,
-and we have increasingly found ourselves
-planning weekends around the DJs playing there.
-</p>
-
-<p>
-But Phuket is not just about the evenings.
-We love hiring a boat with friends and family,
-exploring the islands and caves, swimming in
-the clear water and enjoying long afternoons
-on the beach.
-</p>
-
-</div>
-</div>
-</div>
-</section>
-
-<!-- INTERCONTINENTAL -->
-
-<section class="ph-mobile-hotel section">
-
-<div class="container">
-
-<p class="section-label">THE STAY</p>
-
-<h2>InterContinental Phuket Resort.</h2>
-
-<p>
-Our preferred base around Kamala, and a location
-that makes a Phuket weekend particularly easy
-to enjoy.
-</p>
-
-<img src="phuket11.jpeg" alt="The InterContinental Phuket Resort" loading="lazy">
-
-<img src="phuket14.jpeg" alt="Coffee overlooking the beach at the InterContinental" loading="lazy">
-
-<div class="ph-mobile-hotel-copy">
-
-<p class="section-label">OUR EXPERIENCE</p>
-
-<h3>A superb location on the beach.</h3>
-
-<p>
-The InterContinental is a hotel we particularly
-enjoy. Its position on Kamala Beach is a big
-part of the appeal. It gives us a lovely place
-to stay while keeping us close to some of the
-best spots to eat, drink and spend time around
-this part of Phuket.
-</p>
-
-<p>
-We like the fact that we can enjoy a relaxed
-morning, have a coffee by the beach and then
-decide how the day will unfold. There is no
-need to travel far to find somewhere good
-for lunch or a drink.
-</p>
-
-<p>
-Café del Mar is close by, which is another
-reason the location works so well for us.
-We can enjoy the beach during the day and
-then head out for music and an evening
-with friends.
-</p>
-
-<p>
-For anyone visiting Phuket who wants a
-comfortable hotel with a great west-coast
-location, this is somewhere we would
-certainly recommend considering.
-</p>
-
-</div>
-
-<img src="phuket15.jpeg" alt="The beach at Phuket" loading="lazy">
-
-<img src="phuket13.jpeg" alt="Catch Beach Club" loading="lazy">
-
-<p class="section-label">THE LOCATION</p>
-
-<h3>Kamala, with everything close at hand.</h3>
-
-<p>
-One of the best things about staying here
-is the choice nearby. You have the beach,
-places to eat, beach bars and Café del Mar
-all within easy reach.
-</p>
-
-<p>
-It is a location that lets you enjoy Phuket
-at your own pace, whether that means a
-quiet morning or a much livelier evening.
-</p>
-
-</div>
-</section>
-
-<!-- MUSIC -->
-
-<section class="ph-mobile-music section">
-
-<div class="container">
-
-<p class="section-label">THE MUSIC</p>
-
-<h2>Phuket is becoming the Ibiza of Asia.</h2>
-
-<p>
-One of the reasons we love coming to Phuket
-for weekends is the growing music scene.
-There are some fantastic international acts
-coming through, and it has become a real
-part of the island's appeal for us.
-</p>
-
-<img src="phuket8.jpeg" alt="Time at Café del Mar in Phuket" loading="lazy">
-
-<p class="section-label">KAMALA NIGHTS</p>
-
-<h3>Beach afternoons that turn into nights out.</h3>
-
-<p>
-Café del Mar is one of our favourite places
-to spend time when we are in Phuket. It is
-right by Kamala Beach and has become a
-familiar part of our weekends on the island.
-</p>
-
-<p>
-We particularly enjoy travelling over when
-there is a DJ we want to see. Phuket is
-attracting more and more international names,
-and the quality of the acts coming through
-is making the island increasingly exciting
-for anyone who enjoys electronic music.
-</p>
-
-<img src="phuket9.jpeg" alt="DJ performing in Phuket" loading="lazy">
-
-<p>
-It is a different sort of weekend from
-Singapore. You can spend the afternoon
-by the sea, enjoy a good dinner and then
-find yourself dancing well into the evening.
-</p>
-
-<p>
-For us, that combination is a big part
-of what makes Phuket so appealing.
-</p>
-
-</div>
-</section>
-
-<!-- DESTINATION STORY -->
-
-<section class="ph-mobile-story section">
-
-<div class="container">
-
-<div class="section-heading">
-<p>BEYOND THE HOTEL</p>
-<h2>Discovering Phuket.</h2>
-</div>
-
-<!-- BOAT DAYS -->
-
-<div class="ph-mobile-story-copy">
-
-<p class="section-label">LIFE ON THE WATER</p>
-
-<h3>Our favourite way to explore.</h3>
-
-<p>
-We love hiring a boat when we are in Phuket,
-particularly when we have friends and family
-with us. It gives everyone the freedom to
-explore the coastline, find quieter spots
-and spend the day swimming.
-</p>
-
-</div>
-
-<img src="phuket2.jpeg" alt="A boat hired for exploring Phuket" loading="lazy">
-
-<img src="phuket6.jpeg" alt="Boating with friends and family" loading="lazy">
-
-<!-- CAVES -->
-
-<div class="ph-mobile-story-copy">
-
-<p class="section-label">THE CAVES</p>
-
-<h3>A different side of the Andaman Sea.</h3>
-
-<p>
-Getting out on the water opens up a completely
-different side of the region. We have enjoyed
-exploring the cave areas, dramatic limestone
-landscapes and beautiful stretches of water.
-</p>
-
-<p>
-Being able to stop for a swim in that clear
-blue-green sea is one of the real highlights.
-</p>
-
-</div>
-
-<img src="phuket4.jpeg" alt="Limestone caves and clear water near Phuket" loading="lazy">
-
-<img src="phuket5.jpeg" alt="Exploring the green waters and limestone scenery" loading="lazy">
-
-<!-- ISLANDS -->
-
-<div class="ph-mobile-story-copy">
-
-<p class="section-label">THE ISLANDS</p>
-
-<h3>Somewhere to slow down.</h3>
-
-<p>
-There is something special about finding
-a quiet stretch of beach away from the
-busier parts of the island.
-</p>
-
-<p>
-A boat day gives you the chance to enjoy
-the scenery, swim and spend time together
-without having to follow a fixed plan.
-</p>
-
-</div>
-
-<img src="phuket7.jpeg" alt="A tropical island near Phuket" loading="lazy">
-
-<img src="phuket3.jpeg" alt="Exploring Phuket and its local surroundings" loading="lazy">
-
-<!-- BANG TAO -->
-
-<div class="ph-mobile-story-copy">
-
-<p class="section-label">BANG TAO</p>
-
-<h3>Sunsets worth staying for.</h3>
-
-<p>
-We also enjoy spending time around Bang Tao.
-It has a different feel from Kamala, with
-good restaurants, beach spots and a relaxed
-atmosphere.
-</p>
-
-<p>
-The sunsets here are particularly lovely.
-It is worth staying on the beach as the
-day comes to an end.
-</p>
-
-</div>
-
-<img src="phuket12.jpeg" alt="Sunset on Bang Tao Beach" loading="lazy">
-
-<img src="phuket15.jpeg" alt="The coastline and beach at Phuket" loading="lazy">
-
-</div>
-</section>
-
-<!-- FOOD AND PLACES -->
-
-<section class="ph-mobile-more section">
-
-<div class="container">
-
-<div class="section-heading">
-<p>FOOD &amp; EXPERIENCES</p>
-<h2>Good food, good company and a few favourites.</h2>
-</div>
-
-<img src="phuket1.jpeg" alt="Thai food in Phuket" loading="lazy">
-
-<div class="ph-mobile-story-copy">
-
-<p class="section-label">THE DINING SCENE</p>
-
-<h3>Make time to explore beyond the hotel.</h3>
-
-<p>
-Phuket has some excellent places to eat.
-We enjoy trying different restaurants
-when we visit, from Thai food with a
-view to relaxed lunches by the sea.
-</p>
-
-</div>
-
-<img src="phuket10.jpeg" alt="Dining and hospitality in Phuket" loading="lazy">
-
-<img src="phuket13.jpeg" alt="Catch Beach Club in Phuket" loading="lazy">
-
-<div class="ph-mobile-story-copy">
-
-<p class="section-label">OUR RESTAURANT PICKS</p>
-
-<h3>Baan Rim Pa.</h3>
-
-<p>
-Baan Rim Pa is a restaurant we would
-recommend to anyone visiting Phuket.
-Set high on the cliff, it offers wonderful
-views across the sea and is a particularly
-lovely place to enjoy Thai food as the
-sun goes down.
-</p>
-
-<p>
-It is the sort of setting that makes
-dinner feel like part of the experience
-rather than simply somewhere to eat.
-</p>
-
-</div>
-
-<div class="ph-mobile-story-copy">
-
-<p class="section-label">A LONG LUNCH</p>
-
-<h3>Rosewood Phuket.</h3>
-
-<p>
-We also enjoy heading to the Rosewood
-for lunch. It is a lovely setting and
-somewhere we like taking friends when
-they visit Phuket.
-</p>
-
-<p>
-It makes for a particularly enjoyable
-afternoon, whether you are staying
-there or simply visiting for a meal.
-</p>
-
-</div>
-
-</div>
-</section>
-
-<!-- PLANNING -->
-
-<section class="ph-mobile-info section">
-
-<div class="container">
-
-<p class="section-label">PLANNING YOUR VISIT</p>
-
-<h2>How to make the most of Phuket.</h2>
-
-<p>
-Phuket works particularly well as a short
-break, but there is plenty to do if you
-allow yourself a little more time.
-</p>
-
-<div class="ph-mobile-info-item">
-
-<p class="section-label">WHERE TO STAY</p>
-<h3>Kamala Beach</h3>
-
-<p>
-We particularly like the InterContinental.
-The location makes it easy to enjoy the
-beach, restaurants and nearby beach clubs
-without spending too much time travelling.
-</p>
-
-</div>
-
-<div class="ph-mobile-info-item">
-
-<p class="section-label">OTHER AREAS</p>
-<h3>Bang Tao</h3>
-
-<p>
-Bang Tao offers a different atmosphere,
-with a good choice of restaurants,
-beach spots and beautiful sunsets.
-</p>
-
-</div>
-
-<div class="ph-mobile-info-item">
-
-<p class="section-label">BEST TIME TO VISIT</p>
-<h3>November – April</h3>
-
-<p>
-The dry season generally offers the
-most reliable beach weather, with warmer,
-sunnier days and more favourable conditions
-for getting out on the water.
-</p>
-
-</div>
-
-<div class="ph-mobile-info-item">
-
-<p class="section-label">GETTING THERE</p>
-<h3>Easy from Singapore</h3>
-
-<p>
-One of Phuket's biggest advantages
-for us is how easy it is to reach
-from Singapore. It is a very practical
-destination for a long weekend.
-</p>
-
-</div>
-
-<div class="ph-mobile-info-item">
-
-<p class="section-label">GETTING AROUND</p>
-<h3>By car and by boat</h3>
-
-<p>
-A car or driver makes it easier to
-explore different parts of the island.
-For the coastline and surrounding
-islands, hiring a boat is a highlight.
-</p>
-
-</div>
-
-<div class="ph-mobile-info-item">
-
-<p class="section-label">WHO WILL LOVE IT</p>
-<h3>Families, friends and couples</h3>
-
-<p>
-Phuket has a lot to offer different
-types of travellers. From family boat
-days and beach time to restaurants,
-hotels and music, there is plenty
-to make a trip your own.
-</p>
-
-</div>
-
-</div>
-</section>
-
-<!-- RECOMMENDATIONS -->
-
-<section class="ph-mobile-recommendations section">
-
-<div class="container">
-
-<div class="section-heading">
-<p>OUR RECOMMENDATIONS</p>
-<h2>Places &amp; experiences we return to.</h2>
-</div>
-
-<article class="ph-mobile-recommendation">
-<p class="story-number">01</p>
-<h3>InterContinental Phuket</h3>
-<p>
-Our preferred base around Kamala.
-A superb beach location, close to
-great places to eat and drink, and
-a lovely hotel from which to enjoy
-this part of Phuket.
-</p>
-</article>
-
-<article class="ph-mobile-recommendation">
-<p class="story-number">02</p>
-<h3>Café del Mar</h3>
-<p>
-One of our favourite places for
-music and evenings out. We enjoy
-planning weekends around the
-international DJs who come through.
-</p>
-</article>
-
-<article class="ph-mobile-recommendation">
-<p class="story-number">03</p>
-<h3>Baan Rim Pa</h3>
-<p>
-A wonderful setting on the cliff,
-with views across the sea and
-excellent Thai food. Particularly
-special as the sun goes down.
-</p>
-</article>
-
-<article class="ph-mobile-recommendation">
-<p class="story-number">04</p>
-<h3>Rosewood Phuket</h3>
-<p>
-A lovely place to visit for lunch.
-We enjoy taking friends here to
-experience the hotel and its setting.
-</p>
-</article>
-
-<article class="ph-mobile-recommendation">
-<p class="story-number">05</p>
-<h3>Bang Tao Beach</h3>
-<p>
-A great change of scene from
-Kamala, with good restaurants,
-beach spots and some beautiful
-sunsets.
-</p>
-</article>
-
-<article class="ph-mobile-recommendation">
-<p class="story-number">06</p>
-<h3>Boat days</h3>
-<p>
-Hire a boat with friends and family
-and explore the coastline, caves
-and islands. Swimming in the
-clear water is a real highlight.
-</p>
-</article>
-
-<article class="ph-mobile-recommendation">
-<p class="story-number">07</p>
-<h3>Phuket's music scene</h3>
-<p>
-Keep an eye on the DJ calendar.
-The island is attracting some
-fantastic international acts and
-is becoming an increasingly
-exciting destination for music.
-</p>
-</article>
-
-</div>
-</section>
-
-<!-- OUR EDIT -->
-
-<section class="ph-mobile-journal section">
-
-<div class="container">
-
-<p class="section-label">OUR EDIT</p>
-
-<h2>Phuket. A weekend that can be whatever you want it to be.</h2>
-
-<p>
-We keep returning to Phuket because it gives us
-exactly what we want from a short escape from
-Singapore. It is easy to reach, there are some
-great places to stay and there is always
-something happening.
-</p>
-
-<p>
-The InterContinental in Kamala is our preferred
-base. We love being on the beach, having good
-restaurants close by and being within easy reach
-of Café del Mar. The music scene is becoming
-a real attraction, and we enjoy travelling over
-when there are DJs we particularly want to see.
-</p>
-
-<p>
-But some of our best days are spent on the water.
-Hiring a boat with friends and family, exploring
-the caves and islands and finding somewhere
-to swim is hard to beat.
-</p>
-
-<p>
-Then there is Bang Tao, the sunsets, Baan Rim Pa
-and the occasional long lunch at Rosewood.
-Phuket offers so many different ways to spend
-a few days away.
-</p>
-
-<p>
-For us, it is one of those destinations that
-never really gets old. We will keep coming back.
-</p>
-
-</div>
-</section>
-
-<!-- MAP -->
-
-<section class="edition-map section">
-
-<div class="container">
-
-<div class="edition-map-inner">
-
-<p class="section-label">OUR MAP</p>
-
-<h2>Phuket.</h2>
-
-<p>
-Kamala, Bang Tao and the coastline and places
-we keep returning to. From our favourite hotel
-and restaurants to the beaches, boat trips
-and music venues that make Phuket special.
-</p>
-
-</div>
-</div>
-</section>
-
-<!-- END -->
-
-<section class="edition-end">
-
-<a href="/" class="text-link">← Back to Home</a>
-<a href="editions.html" class="text-link">View All Editions →</a>
-
-</section>
-
 </main>
 
 <!-- =====================================================
@@ -1946,6 +1378,51 @@ Instagram
 
 </div>
 </footer>
+
+<!-- =====================================================
+     MOBILE NAVIGATION
+====================================================== -->
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const menuToggle = document.querySelector(".menu-toggle");
+    const mobileNav = document.querySelector(".mobile-nav");
+
+    if (!menuToggle || !mobileNav) return;
+
+    function closeMenu() {
+        menuToggle.classList.remove("active");
+        mobileNav.classList.remove("active");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.setAttribute("aria-label", "Open navigation");
+    }
+
+    menuToggle.addEventListener("click", function () {
+        const isOpen = mobileNav.classList.toggle("active");
+
+        menuToggle.classList.toggle("active", isOpen);
+        menuToggle.setAttribute("aria-expanded", String(isOpen));
+        menuToggle.setAttribute(
+            "aria-label",
+            isOpen ? "Close navigation" : "Open navigation"
+        );
+    });
+
+    mobileNav.querySelectorAll("a").forEach(function (link) {
+        link.addEventListener("click", closeMenu);
+    });
+
+    document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape") closeMenu();
+    });
+
+    window.addEventListener("resize", function () {
+        if (window.innerWidth > 768) closeMenu();
+    });
+
+});
+</script>
 
 </body>
 </html>

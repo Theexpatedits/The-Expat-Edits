@@ -1,12 +1,29 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Lombok | The Expat Edits</title>
-<meta name="description" content="Discover Lombok with The Expat Edits. Our first-hand guide to Lobster Bay, Segara, the Oberoi, Pondok Santi, the Gili Islands and the laid-back life of southern Lombok.">
+<title>Lombok Travel Guide | Boutique Hotels &amp; Gili Islands | The Expat Edits</title>
+
+<meta name="description" content="Explore Lombok with The Expat Edits. Our first-hand travel guide to Lobster Bay, Segara, The Oberoi, Pondok Santi, Kuta and the three Gili Islands. Discover our favourite hotels, beaches and experiences.">
+<meta name="author" content="The Expat Edits">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#242320">
+
+<meta property="og:type" content="article">
+<meta property="og:title" content="Lombok | The Expat Edits">
+<meta property="og:description" content="Boutique stays, beautiful beaches and island life. Discover our Lombok experience, from Lobster Bay and Segara to the Gili Islands.">
+<meta property="og:image" content="lombokhero.jpeg">
+<meta property="og:image:alt" content="The turquoise waters and islands of Lombok">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Lombok | The Expat Edits">
+<meta name="twitter:description" content="Our first-hand guide to Lombok, its boutique hotels, southern coastline and the Gili Islands.">
+<meta name="twitter:image" content="lombokhero.jpeg">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -26,11 +43,25 @@
 .lombok-desktop { display:block; }
 .lombok-mobile { display:none; }
 
+.lb-opening,
+.lb-editorial,
+.lb-info,
+.lb-recommendations,
+.lb-journal,
+.lb-map,
+.lb-end { box-sizing:border-box; }
+
 .lb-editorial img {
     display:block;
     width:100%;
     height:auto;
 }
+
+.lb-editorial-section { padding:70px 0; }
+
+.lb-text p { margin-top:0; }
+.lb-text h2,
+.lb-text h3 { margin-top:0; }
 
 .lb-rule {
     width:42px;
@@ -40,9 +71,12 @@
     opacity:.65;
 }
 
-.lb-text p { margin-top:0; }
-.lb-text h2,
-.lb-text h3 { margin-top:0; }
+.lb-section-intro {
+    max-width:720px;
+    margin:0 0 55px;
+}
+
+.lb-section-intro p:last-child { margin-bottom:0; }
 
 /* =========================================================
    DESKTOP
@@ -121,13 +155,11 @@
 
 .lb-opening-intro-copy { max-width:560px; }
 
-.lb-opening-intro-copy p {
-    margin:0 0 20px;
-}
+.lb-opening-intro-copy p { margin:0 0 20px; }
 
 .lb-opening-intro-copy p:last-child { margin-bottom:0; }
 
-/* EDITORIAL CANVAS */
+/* EDITORIAL */
 
 .lb-editorial {
     width:var(--lb-width);
@@ -236,6 +268,8 @@
     margin-bottom:55px;
 }
 
+.lb-segara-heading h2 { margin-bottom:20px; }
+
 .lb-segara-layout {
     display:grid;
     grid-template-columns:.85fr 1.15fr;
@@ -262,7 +296,7 @@
 .lb-segara-images img:last-child { margin-top:65px; }
 
 /* =========================================================
-   NORTH LOMBOK / GILIS
+   THE OBEROI AND PONDOK SANTI
 ========================================================= */
 
 .lb-north {
@@ -274,6 +308,8 @@
     max-width:750px;
     margin-bottom:55px;
 }
+
+.lb-north-heading h2 { margin-bottom:20px; }
 
 .lb-north-layout {
     display:grid;
@@ -300,6 +336,12 @@
 
 .lb-north-images img:last-child { margin-top:65px; }
 
+.lb-north-note {
+    margin-top:30px;
+    padding-top:22px;
+    border-top:1px solid var(--lb-line);
+}
+
 /* =========================================================
    DESTINATION STORY
 ========================================================= */
@@ -323,13 +365,13 @@
     display:block;
 }
 
-/* ROAD */
+/* JOURNEY */
 
 .lb-d1-text { grid-column:1 / span 3; padding-top:25px; }
 .lb-d1-img1 { grid-column:4 / span 5; }
 .lb-d1-img2 { grid-column:9 / span 4; padding-top:60px; }
 
-/* COAST */
+/* SIMPLE STOPS */
 
 .lb-d2-img1 { grid-column:1 / span 4; }
 .lb-d2-text { grid-column:5 / span 3; padding:20px 5px 0; }
@@ -349,7 +391,7 @@
 .lb-d4-img2 { grid-column:7 / span 3; }
 .lb-d4-img3 { grid-column:10 / span 3; padding-top:50px; }
 
-/* ISLAND LIFE */
+/* GILIS */
 
 .lb-d5-text { grid-column:1 / span 3; padding-top:25px; }
 .lb-d5-img1 { grid-column:4 / span 4; }
@@ -363,7 +405,7 @@
 .lb-d6-img2 { grid-column:8 / span 5; padding-top:40px; }
 
 /* =========================================================
-   TRAVEL INFORMATION
+   PLANNING
 ========================================================= */
 
 .lb-info {
@@ -455,9 +497,17 @@
 
 }
 
-/* =========================================================
+/* =====================================================
+   MOBILE NAVIGATION
+===================================================== */
+
+.mobile-nav {
+    display:none;
+}
+
+/* =====================================================
    MOBILE
-========================================================= */
+===================================================== */
 
 @media (max-width:768px) {
 
@@ -520,6 +570,74 @@
 
 .lb-mobile-journal { padding:55px 0; }
 
+/* MOBILE MENU */
+
+.mobile-nav {
+    display:none;
+    position:absolute;
+    top:100%;
+    left:0;
+    right:0;
+    z-index:1000;
+    padding:25px 30px 30px;
+    background:#111;
+    border-top:1px solid rgba(255,255,255,.12);
+    border-bottom:1px solid rgba(255,255,255,.12);
+    flex-direction:column;
+    gap:22px;
+}
+
+.mobile-nav.is-open {
+    display:flex;
+}
+
+.mobile-nav a {
+    display:block;
+    text-decoration:none;
+}
+
+}
+
+/* =====================================================
+   MOBILE MENU — EXPLICIT JAVA-STYLE OVERRIDE
+   Preserves the black dropdown background and spacing.
+===================================================== */
+
+@media (max-width:768px) {
+
+    header.site-header .mobile-nav {
+        display:none !important;
+        position:absolute !important;
+        top:100% !important;
+        left:0 !important;
+        right:0 !important;
+        width:100% !important;
+        box-sizing:border-box !important;
+        z-index:10000 !important;
+
+        padding:25px 30px 30px !important;
+
+        background:#111111 !important;
+        border-top:1px solid rgba(255,255,255,.12) !important;
+        border-bottom:1px solid rgba(255,255,255,.12) !important;
+
+        flex-direction:column !important;
+        gap:22px !important;
+    }
+
+    header.site-header .mobile-nav.is-open {
+        display:flex !important;
+    }
+
+    header.site-header .mobile-nav a {
+        display:block !important;
+        color:#eeeeee !important;
+        text-decoration:none !important;
+        padding:0 !important;
+        margin:0 !important;
+        font-size:1rem !important;
+    }
+
 }
 
 </style>
@@ -527,27 +645,42 @@
 
 <body class="edition-page">
 
-<!-- HEADER -->
+<!-- HEADER — MATCHES KOMODO / JAVA -->
 
 <header class="site-header">
-<div class="site-header-inner">
 
-<a href="/" class="site-logo">THE EXPAT EDITS</a>
+    <div class="site-header-inner">
 
-<nav class="site-nav">
-<a href="editions.html">Editions</a>
-<a href="index-new.html#journal">Journal</a>
-<a href="index-new.html#map">Map</a>
-<a href="index-new.html#about">About</a>
-</nav>
+        <a href="index.html" class="site-logo">THE EXPAT EDITS</a>
 
-<button class="menu-toggle" type="button" aria-label="Open navigation">
-<span></span>
-<span></span>
-<span></span>
-</button>
+        <nav class="site-nav" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="editions.html">Editions</a>
+            <a href="journal.html">Journal</a>
+            <a href="partners.html">Partners</a>
+        </nav>
 
-</div>
+        <button class="menu-toggle"
+                type="button"
+                aria-label="Open navigation"
+                aria-expanded="false"
+                aria-controls="mobile-navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+    </div>
+
+    <nav class="mobile-nav" id="mobile-navigation" aria-label="Mobile navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="editions.html">Editions</a>
+        <a href="journal.html">Journal</a>
+        <a href="partners.html">Partners</a>
+    </nav>
+
 </header>
 
 
@@ -561,140 +694,156 @@
 
 <section class="lb-opening">
 
-<div class="lb-opening-hero">
+    <div class="lb-opening-hero">
 
-<img src="lombokhero.jpeg" alt="The turquoise waters and islands of Lombok" loading="eager">
+        <img src="lombokhero.jpeg"
+             alt="The turquoise waters and islands of Lombok"
+             loading="eager">
 
-<div class="edition-hero-overlay">
-<p class="eyebrow">INDONESIA</p>
-<h1>Lombok</h1>
-<p class="edition-hero-subtitle">
-Beaches, islands &amp; the slower side of Indonesia.
-</p>
-</div>
+        <div class="edition-hero-overlay">
 
-</div>
+            <p class="eyebrow">OUR LOMBOK</p>
 
-<div class="lb-opening-intro">
+            <h1>Lombok</h1>
 
-<p class="section-label">OUR LOMBOK</p>
+            <p class="edition-hero-subtitle">
+                Beaches, islands &amp; the slower side of Indonesia.
+            </p>
 
-<h2>An island made for exploring. And somewhere we kept wanting to return to.</h2>
+        </div>
 
-<div class="lb-opening-intro-copy">
+    </div>
 
-<p>
-Lombok is an island we loved exploring. Rather than choosing
-one hotel and staying put, we moved around, discovering
-different coastlines, little places to eat and some wonderful
-spots to stay along the way.
-</p>
+    <div class="lb-opening-intro">
 
-<p>
-We began in the south east at Lobster Bay, a family-run
-villa retreat where our own private pool and the walk down
-to a secluded beach made it very easy to settle in.
-From there we travelled west to Segara, a small collection
-of bungalows with a lovely beachfront restaurant.
-</p>
+        <p class="section-label">OUR LOMBOK</p>
 
-<p>
-Further north, The Oberoi gave us a base for discovering
-the three Gili Islands. We loved jumping between them by
-spider boat, before enjoying the quieter side of Gili T
-at Pondok Santi.
-</p>
+        <h2>An island made for exploring. And somewhere we kept wanting to return to.</h2>
 
-<p>
-And then there was Kuta. Coffee shops, surfboards,
-skateboarders, beach stops and the boys learning to surf.
-Lombok gave us a little bit of everything, and that is
-exactly what made it such a memorable trip.
-</p>
+        <div class="lb-opening-intro-copy">
 
-</div>
-</div>
+            <p>
+                Lombok is an island we loved exploring. Rather than
+                choosing one hotel and staying put, we moved around,
+                discovering different coastlines, little places to
+                eat and some wonderful spots to stay along the way.
+            </p>
+
+            <p>
+                We began in the south east at Lobster Bay, a family-run
+                villa retreat where our own private pool and the walk
+                down to a secluded beach made it very easy to settle in.
+                From there we travelled west to Segara, a small
+                collection of bungalows with a lovely beachfront
+                restaurant.
+            </p>
+
+            <p>
+                Further north, The Oberoi gave us a base for discovering
+                the three Gili Islands. We loved jumping between them
+                by spider boat, before enjoying the quieter side of
+                Gili T at Pondok Santi.
+            </p>
+
+            <p>
+                And then there was Kuta. Coffee shops, surfboards,
+                skateboarders, beach stops and the boys learning
+                to surf. Lombok gave us a little bit of everything,
+                and that is exactly what made it such a memorable trip.
+            </p>
+
+        </div>
+
+    </div>
+
 </section>
 
 
 <div class="lb-editorial">
 
-
 <!-- =====================================================
      LOBSTER BAY
 ====================================================== -->
 
-<section class="lb-hotel">
+<section class="lb-hotel" id="partner-lobster-bay">
 
-<div class="lb-hotel-heading">
+    <div class="lb-hotel-heading">
 
-<p class="section-label">THE FIRST STAY · SOUTH EAST LOMBOK</p>
+        <p class="section-label">THE FIRST STAY · SOUTH EAST LOMBOK</p>
 
-<h2>Lobster Bay.</h2>
+        <h2>Lobster Bay.</h2>
 
-<p>
-A private villa retreat, a beautiful setting and the sort
-of welcome that makes you feel at home almost immediately.
-</p>
+        <p>
+            A private villa retreat, a beautiful setting and the
+            sort of welcome that makes you feel at home almost
+            immediately.
+        </p>
 
-</div>
+    </div>
 
-<div class="lb-hotel-layout">
+    <div class="lb-hotel-layout">
 
-<div class="lb-hotel-images">
+        <div class="lb-hotel-images">
 
-<img src="lombok28.jpeg" alt="Private pool villa at Lobster Bay" loading="lazy">
+            <img src="lombok28.jpeg"
+                 alt="Private pool villa at Lobster Bay"
+                 loading="lazy">
 
-<img src="lombok27.jpeg" alt="Sunset at Lobster Bay" loading="lazy">
+            <img src="lombok27.jpeg"
+                 alt="Sunset at Lobster Bay"
+                 loading="lazy">
 
-</div>
+        </div>
 
-<div class="lb-hotel-copy">
+        <div class="lb-hotel-copy">
 
-<p class="section-label">OUR EXPERIENCE</p>
+            <p class="section-label">OUR EXPERIENCE</p>
 
-<h3>A lovely villa, a private pool and a warm welcome.</h3>
+            <h3>A lovely villa, a private pool and a warm welcome.</h3>
 
-<div class="lb-rule"></div>
+            <div class="lb-rule"></div>
 
-<p>
-We started our time in Lombok at Lobster Bay in the
-south east. We loved the villa, particularly having
-our own private pool. It gave us the space to relax
-and enjoy the setting at our own pace.
-</p>
+            <p>
+                We started our time in Lombok at Lobster Bay in the
+                south east. We loved the villa, particularly having
+                our own private pool. It gave us the space to relax
+                and enjoy the setting at our own pace.
+            </p>
 
-<p>
-The location was another big part of its appeal.
-There was a lovely long walk down to a secluded
-beach, which made getting out and exploring the
-coast feel like part of the experience.
-</p>
+            <p>
+                The location was another big part of its appeal.
+                There was a lovely long walk down to a secluded
+                beach, which made getting out and exploring the
+                coast feel like part of the experience.
+            </p>
 
-<p>
-What really stood out, though, was the hospitality.
-It was a family-run place and they made us feel
-genuinely welcome, almost as though we were staying
-with people we already knew.
-</p>
+            <p>
+                What really stood out, though, was the hospitality.
+                It was a family-run place and they made us feel
+                genuinely welcome, almost as though we were staying
+                with people we already knew.
+            </p>
 
-<p>
-It was a wonderful way to begin the trip.
-The sunsets were a particular highlight, and
-we were very happy to spend time simply enjoying
-the villa and its surroundings.
-</p>
+            <p>
+                It was a wonderful way to begin the trip. The sunsets
+                were a particular highlight, and we were very happy
+                to spend time simply enjoying the villa and its
+                surroundings.
+            </p>
 
-<div class="lb-hotel-note">
-<p>
-For anyone looking for a more private, personal
-stay away from the busier parts of the island,
-Lobster Bay is somewhere we would happily recommend.
-</p>
-</div>
+            <div class="lb-hotel-note">
 
-</div>
-</div>
+                <p>
+                    For anyone looking for a more private, personal
+                    stay away from the busier parts of the island,
+                    Lobster Bay is somewhere we would happily recommend.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
 
 </section>
 
@@ -703,31 +852,37 @@ Lobster Bay is somewhere we would happily recommend.
 
 <section class="lb-hotel-setting">
 
-<div class="lb-text lb-setting-text">
+    <div class="lb-text lb-setting-text">
 
-<p class="section-label">THE SETTING</p>
+        <p class="section-label">THE SETTING</p>
 
-<h3>Space to slow down.</h3>
+        <h3>Space to slow down.</h3>
 
-<div class="lb-rule"></div>
+        <div class="lb-rule"></div>
 
-<p>
-One of the things we enjoyed most was the feeling
-of having our own little corner of Lombok. The
-greenery, the open views and the walk towards
-the beach all added to the appeal.
-</p>
+        <p>
+            One of the things we enjoyed most was the feeling
+            of having our own little corner of Lombok. The
+            greenery, the open views and the walk towards
+            the beach all added to the appeal.
+        </p>
 
-<p>
-It was a lovely contrast to the places we would
-discover further along the coast.
-</p>
+        <p>
+            It was a lovely contrast to the places we would
+            discover further along the coast.
+        </p>
 
-</div>
+    </div>
 
-<img class="lb-setting-img1" src="lombok25.jpeg" alt="Tropical greenery and the coastline around Lombok" loading="lazy">
+    <img class="lb-setting-img1"
+         src="lombok25.jpeg"
+         alt="Tropical greenery and the coastline around Lombok"
+         loading="lazy">
 
-<img class="lb-setting-img2" src="lombok26.jpeg" alt="A quiet tropical beach in Lombok" loading="lazy">
+    <img class="lb-setting-img2"
+         src="lombok26.jpeg"
+         alt="A quiet tropical beach in Lombok"
+         loading="lazy">
 
 </section>
 
@@ -736,72 +891,76 @@ discover further along the coast.
      SEGARA
 ====================================================== -->
 
-<section class="lb-segara">
+<section class="lb-segara" id="partner-segara">
 
-<div class="lb-segara-heading">
+    <div class="lb-segara-heading">
 
-<p class="section-label">THE SECOND STAY · SOUTHERN COAST</p>
+        <p class="section-label">THE SECOND STAY · SOUTHERN COAST</p>
 
-<h2>Segara.</h2>
+        <h2>Segara.</h2>
 
-<p>
-A small boutique stay with comfortable bungalows,
-a wonderful beachfront restaurant and a relaxed
-coastal atmosphere.
-</p>
+        <p>
+            A small boutique stay with comfortable bungalows,
+            a wonderful beachfront restaurant and a relaxed
+            coastal atmosphere.
+        </p>
 
-</div>
+    </div>
 
-<div class="lb-segara-layout">
+    <div class="lb-segara-layout">
 
-<div class="lb-segara-copy">
+        <div class="lb-segara-copy">
 
-<p class="section-label">OUR EXPERIENCE</p>
+            <p class="section-label">OUR EXPERIENCE</p>
 
-<h3>Small, relaxed and very easy to enjoy.</h3>
+            <h3>Small, relaxed and very easy to enjoy.</h3>
 
-<div class="lb-rule"></div>
+            <div class="lb-rule"></div>
 
-<p>
-Moving west along the southern coast brought us
-to Segara. It was a very small property, made up
-of individual bungalows, and we really enjoyed
-the intimate feel of the place.
-</p>
+            <p>
+                Moving west along the southern coast brought us
+                to Segara. It was a very small property, made up
+                of individual bungalows, and we really enjoyed
+                the intimate feel of the place.
+            </p>
 
-<p>
-The restaurant was a real highlight. Sitting
-right on the beach, it served some lovely food,
-including healthy dishes that were both fresh
-and full of flavour.
-</p>
+            <p>
+                The restaurant was a real highlight. Sitting
+                right on the beach, it served some lovely food,
+                including healthy dishes that were both fresh
+                and full of flavour.
+            </p>
 
-<p>
-The pool setting was another lovely feature.
-It was the sort of place where you could spend
-a relaxed afternoon, then wander down to the
-beach for a swim or to watch the surf.
-</p>
+            <p>
+                The pool setting was another lovely feature.
+                It was the sort of place where you could spend
+                a relaxed afternoon, then wander down to the
+                beach for a swim or to watch the surf.
+            </p>
 
-<p>
-The beachfront also offered some good surfing,
-which added another dimension to the stay.
-Segara felt different from Lobster Bay, but
-that was part of what made moving around
-the island so enjoyable.
-</p>
+            <p>
+                The beachfront also offered some good surfing,
+                which added another dimension to the stay.
+                Segara felt different from Lobster Bay, but
+                that was part of what made moving around
+                the island so enjoyable.
+            </p>
 
-</div>
+        </div>
 
-<div class="lb-segara-images">
+        <div class="lb-segara-images">
 
-<img src="lombok23.jpeg" alt="The pool setting at Segara" loading="lazy">
+            <img src="lombok23.jpeg"
+                 alt="The pool setting at Segara"
+                 loading="lazy">
 
-<img src="lombok24.jpeg" alt="A bungalow at Segara" loading="lazy">
+            <img src="lombok24.jpeg"
+                 alt="A bungalow at Segara"
+                 loading="lazy">
 
-</div>
+        </div>
 
-</div>
+    </div>
 
 </section>
 
@@ -810,77 +969,90 @@ the island so enjoyable.
      THE OBEROI AND PONDOK SANTI
 ====================================================== -->
 
-<section class="lb-north">
+<section class="lb-north" id="partner-oberoi">
 
-<div class="lb-north-heading">
+    <div class="lb-north-heading">
 
-<p class="section-label">FURTHER NORTH · THE GILI ISLANDS</p>
+        <p class="section-label">FURTHER NORTH · THE GILI ISLANDS</p>
 
-<h2>The Oberoi, the Gilis and Pondok Santi.</h2>
+        <h2>The Oberoi, the Gilis and Pondok Santi.</h2>
 
-<p>
-Heading north brought a completely different side
-of Lombok. From our base at The Oberoi, we could
-explore all three Gili Islands before settling
-into the slower pace of Gili T.
-</p>
+        <p>
+            Heading north brought a completely different side
+            of Lombok. From our base at The Oberoi, we could
+            explore all three Gili Islands before settling
+            into the slower pace of Gili T.
+        </p>
 
-</div>
+    </div>
 
-<div class="lb-north-layout">
+    <div class="lb-north-layout">
 
-<div class="lb-north-copy">
+        <div class="lb-north-copy">
 
-<p class="section-label">OUR GILI EXPERIENCE</p>
+            <p class="section-label">OUR GILI EXPERIENCE</p>
 
-<h3>Three islands, and a favourite place to stay.</h3>
+            <h3>Three islands, and a favourite place to stay.</h3>
 
-<div class="lb-rule"></div>
+            <div class="lb-rule"></div>
 
-<p>
-The Oberoi was a great base for exploring the
-three Gili Islands. We loved being able to get
-out on the water and jump between the islands
-by spider boat.
-</p>
+            <p>
+                The Oberoi was a great base for exploring the
+                three Gili Islands. We loved being able to get
+                out on the water and jump between the islands
+                by spider boat.
+            </p>
 
-<p>
-Each has its own personality, and spending time
-on all three is well worth doing rather than
-assuming they are much the same.
-</p>
+            <p>
+                Each has its own personality, and spending time
+                on all three is well worth doing rather than
+                assuming they are much the same.
+            </p>
 
-<p>
-On Gili T, Pondok Santi was a particular highlight.
-It is a small, family-owned boutique property
-on a quieter side of the island, and we thought
-it was superb.
-</p>
+            <div class="lb-north-note" id="partner-pondok-santi">
 
-<p>
-The accommodation was very well appointed,
-the reef outside was gorgeous and the beachfront
-dining had a wonderful atmosphere. Chilled music,
-good food and a relaxed feel made it somewhere
-we could happily spend a lot of time.
-</p>
+                <p class="section-label">A GILI T HIGHLIGHT</p>
 
-<p>
-Pondok Santi is a massive recommendation from us
-if you are staying on Gili T.
-</p>
+                <h3>Pondok Santi.</h3>
 
-</div>
+                <p>
+                    On Gili T, Pondok Santi was a particular
+                    highlight. It is a small, family-owned
+                    boutique property on a quieter side of
+                    the island, and we thought it was superb.
+                </p>
 
-<div class="lb-north-images">
+                <p>
+                    The accommodation was very well appointed,
+                    the reef outside was gorgeous and the
+                    beachfront dining had a wonderful atmosphere.
+                    Chilled music, good food and a relaxed feel
+                    made it somewhere we could happily spend
+                    a lot of time.
+                </p>
 
-<img src="lombok21.jpeg" alt="The beachfront and reef near Pondok Santi on Gili T" loading="lazy">
+                <p>
+                    Pondok Santi is a massive recommendation
+                    from us if you are staying on Gili T.
+                </p>
 
-<img src="lombok10.jpeg" alt="A relaxed beachfront setting on the Gili Islands" loading="lazy">
+            </div>
 
-</div>
+        </div>
 
-</div>
+        <div class="lb-north-images">
+
+            <img src="lombok21.jpeg"
+                 alt="The beachfront and reef near Pondok Santi on Gili T"
+                 loading="lazy">
+
+            <img src="lombok10.jpeg"
+                 alt="A relaxed beachfront setting on the Gili Islands"
+                 loading="lazy">
+
+        </div>
+
+    </div>
 
 </section>
 
@@ -891,194 +1063,241 @@ if you are staying on Gili T.
 
 <section class="lb-destination">
 
-<div class="section-heading">
-<p>BEYOND THE HOTELS</p>
-<h2>Discovering Lombok.</h2>
-</div>
+    <div class="section-heading">
 
-<div class="lb-destination-grid">
+        <p>BEYOND THE HOTELS</p>
 
+        <h2>Discovering Lombok.</h2>
 
-<!-- THE ROAD -->
+    </div>
 
-<div class="lb-text lb-d1-text">
+    <div class="lb-destination-grid">
 
-<p class="section-label">THE JOURNEY</p>
 
-<h3>Half the fun is seeing what happens next.</h3>
+        <!-- THE JOURNEY -->
 
-<div class="lb-rule"></div>
+        <div class="lb-text lb-d1-text">
 
-<p>
-One of the things we loved about Lombok was
-getting out and exploring. Travelling around
-the island brings plenty of little surprises,
-and not everything needs to be planned.
-</p>
+            <p class="section-label">THE JOURNEY</p>
 
-<p>
-We even found ourselves sharing the road
-with buffalo. These are the sorts of moments
-that make a journey feel like your own.
-</p>
+            <h3>Half the fun is seeing what happens next.</h3>
 
-</div>
+            <div class="lb-rule"></div>
 
-<img class="lb-d1-img1" src="lombok4.jpeg" alt="Buffalo crossing a road in Lombok" loading="lazy">
+            <p>
+                One of the things we loved about Lombok was
+                getting out and exploring. Travelling around
+                the island brings plenty of little surprises,
+                and not everything needs to be planned.
+            </p>
 
-<img class="lb-d1-img2" src="lombok6.jpeg" alt="A colourful little vehicle in Lombok" loading="lazy">
+            <p>
+                We even found ourselves sharing the road
+                with buffalo. These are the sorts of moments
+                that make a journey feel like your own.
+            </p>
 
+        </div>
 
-<!-- BEACH STOPS -->
+        <img class="lb-d1-img1"
+             src="lombok4.jpeg"
+             alt="Buffalo crossing a road in Lombok"
+             loading="lazy">
 
-<img class="lb-d2-img1" src="lombok5.jpeg" alt="A tropical beach along the Lombok coastline" loading="lazy">
+        <img class="lb-d1-img2"
+             src="lombok6.jpeg"
+             alt="A colourful little vehicle in Lombok"
+             loading="lazy">
 
-<div class="lb-text lb-d2-text">
 
-<p class="section-label">SIMPLE STOPS</p>
+        <!-- SIMPLE STOPS -->
 
-<h3>Good food, cold drinks and somewhere to sit.</h3>
+        <img class="lb-d2-img1"
+             src="lombok5.jpeg"
+             alt="A tropical beach along the Lombok coastline"
+             loading="lazy">
 
-<div class="lb-rule"></div>
+        <div class="lb-text lb-d2-text">
 
-<p>
-Some of our favourite stops were the simple ones.
-Little beach places, somewhere to sit in the shade
-and a cold drink while looking out over the water.
-</p>
+            <p class="section-label">SIMPLE STOPS</p>
 
-<p>
-There is no need to make everything complicated.
-That laid-back approach is part of Lombok's charm.
-</p>
+            <h3>Good food, cold drinks and somewhere to sit.</h3>
 
-</div>
+            <div class="lb-rule"></div>
 
-<img class="lb-d2-img2" src="lombok7.jpeg" alt="A relaxed beachside stop in Lombok" loading="lazy">
+            <p>
+                Some of our favourite stops were the simple ones.
+                Little beach places, somewhere to sit in the shade
+                and a cold drink while looking out over the water.
+            </p>
 
+            <p>
+                There is no need to make everything complicated.
+                That laid-back approach is part of Lombok's charm.
+            </p>
 
-<!-- KUTA -->
+        </div>
 
-<div class="lb-text lb-d3-text">
+        <img class="lb-d2-img2"
+             src="lombok7.jpeg"
+             alt="A relaxed beachside stop in Lombok"
+             loading="lazy">
 
-<p class="section-label">KUTA</p>
 
-<h3>Coffee, cafés and a little island energy.</h3>
+        <!-- KUTA -->
 
-<div class="lb-rule"></div>
+        <div class="lb-text lb-d3-text">
 
-<p>
-We really loved Kuta. It has a relaxed, youthful
-feel and is somewhere we were very happy simply
-spending time.
-</p>
+            <p class="section-label">KUTA</p>
 
-<p>
-We enjoyed sitting in coffee shops, watching
-the town go by and discovering the little
-places that give the area its character.
-</p>
+            <h3>Coffee, cafés and a little island energy.</h3>
 
-</div>
+            <div class="lb-rule"></div>
 
-<img class="lb-d3-img1" src="lombok9.jpeg" alt="Exploring the streets of Lombok" loading="lazy">
+            <p>
+                We really loved Kuta. It has a relaxed, youthful
+                feel and is somewhere we were very happy simply
+                spending time.
+            </p>
 
-<img class="lb-d3-img2" src="lombok17.jpeg" alt="A café and local street life in Lombok" loading="lazy">
+            <p>
+                We enjoyed sitting in coffee shops, watching
+                the town go by and discovering the little
+                places that give the area its character.
+            </p>
 
-<img class="lb-d3-img3" src="lombok20.jpeg" alt="Fresh local produce at a Lombok market" loading="lazy">
+        </div>
 
+        <img class="lb-d3-img1"
+             src="lombok9.jpeg"
+             alt="Exploring the streets of Lombok"
+             loading="lazy">
 
-<!-- SURF -->
+        <img class="lb-d3-img2"
+             src="lombok17.jpeg"
+             alt="A café and local street life in Lombok"
+             loading="lazy">
 
-<img class="lb-d4-img1" src="lombok19.jpeg" alt="Surfboards ready for a day on the water" loading="lazy">
+        <img class="lb-d3-img3"
+             src="lombok20.jpeg"
+             alt="Fresh local produce at a Lombok market"
+             loading="lazy">
 
-<div class="lb-text lb-d4-text">
 
-<p class="section-label">SURF &amp; SEA</p>
+        <!-- SURF -->
 
-<h3>Learning the rhythm of the coast.</h3>
+        <img class="lb-d4-img1"
+             src="lombok19.jpeg"
+             alt="Surfboards ready for a day on the water"
+             loading="lazy">
 
-<div class="lb-rule"></div>
+        <div class="lb-text lb-d4-text">
 
-<p>
-We loved watching the boys learning to surf.
-There is something very enjoyable about spending
-time around the water, whether you are getting
-in yourself or simply watching from the beach.
-</p>
+            <p class="section-label">SURF &amp; SEA</p>
 
-<p>
-The coastline around Kuta gives the whole area
-a lovely surf culture.
-</p>
+            <h3>Learning the rhythm of the coast.</h3>
 
-</div>
+            <div class="lb-rule"></div>
 
-<img class="lb-d4-img2" src="lombok16.jpeg" alt="A surfer silhouetted against the evening light" loading="lazy">
+            <p>
+                We loved watching the boys learning to surf.
+                There is something very enjoyable about spending
+                time around the water, whether you are getting
+                in yourself or simply watching from the beach.
+            </p>
 
-<img class="lb-d4-img3" src="lombok14.jpeg" alt="A quiet beach and surf along the Lombok coast" loading="lazy">
+            <p>
+                The coastline around Kuta gives the whole area
+                a lovely surf culture.
+            </p>
 
+        </div>
 
-<!-- THE GILIS -->
+        <img class="lb-d4-img2"
+             src="lombok16.jpeg"
+             alt="A surfer silhouetted against the evening light"
+             loading="lazy">
 
-<div class="lb-text lb-d5-text">
+        <img class="lb-d4-img3"
+             src="lombok14.jpeg"
+             alt="A quiet beach and surf along the Lombok coast"
+             loading="lazy">
 
-<p class="section-label">THE GILI ISLANDS</p>
 
-<h3>Clear water, reefs and island days.</h3>
+        <!-- THE GILIS -->
 
-<div class="lb-rule"></div>
+        <div class="lb-text lb-d5-text">
 
-<p>
-The Gilis were one of the highlights of our time
-in Lombok. We loved exploring by boat, swimming
-in the clear water and discovering the reefs
-around the islands.
-</p>
+            <p class="section-label">THE GILI ISLANDS</p>
 
-<p>
-We saw turtles and enjoyed the slower pace
-on land just as much as the time in the water.
-</p>
+            <h3>Clear water, reefs and island days.</h3>
 
-</div>
+            <div class="lb-rule"></div>
 
-<img class="lb-d5-img1" src="lombok2.jpeg" alt="Turquoise water and green islands around Lombok" loading="lazy">
+            <p>
+                The Gilis were one of the highlights of our time
+                in Lombok. We loved exploring by boat, swimming
+                in the clear water and discovering the reefs
+                around the islands.
+            </p>
 
-<img class="lb-d5-img2" src="lombok11.jpeg" alt="Clear water around the Gili Islands" loading="lazy">
+            <p>
+                We saw turtles and enjoyed the slower pace
+                on land just as much as the time in the water.
+            </p>
 
-<img class="lb-d5-img3" src="lombok22.jpeg" alt="Family enjoying the shallow turquoise water" loading="lazy">
+        </div>
 
+        <img class="lb-d5-img1"
+             src="lombok2.jpeg"
+             alt="Turquoise water and green islands around Lombok"
+             loading="lazy">
 
-<!-- EVENINGS -->
+        <img class="lb-d5-img2"
+             src="lombok11.jpeg"
+             alt="Clear water around the Gili Islands"
+             loading="lazy">
 
-<img class="lb-d6-img1" src="lombok3.jpeg" alt="A dramatic Lombok sunset" loading="lazy">
+        <img class="lb-d5-img3"
+             src="lombok22.jpeg"
+             alt="Family enjoying the shallow turquoise water"
+             loading="lazy">
 
-<div class="lb-text lb-d6-text">
 
-<p class="section-label">THE EVENINGS</p>
+        <!-- EVENINGS -->
 
-<h3>Time to slow down.</h3>
+        <img class="lb-d6-img1"
+             src="lombok3.jpeg"
+             alt="A dramatic Lombok sunset"
+             loading="lazy">
 
-<div class="lb-rule"></div>
+        <div class="lb-text lb-d6-text">
 
-<p>
-Some of the best memories are not necessarily
-the big excursions. They are the evenings,
-the changing light and the time spent watching
-the sun disappear over the water.
-</p>
+            <p class="section-label">THE EVENINGS</p>
 
-<p>
-Lombok gave us plenty of those moments.
-</p>
+            <h3>Time to slow down.</h3>
 
-</div>
+            <div class="lb-rule"></div>
 
-<img class="lb-d6-img2" src="lombok15.jpeg" alt="Sunset over the Lombok coastline" loading="lazy">
+            <p>
+                Some of the best memories are not necessarily
+                the big excursions. They are the evenings,
+                the changing light and the time spent watching
+                the sun disappear over the water.
+            </p>
 
+            <p>
+                Lombok gave us plenty of those moments.
+            </p>
 
-</div>
+        </div>
+
+        <img class="lb-d6-img2"
+             src="lombok15.jpeg"
+             alt="Sunset over the Lombok coastline"
+             loading="lazy">
+
+    </div>
 
 </section>
 
@@ -1089,38 +1308,54 @@ Lombok gave us plenty of those moments.
 
 <section class="lb-editorial-section">
 
-<div class="section-heading">
-<p>THE JOURNEY CONTINUES</p>
-<h2>More moments from Lombok.</h2>
-</div>
+    <div class="section-heading">
 
-<div class="lb-grid">
+        <p>THE JOURNEY CONTINUES</p>
 
-<img style="grid-column:1 / span 4;" src="lombok8.jpeg" alt="Evening light on a Lombok beach" loading="lazy">
+        <h2>More moments from Lombok.</h2>
 
-<div class="lb-text" style="grid-column:5 / span 3;padding:20px 5px 0;">
+    </div>
 
-<p class="section-label">THE ISLAND FEEL</p>
+    <div class="lb-grid">
 
-<h3>Beautiful places and little discoveries.</h3>
+        <div class="lb-text"
+             style="grid-column:1 / span 3; padding-top:25px;">
 
-<div class="lb-rule"></div>
+            <p class="section-label">THE ISLAND FEEL</p>
 
-<p>
-From the quieter beaches to the busy little
-corners of the island, we loved the variety
-of experiences Lombok offered.
-</p>
+            <h3>Beautiful places and little discoveries.</h3>
 
-</div>
+            <div class="lb-rule"></div>
 
-<img style="grid-column:8 / span 5;padding-top:40px;" src="lombok12.jpeg" alt="An open stretch of Lombok beach" loading="lazy">
+            <p>
+                From the quieter beaches to the busy little
+                corners of the island, we loved the variety
+                of experiences Lombok offered.
+            </p>
 
-<img style="grid-column:1 / span 5;padding-top:25px;" src="lombok13.jpeg" alt="A beach framed by tropical trees" loading="lazy">
+        </div>
 
-<img style="grid-column:6 / span 3;" src="lombok18.jpeg" alt="Evening sky above the sea" loading="lazy">
+        <img style="grid-column:4 / span 4;"
+             src="lombok8.jpeg"
+             alt="Evening light on a Lombok beach"
+             loading="lazy">
 
-</div>
+        <img style="grid-column:8 / span 5; padding-top:40px;"
+             src="lombok12.jpeg"
+             alt="An open stretch of Lombok beach"
+             loading="lazy">
+
+        <img style="grid-column:1 / span 5; padding-top:25px;"
+             src="lombok13.jpeg"
+             alt="A beach framed by tropical trees"
+             loading="lazy">
+
+        <img style="grid-column:6 / span 3;"
+             src="lombok18.jpeg"
+             alt="Evening sky above the sea"
+             loading="lazy">
+
+    </div>
 
 </section>
 
@@ -1131,138 +1366,138 @@ of experiences Lombok offered.
 
 <section class="lb-info">
 
-<div class="lb-info-heading">
+    <div class="lb-info-heading">
 
-<p class="section-label">PLANNING YOUR VISIT</p>
+        <p class="section-label">PLANNING YOUR VISIT</p>
 
-<h2>When to go and how to make the most of it.</h2>
+        <h2>When to go and how to make the most of it.</h2>
 
-<p>
-Lombok is an island that rewards a little planning,
-but we would also leave plenty of room for
-spontaneous stops and exploring.
-</p>
+        <p>
+            Lombok is an island that rewards a little planning,
+            but we would also leave plenty of room for
+            spontaneous stops and exploring.
+        </p>
 
-</div>
+    </div>
 
-<div class="lb-info-grid">
+    <div class="lb-info-grid">
 
-<div class="lb-info-item">
+        <div class="lb-info-item">
 
-<p class="section-label">BEST TIME TO VISIT</p>
+            <p class="section-label">BEST TIME TO VISIT</p>
 
-<h3>May – October</h3>
+            <h3>May – October</h3>
 
-<p>
-The dry season is generally the best time to
-explore Lombok, with sunnier weather and
-good conditions for beach days and getting
-out around the island.
-</p>
+            <p>
+                The dry season is generally the best time to
+                explore Lombok, with sunnier weather and
+                good conditions for beach days and getting
+                out around the island.
+            </p>
 
-<p>
-July and August are popular holiday months,
-so accommodation can be busier.
-</p>
+            <p>
+                July and August are popular holiday months,
+                so accommodation can be busier.
+            </p>
 
-</div>
+        </div>
 
-<div class="lb-info-item">
+        <div class="lb-info-item">
 
-<p class="section-label">WEATHER &amp; CONDITIONS</p>
+            <p class="section-label">WEATHER &amp; CONDITIONS</p>
 
-<h3>Warm and tropical</h3>
+            <h3>Warm and tropical</h3>
 
-<p>
-Lombok is warm throughout the year. The
-drier months generally bring more reliable
-sunshine, while the wetter season usually
-falls between November and March.
-</p>
+            <p>
+                Lombok is warm throughout the year. The
+                drier months generally bring more reliable
+                sunshine, while the wetter season usually
+                falls between November and March.
+            </p>
 
-<p>
-Conditions can vary, particularly for
-surfing and boat trips.
-</p>
+            <p>
+                Conditions can vary, particularly for
+                surfing and boat trips.
+            </p>
 
-</div>
+        </div>
 
-<div class="lb-info-item">
+        <div class="lb-info-item">
 
-<p class="section-label">HOW LONG TO STAY</p>
+            <p class="section-label">HOW LONG TO STAY</p>
 
-<h3>Seven days or more</h3>
+            <h3>Seven days or more</h3>
 
-<p>
-We would allow enough time to enjoy the
-different parts of the island rather than
-rushing between them.
-</p>
+            <p>
+                We would allow enough time to enjoy the
+                different parts of the island rather than
+                rushing between them.
+            </p>
 
-<p>
-A few nights in the south, time further
-along the coast and a couple of days
-exploring the Gilis makes a lovely trip.
-</p>
+            <p>
+                A few nights in the south, time further
+                along the coast and a couple of days
+                exploring the Gilis makes a lovely trip.
+            </p>
 
-</div>
+        </div>
 
-<div class="lb-info-item">
+        <div class="lb-info-item">
 
-<p class="section-label">GETTING THERE</p>
+            <p class="section-label">GETTING THERE</p>
 
-<h3>Via Lombok Airport</h3>
+            <h3>Via Lombok Airport</h3>
 
-<p>
-Lombok International Airport is the main
-arrival point. From there, the southern
-coast and other parts of the island can
-be reached by road.
-</p>
+            <p>
+                Lombok International Airport is the main
+                arrival point. From there, the southern
+                coast and other parts of the island can
+                be reached by road.
+            </p>
 
-</div>
+        </div>
 
-<div class="lb-info-item">
+        <div class="lb-info-item">
 
-<p class="section-label">GETTING AROUND</p>
+            <p class="section-label">GETTING AROUND</p>
 
-<h3>Explore by road and boat</h3>
+            <h3>Explore by road and boat</h3>
 
-<p>
-We enjoyed moving between different
-parts of Lombok by road. For the Gili
-Islands, boats are an essential part
-of the experience.
-</p>
+            <p>
+                We enjoyed moving between different
+                parts of Lombok by road. For the Gili
+                Islands, boats are an essential part
+                of the experience.
+            </p>
 
-<p>
-Allow time for the journeys rather
-than trying to fit too much into one day.
-</p>
+            <p>
+                Allow time for the journeys rather
+                than trying to fit too much into one day.
+            </p>
 
-</div>
+        </div>
 
-<div class="lb-info-item">
+        <div class="lb-info-item">
 
-<p class="section-label">WHO WILL LOVE IT</p>
+            <p class="section-label">WHO WILL LOVE IT</p>
 
-<h3>Families, couples and explorers</h3>
+            <h3>Families, couples and explorers</h3>
 
-<p>
-Lombok works particularly well for
-people who enjoy a mix of comfortable
-stays, beaches, good food, surfing
-and getting out to explore.
-</p>
+            <p>
+                Lombok works particularly well for
+                people who enjoy a mix of comfortable
+                stays, beaches, good food, surfing
+                and getting out to explore.
+            </p>
 
-<p>
-It is a wonderful alternative to
-a conventional resort holiday.
-</p>
+            <p>
+                It is a wonderful alternative to
+                a conventional resort holiday.
+            </p>
 
-</div>
+        </div>
 
-</div>
+    </div>
 
 </section>
 
@@ -1273,104 +1508,144 @@ a conventional resort holiday.
 
 <section class="lb-recommendations">
 
-<div class="lb-recommendations-heading">
+    <div class="lb-recommendations-heading">
 
-<p class="section-label">OUR RECOMMENDATIONS</p>
+        <p class="section-label">OUR RECOMMENDATIONS</p>
 
-<h2>Places &amp; experiences we loved.</h2>
+        <h2>Places &amp; experiences we loved.</h2>
 
-</div>
+    </div>
 
-<div class="lb-recommendation-list">
+    <div class="lb-recommendation-list">
 
-<article class="lb-recommendation">
-<span class="lb-rec-number">01</span>
-<h3>Lobster Bay</h3>
-<p>
-A private villa retreat in the south east.
-We loved the private pool, secluded beach,
-beautiful sunsets and especially the warm
-welcome from the family running the place.
-</p>
-</article>
+        <article class="lb-recommendation">
 
-<article class="lb-recommendation">
-<span class="lb-rec-number">02</span>
-<h3>Segara</h3>
-<p>
-A small collection of comfortable bungalows,
-a lovely pool and a superb beachfront
-restaurant serving fresh, healthy dishes.
-A great relaxed stop along the southern coast.
-</p>
-</article>
+            <span class="lb-rec-number">01</span>
 
-<article class="lb-recommendation">
-<span class="lb-rec-number">03</span>
-<h3>The Oberoi</h3>
-<p>
-A great northern base for exploring the
-three Gili Islands and getting out on
-the water.
-</p>
-</article>
+            <h3>
+                <a href="partners.html#partner-lobster-bay">Lobster Bay</a>
+            </h3>
 
-<article class="lb-recommendation">
-<span class="lb-rec-number">04</span>
-<h3>Pondok Santi</h3>
-<p>
-A massive recommendation on Gili T.
-A small family-owned boutique on the
-quieter side of the island, with a
-beautiful reef, lovely accommodation
-and wonderful beachfront dining.
-</p>
-</article>
+            <p>
+                A private villa retreat in the south east.
+                We loved the private pool, secluded beach,
+                beautiful sunsets and especially the warm
+                welcome from the family running the place.
+            </p>
 
-<article class="lb-recommendation">
-<span class="lb-rec-number">05</span>
-<h3>The three Gili Islands</h3>
-<p>
-Make the effort to explore all three.
-We loved jumping between them by
-spider boat and discovering the
-different character of each island.
-</p>
-</article>
+        </article>
 
-<article class="lb-recommendation">
-<span class="lb-rec-number">06</span>
-<h3>Kuta</h3>
-<p>
-A lovely place to spend time. Coffee
-shops, surfing, local restaurants
-and a relaxed atmosphere that makes
-it easy to settle in.
-</p>
-</article>
+        <article class="lb-recommendation">
 
-<article class="lb-recommendation">
-<span class="lb-rec-number">07</span>
-<h3>Tribe</h3>
-<p>
-One of our favourite Kuta stops.
-Grab a coffee and watch the
-skateboarders while the world goes by.
-</p>
-</article>
+            <span class="lb-rec-number">02</span>
 
-<article class="lb-recommendation">
-<span class="lb-rec-number">08</span>
-<h3>Beach warungs</h3>
-<p>
-Do not overlook the simple places
-along the coast. Good food, cold
-drinks and somewhere to sit are
-sometimes all you need.
-</p>
-</article>
+            <h3>
+                <a href="partners.html#partner-segara">Segara</a>
+            </h3>
 
-</div>
+            <p>
+                A small collection of comfortable bungalows,
+                a lovely pool and a superb beachfront
+                restaurant serving fresh, healthy dishes.
+                A great relaxed stop along the southern coast.
+            </p>
+
+        </article>
+
+        <article class="lb-recommendation">
+
+            <span class="lb-rec-number">03</span>
+
+            <h3>
+                <a href="partners.html#partner-oberoi">The Oberoi</a>
+            </h3>
+
+            <p>
+                A great northern base for exploring the
+                three Gili Islands and getting out on
+                the water.
+            </p>
+
+        </article>
+
+        <article class="lb-recommendation">
+
+            <span class="lb-rec-number">04</span>
+
+            <h3>
+                <a href="partners.html#partner-pondok-santi">Pondok Santi</a>
+            </h3>
+
+            <p>
+                A massive recommendation on Gili T.
+                A small family-owned boutique on the
+                quieter side of the island, with a
+                beautiful reef, lovely accommodation
+                and wonderful beachfront dining.
+            </p>
+
+        </article>
+
+        <article class="lb-recommendation">
+
+            <span class="lb-rec-number">05</span>
+
+            <h3>The three Gili Islands</h3>
+
+            <p>
+                Make the effort to explore all three.
+                We loved jumping between them by
+                spider boat and discovering the
+                different character of each island.
+            </p>
+
+        </article>
+
+        <article class="lb-recommendation">
+
+            <span class="lb-rec-number">06</span>
+
+            <h3>Kuta</h3>
+
+            <p>
+                A lovely place to spend time. Coffee
+                shops, surfing, local restaurants
+                and a relaxed atmosphere that makes
+                it easy to settle in.
+            </p>
+
+        </article>
+
+        <article class="lb-recommendation">
+
+            <span class="lb-rec-number">07</span>
+
+            <h3>Tribe</h3>
+
+            <p>
+                One of our favourite Kuta stops.
+                Grab a coffee and watch the
+                skateboarders while the world goes by.
+            </p>
+
+        </article>
+
+        <article class="lb-recommendation">
+
+            <span class="lb-rec-number">08</span>
+
+            <h3>Beach warungs</h3>
+
+            <p>
+                Do not overlook the simple places
+                along the coast. Good food, cold
+                drinks and somewhere to sit are
+                sometimes all you need.
+            </p>
+
+        </article>
+
+    </div>
 
 </section>
 
@@ -1381,86 +1656,88 @@ sometimes all you need.
 
 <section class="lb-journal">
 
-<div>
+    <div>
 
-<p class="section-label">OUR EDIT</p>
+        <p class="section-label">OUR EDIT</p>
 
-<h2>Don't stay in one place.</h2>
+        <h2>Don't stay in one place.</h2>
 
-</div>
+    </div>
 
-<div class="lb-journal-copy">
+    <div class="lb-journal-copy">
 
-<p>
-Lombok is an island we'd recommend exploring properly.
-We loved moving around and experiencing different
-parts of it rather than choosing one resort and
-staying there for the entire trip.
-</p>
+        <p>
+            Lombok is an island we'd recommend exploring
+            properly. We loved moving around and experiencing
+            different parts of it rather than choosing one
+            resort and staying there for the entire trip.
+        </p>
 
-<p>
-Lobster Bay in the south east was a wonderful
-place to begin. The private villa, pool, secluded
-beach and warm family hospitality made it
-a particularly memorable stay.
-</p>
+        <p>
+            Lobster Bay in the south east was a wonderful
+            place to begin. The private villa, pool, secluded
+            beach and warm family hospitality made it
+            a particularly memorable stay.
+        </p>
 
-<p>
-Moving west to Segara gave us another lovely
-experience. Small bungalows, a great beachfront
-restaurant, healthy food and a relaxed pool
-setting. It was a different feel, but one
-we enjoyed just as much.
-</p>
+        <p>
+            Moving west to Segara gave us another lovely
+            experience. Small bungalows, a great beachfront
+            restaurant, healthy food and a relaxed pool
+            setting. It was a different feel, but one
+            we enjoyed just as much.
+        </p>
 
-<p>
-Further north, The Oberoi worked brilliantly
-as a base for exploring the Gilis. We loved
-jumping between all three by spider boat,
-seeing turtles and discovering the different
-character of each island. Pondok Santi on
-Gili T was a real highlight.
-</p>
+        <p>
+            Further north, The Oberoi worked brilliantly
+            as a base for exploring the Gilis. We loved
+            jumping between all three by spider boat,
+            seeing turtles and discovering the different
+            character of each island. Pondok Santi on
+            Gili T was a real highlight.
+        </p>
 
-<p>
-And then there was Kuta. We loved the coffee
-shops, the skateboarders at Tribe, the boys
-learning to surf and the simple pleasure of
-sitting somewhere and watching the world go by.
-</p>
+        <p>
+            And then there was Kuta. We loved the coffee
+            shops, the skateboarders at Tribe, the boys
+            learning to surf and the simple pleasure of
+            sitting somewhere and watching the world go by.
+        </p>
 
-<p>
-For us, Lombok was about variety. Beautiful
-places to stay, great food, time on the water
-and plenty of little discoveries along the way.
-If we were planning the trip again, we would
-do exactly the same thing: move around,
-take our time and enjoy each part of the island.
-</p>
+        <p>
+            For us, Lombok was about variety. Beautiful
+            places to stay, great food, time on the water
+            and plenty of little discoveries along the way.
+            If we were planning the trip again, we would
+            do exactly the same thing: move around,
+            take our time and enjoy each part of the island.
+        </p>
 
-</div>
+    </div>
 
 </section>
 
 
-<!-- MAP -->
+<!-- =====================================================
+     MAP
+====================================================== -->
 
 <section class="lb-map">
 
-<div class="lb-map-inner">
+    <div class="lb-map-inner">
 
-<p class="section-label">OUR MAP</p>
+        <p class="section-label">OUR MAP</p>
 
-<h2>Lombok &amp; the Gilis.</h2>
+        <h2>Lombok &amp; the Gilis.</h2>
 
-<p>
-From the southern coast and its boutique
-villa stays to the Gili Islands further north,
-Lombok is best experienced by moving around
-and discovering what each part has to offer.
-</p>
+        <p>
+            From the southern coast and its boutique
+            villa stays to the Gili Islands further north,
+            Lombok is best experienced by moving around
+            and discovering what each part has to offer.
+        </p>
 
-</div>
+    </div>
 
 </section>
 
@@ -1469,9 +1746,9 @@ and discovering what each part has to offer.
 
 <section class="lb-end">
 
-<a href="/" class="text-link">← Back to Home</a>
+    <a href="index.html" class="text-link">← Back to Home</a>
 
-<a href="editions.html" class="text-link">View All Editions →</a>
+    <a href="editions.html" class="text-link">View All Editions →</a>
 
 </section>
 
@@ -1485,17 +1762,22 @@ and discovering what each part has to offer.
 
 <main class="lombok-mobile">
 
+
 <!-- HERO -->
 
 <section class="edition-hero" style="background-image:url('lombokhero.jpeg');">
 
-<div class="edition-hero-overlay">
-<p class="eyebrow">INDONESIA</p>
-<h1>Lombok</h1>
-<p class="edition-hero-subtitle">
-Beaches, islands &amp; the slower side of Indonesia.
-</p>
-</div>
+    <div class="edition-hero-overlay">
+
+        <p class="eyebrow">OUR LOMBOK</p>
+
+        <h1>Lombok</h1>
+
+        <p class="edition-hero-subtitle">
+            Beaches, islands &amp; the slower side of Indonesia.
+        </p>
+
+    </div>
 
 </section>
 
@@ -1504,774 +1786,948 @@ Beaches, islands &amp; the slower side of Indonesia.
 
 <section class="edition-intro section">
 
-<div class="container">
+    <div class="container">
 
-<div class="edition-intro-inner">
+        <div class="edition-intro-inner">
 
-<p class="section-label">OUR LOMBOK</p>
+            <p class="section-label">OUR LOMBOK</p>
 
-<h2>An island made for exploring. And somewhere we kept wanting to return to.</h2>
+            <h2>An island made for exploring. And somewhere we kept wanting to return to.</h2>
 
-<div class="edition-intro-text">
+            <div class="edition-intro-text">
 
-<p>
-Lombok is an island we loved exploring. Rather
-than choosing one hotel and staying put, we
-moved around, discovering different coastlines,
-little places to eat and some wonderful spots
-to stay along the way.
-</p>
+                <p>
+                    Lombok is an island we loved exploring. Rather
+                    than choosing one hotel and staying put, we
+                    moved around, discovering different coastlines,
+                    little places to eat and some wonderful spots
+                    to stay along the way.
+                </p>
 
-<p>
-We began in the south east at Lobster Bay,
-a family-run villa retreat where our own
-private pool and the walk down to a secluded
-beach made it very easy to settle in.
-From there we travelled west to Segara,
-a small collection of bungalows with
-a lovely beachfront restaurant.
-</p>
+                <p>
+                    We began in the south east at Lobster Bay,
+                    a family-run villa retreat where our own
+                    private pool and the walk down to a secluded
+                    beach made it very easy to settle in.
+                    From there we travelled west to Segara,
+                    a small collection of bungalows with
+                    a lovely beachfront restaurant.
+                </p>
 
-<p>
-Further north, The Oberoi gave us a base
-for discovering the three Gili Islands.
-We loved jumping between them by spider boat,
-before enjoying the quieter side of Gili T
-at Pondok Santi.
-</p>
+                <p>
+                    Further north, The Oberoi gave us a base
+                    for discovering the three Gili Islands.
+                    We loved jumping between them by spider boat,
+                    before enjoying the quieter side of Gili T
+                    at Pondok Santi.
+                </p>
 
-<p>
-And then there was Kuta. Coffee shops,
-surfboards, skateboarders, beach stops and
-the boys learning to surf. Lombok gave us
-a little bit of everything.
-</p>
+                <p>
+                    And then there was Kuta. Coffee shops,
+                    surfboards, skateboarders, beach stops and
+                    the boys learning to surf. Lombok gave us
+                    a little bit of everything.
+                </p>
 
-</div>
-</div>
-</div>
+            </div>
+
+        </div>
+
+    </div>
+
 </section>
 
 
-<!-- LOBSTER BAY -->
+<!-- =====================================================
+     LOBSTER BAY
+====================================================== -->
 
-<section class="lb-mobile-hotel section">
+<section class="lb-mobile-hotel section" id="partner-lobster-bay-mobile">
 
-<div class="container">
+    <div class="container">
 
-<p class="section-label">THE FIRST STAY · SOUTH EAST LOMBOK</p>
+        <p class="section-label">THE FIRST STAY · SOUTH EAST LOMBOK</p>
 
-<h2>Lobster Bay.</h2>
+        <h2>Lobster Bay.</h2>
 
-<p>
-A private villa retreat, a beautiful setting
-and the sort of welcome that makes you feel
-at home almost immediately.
-</p>
+        <p>
+            A private villa retreat, a beautiful setting
+            and the sort of welcome that makes you feel
+            at home almost immediately.
+        </p>
 
-<img src="lombok28.jpeg" alt="Private pool villa at Lobster Bay" loading="lazy">
+        <img src="lombok28.jpeg"
+             alt="Private pool villa at Lobster Bay"
+             loading="lazy">
 
-<img src="lombok27.jpeg" alt="Sunset at Lobster Bay" loading="lazy">
+        <img src="lombok27.jpeg"
+             alt="Sunset at Lobster Bay"
+             loading="lazy">
 
-<div class="lb-mobile-hotel-copy">
+        <div class="lb-mobile-hotel-copy">
 
-<p class="section-label">OUR EXPERIENCE</p>
+            <p class="section-label">OUR EXPERIENCE</p>
 
-<h3>A lovely villa, a private pool and a warm welcome.</h3>
+            <h3>A lovely villa, a private pool and a warm welcome.</h3>
 
-<p>
-We started our time in Lombok at Lobster Bay
-in the south east. We loved the villa,
-particularly having our own private pool.
-It gave us the space to relax and enjoy
-the setting at our own pace.
-</p>
+            <p>
+                We started our time in Lombok at Lobster Bay
+                in the south east. We loved the villa,
+                particularly having our own private pool.
+                It gave us the space to relax and enjoy
+                the setting at our own pace.
+            </p>
 
-<p>
-The location was another big part of its
-appeal. There was a lovely long walk down
-to a secluded beach, which made getting
-out and exploring the coast feel like
-part of the experience.
-</p>
+            <p>
+                The location was another big part of its
+                appeal. There was a lovely long walk down
+                to a secluded beach, which made getting
+                out and exploring the coast feel like
+                part of the experience.
+            </p>
 
-<p>
-What really stood out, though, was the
-hospitality. It was a family-run place
-and they made us feel genuinely welcome,
-almost as though we were staying with
-people we already knew.
-</p>
+            <p>
+                What really stood out, though, was the
+                hospitality. It was a family-run place
+                and they made us feel genuinely welcome,
+                almost as though we were staying with
+                people we already knew.
+            </p>
 
-<p>
-The sunsets were a particular highlight,
-and we were very happy to spend time
-simply enjoying the villa and its surroundings.
-</p>
+            <p>
+                It was a wonderful way to begin the trip.
+                The sunsets were a particular highlight,
+                and we were very happy to spend time
+                simply enjoying the villa and its surroundings.
+            </p>
 
-<p>
-For anyone looking for a more private,
-personal stay away from the busier parts
-of the island, Lobster Bay is somewhere
-we would happily recommend.
-</p>
+            <p>
+                For anyone looking for a more private,
+                personal stay away from the busier parts
+                of the island, Lobster Bay is somewhere
+                we would happily recommend.
+            </p>
 
-</div>
+        </div>
 
-<img src="lombok25.jpeg" alt="Tropical greenery around Lombok" loading="lazy">
+        <img src="lombok25.jpeg"
+             alt="Tropical greenery and the coastline around Lombok"
+             loading="lazy">
 
-<img src="lombok26.jpeg" alt="A quiet tropical beach in Lombok" loading="lazy">
+        <img src="lombok26.jpeg"
+             alt="A quiet tropical beach in Lombok"
+             loading="lazy">
 
-<p class="section-label">THE SETTING</p>
+        <p class="section-label">THE SETTING</p>
 
-<h3>Space to slow down.</h3>
+        <h3>Space to slow down.</h3>
 
-<p>
-One of the things we enjoyed most was
-the feeling of having our own little
-corner of Lombok. The greenery, the
-open views and the walk towards the
-beach all added to the appeal.
-</p>
+        <p>
+            One of the things we enjoyed most was
+            the feeling of having our own little
+            corner of Lombok. The greenery, the
+            open views and the walk towards the
+            beach all added to the appeal.
+        </p>
 
-</div>
+        <p>
+            It was a lovely contrast to the places
+            we would discover further along the coast.
+        </p>
+
+    </div>
+
 </section>
 
 
-<!-- SEGARA -->
+<!-- =====================================================
+     SEGARA
+====================================================== -->
 
-<section class="lb-mobile-segara section">
+<section class="lb-mobile-segara section" id="partner-segara-mobile">
 
-<div class="container">
+    <div class="container">
 
-<p class="section-label">THE SECOND STAY · SOUTHERN COAST</p>
+        <p class="section-label">THE SECOND STAY · SOUTHERN COAST</p>
 
-<h2>Segara.</h2>
+        <h2>Segara.</h2>
 
-<p>
-A small boutique stay with comfortable
-bungalows, a wonderful beachfront restaurant
-and a relaxed coastal atmosphere.
-</p>
+        <p>
+            A small boutique stay with comfortable
+            bungalows, a wonderful beachfront restaurant
+            and a relaxed coastal atmosphere.
+        </p>
 
-<img src="lombok23.jpeg" alt="The pool setting at Segara" loading="lazy">
+        <img src="lombok23.jpeg"
+             alt="The pool setting at Segara"
+             loading="lazy">
 
-<img src="lombok24.jpeg" alt="A bungalow at Segara" loading="lazy">
+        <img src="lombok24.jpeg"
+             alt="A bungalow at Segara"
+             loading="lazy">
 
-<p class="section-label">OUR EXPERIENCE</p>
+        <p class="section-label">OUR EXPERIENCE</p>
 
-<h3>Small, relaxed and very easy to enjoy.</h3>
+        <h3>Small, relaxed and very easy to enjoy.</h3>
 
-<p>
-Moving west along the southern coast brought
-us to Segara. It was a very small property,
-made up of individual bungalows, and we
-really enjoyed the intimate feel of the place.
-</p>
+        <p>
+            Moving west along the southern coast brought
+            us to Segara. It was a very small property,
+            made up of individual bungalows, and we
+            really enjoyed the intimate feel of the place.
+        </p>
 
-<p>
-The restaurant was a real highlight.
-Sitting right on the beach, it served
-some lovely food, including healthy dishes
-that were both fresh and full of flavour.
-</p>
+        <p>
+            The restaurant was a real highlight.
+            Sitting right on the beach, it served
+            some lovely food, including healthy dishes
+            that were both fresh and full of flavour.
+        </p>
 
-<p>
-The pool setting was another lovely feature.
-It was the sort of place where you could
-spend a relaxed afternoon, then wander
-down to the beach for a swim or to watch
-the surf.
-</p>
+        <p>
+            The pool setting was another lovely feature.
+            It was the sort of place where you could
+            spend a relaxed afternoon, then wander
+            down to the beach for a swim or to watch
+            the surf.
+        </p>
 
-<p>
-The beachfront also offered some good
-surfing, which added another dimension
-to the stay. Segara felt different from
-Lobster Bay, but that was part of what
-made moving around the island so enjoyable.
-</p>
+        <p>
+            The beachfront also offered some good
+            surfing, which added another dimension
+            to the stay. Segara felt different from
+            Lobster Bay, but that was part of what
+            made moving around the island so enjoyable.
+        </p>
 
-<img src="lombok14.jpeg" alt="A quiet beach along the southern coast" loading="lazy">
+    </div>
 
-</div>
 </section>
 
 
-<!-- OBEROI / PONDOK SANTI -->
+<!-- =====================================================
+     THE OBEROI AND PONDOK SANTI
+====================================================== -->
 
 <section class="lb-mobile-north section">
 
-<div class="container">
+    <div class="container">
 
-<p class="section-label">FURTHER NORTH · THE GILI ISLANDS</p>
+        <p class="section-label">FURTHER NORTH · THE GILI ISLANDS</p>
 
-<h2>The Oberoi, the Gilis and Pondok Santi.</h2>
+        <h2>The Oberoi, the Gilis and Pondok Santi.</h2>
 
-<p>
-Heading north brought a completely different
-side of Lombok. From our base at The Oberoi,
-we could explore all three Gili Islands
-before settling into the slower pace of Gili T.
-</p>
+        <p>
+            Heading north brought a completely different
+            side of Lombok. From our base at The Oberoi,
+            we could explore all three Gili Islands
+            before settling into the slower pace of Gili T.
+        </p>
 
-<img src="lombok21.jpeg" alt="The beachfront and reef near Pondok Santi on Gili T" loading="lazy">
+        <img src="lombok21.jpeg"
+             alt="The beachfront and reef near Pondok Santi on Gili T"
+             loading="lazy">
 
-<p class="section-label">OUR GILI EXPERIENCE</p>
+        <p class="section-label">OUR GILI EXPERIENCE</p>
 
-<h3>Three islands, and a favourite place to stay.</h3>
+        <h3>Three islands, and a favourite place to stay.</h3>
 
-<p>
-The Oberoi was a great base for exploring
-the three Gili Islands. We loved being able
-to get out on the water and jump between
-the islands by spider boat.
-</p>
+        <p>
+            The Oberoi was a great base for exploring
+            the three Gili Islands. We loved being able
+            to get out on the water and jump between
+            the islands by spider boat.
+        </p>
 
-<p>
-Each has its own personality, and spending
-time on all three is well worth doing rather
-than assuming they are much the same.
-</p>
+        <p>
+            Each has its own personality, and spending
+            time on all three is well worth doing rather
+            than assuming they are much the same.
+        </p>
 
-<p>
-On Gili T, Pondok Santi was a particular
-highlight. It is a small, family-owned
-boutique property on a quieter side of
-the island, and we thought it was superb.
-</p>
+        <p class="section-label">A GILI T HIGHLIGHT</p>
 
-<p>
-The accommodation was very well appointed,
-the reef outside was gorgeous and the
-beachfront dining had a wonderful atmosphere.
-Chilled music, good food and a relaxed feel
-made it somewhere we could happily spend
-a lot of time.
-</p>
+        <h3>Pondok Santi.</h3>
 
-<p>
-Pondok Santi is a massive recommendation
-from us if you are staying on Gili T.
-</p>
+        <p>
+            On Gili T, Pondok Santi was a particular
+            highlight. It is a small, family-owned
+            boutique property on a quieter side of
+            the island, and we thought it was superb.
+        </p>
 
-<img src="lombok10.jpeg" alt="A relaxed beachfront setting on the Gili Islands" loading="lazy">
+        <p>
+            The accommodation was very well appointed,
+            the reef outside was gorgeous and the
+            beachfront dining had a wonderful atmosphere.
+            Chilled music, good food and a relaxed feel
+            made it somewhere we could happily spend
+            a lot of time.
+        </p>
 
-</div>
+        <p>
+            Pondok Santi is a massive recommendation
+            from us if you are staying on Gili T.
+        </p>
+
+        <img src="lombok10.jpeg"
+             alt="A relaxed beachfront setting on the Gili Islands"
+             loading="lazy">
+
+    </div>
+
 </section>
 
 
-<!-- DESTINATION STORY -->
+<!-- =====================================================
+     DESTINATION STORY
+====================================================== -->
 
 <section class="lb-mobile-story section">
 
-<div class="container">
+    <div class="container">
 
-<div class="section-heading">
-<p>BEYOND THE HOTELS</p>
-<h2>Discovering Lombok.</h2>
-</div>
+        <div class="section-heading">
 
+            <p>BEYOND THE HOTELS</p>
 
-<!-- ROAD -->
+            <h2>Discovering Lombok.</h2>
 
-<div class="lb-mobile-story-copy">
-
-<p class="section-label">THE JOURNEY</p>
-
-<h3>Half the fun is seeing what happens next.</h3>
-
-<p>
-One of the things we loved about Lombok
-was getting out and exploring. Travelling
-around the island brings plenty of little
-surprises, and not everything needs
-to be planned.
-</p>
-
-<p>
-We even found ourselves sharing the road
-with buffalo. These are the sorts of
-moments that make a journey feel like your own.
-</p>
-
-</div>
-
-<img src="lombok4.jpeg" alt="Buffalo crossing a road in Lombok" loading="lazy">
-<img src="lombok6.jpeg" alt="A colourful little vehicle in Lombok" loading="lazy">
-<img src="lombok5.jpeg" alt="A tropical beach along the Lombok coastline" loading="lazy">
-
-<div class="lb-mobile-story-copy">
-
-<p class="section-label">SIMPLE STOPS</p>
-
-<h3>Good food, cold drinks and somewhere to sit.</h3>
-
-<p>
-Some of our favourite stops were the simple
-ones. Little beach places, somewhere to sit
-in the shade and a cold drink while looking
-out over the water.
-</p>
-
-<p>
-There is no need to make everything complicated.
-That laid-back approach is part of Lombok's charm.
-</p>
-
-</div>
-
-<img src="lombok7.jpeg" alt="A relaxed beachside stop in Lombok" loading="lazy">
+        </div>
 
 
-<!-- KUTA -->
+        <!-- JOURNEY -->
 
-<div class="lb-mobile-story-copy">
+        <div class="lb-mobile-story-copy">
 
-<p class="section-label">KUTA</p>
+            <p class="section-label">THE JOURNEY</p>
 
-<h3>Coffee, cafés and a little island energy.</h3>
+            <h3>Half the fun is seeing what happens next.</h3>
 
-<p>
-We really loved Kuta. It has a relaxed,
-youthful feel and is somewhere we were
-very happy simply spending time.
-</p>
+            <p>
+                One of the things we loved about Lombok
+                was getting out and exploring. Travelling
+                around the island brings plenty of little
+                surprises, and not everything needs
+                to be planned.
+            </p>
 
-<p>
-We enjoyed sitting in coffee shops,
-watching the town go by and discovering
-the little places that give the area
-its character.
-</p>
+            <p>
+                We even found ourselves sharing the road
+                with buffalo. These are the sorts of
+                moments that make a journey feel like your own.
+            </p>
 
-</div>
+        </div>
 
-<img src="lombok9.jpeg" alt="Exploring the streets of Lombok" loading="lazy">
-<img src="lombok17.jpeg" alt="A café and local street life in Lombok" loading="lazy">
-<img src="lombok20.jpeg" alt="Fresh local produce at a Lombok market" loading="lazy">
+        <img src="lombok4.jpeg"
+             alt="Buffalo crossing a road in Lombok"
+             loading="lazy">
 
-
-<!-- SURF -->
-
-<div class="lb-mobile-story-copy">
-
-<p class="section-label">SURF &amp; SEA</p>
-
-<h3>Learning the rhythm of the coast.</h3>
-
-<p>
-We loved watching the boys learning to surf.
-There is something very enjoyable about
-spending time around the water, whether
-you are getting in yourself or simply
-watching from the beach.
-</p>
-
-<p>
-The coastline around Kuta gives the
-whole area a lovely surf culture.
-</p>
-
-</div>
-
-<img src="lombok19.jpeg" alt="Surfboards ready for a day on the water" loading="lazy">
-<img src="lombok16.jpeg" alt="A surfer silhouetted against the evening light" loading="lazy">
-<img src="lombok14.jpeg" alt="A quiet beach and surf along the Lombok coast" loading="lazy">
+        <img src="lombok6.jpeg"
+             alt="A colourful little vehicle in Lombok"
+             loading="lazy">
 
 
-<!-- GILIS -->
+        <!-- SIMPLE STOPS -->
 
-<div class="lb-mobile-story-copy">
+        <img src="lombok5.jpeg"
+             alt="A tropical beach along the Lombok coastline"
+             loading="lazy">
 
-<p class="section-label">THE GILI ISLANDS</p>
+        <div class="lb-mobile-story-copy">
 
-<h3>Clear water, reefs and island days.</h3>
+            <p class="section-label">SIMPLE STOPS</p>
 
-<p>
-The Gilis were one of the highlights
-of our time in Lombok. We loved exploring
-by boat, swimming in the clear water
-and discovering the reefs around the islands.
-</p>
+            <h3>Good food, cold drinks and somewhere to sit.</h3>
 
-<p>
-We saw turtles and enjoyed the slower
-pace on land just as much as the time
-in the water.
-</p>
+            <p>
+                Some of our favourite stops were the simple
+                ones. Little beach places, somewhere to sit
+                in the shade and a cold drink while looking
+                out over the water.
+            </p>
 
-</div>
+            <p>
+                There is no need to make everything complicated.
+                That laid-back approach is part of Lombok's charm.
+            </p>
 
-<img src="lombok2.jpeg" alt="Turquoise water and green islands around Lombok" loading="lazy">
-<img src="lombok11.jpeg" alt="Clear water around the Gili Islands" loading="lazy">
-<img src="lombok22.jpeg" alt="Family enjoying the shallow turquoise water" loading="lazy">
+        </div>
+
+        <img src="lombok7.jpeg"
+             alt="A relaxed beachside stop in Lombok"
+             loading="lazy">
 
 
-<!-- EVENINGS -->
+        <!-- KUTA -->
 
-<div class="lb-mobile-story-copy">
+        <div class="lb-mobile-story-copy">
 
-<p class="section-label">THE EVENINGS</p>
+            <p class="section-label">KUTA</p>
 
-<h3>Time to slow down.</h3>
+            <h3>Coffee, cafés and a little island energy.</h3>
 
-<p>
-Some of the best memories are not
-necessarily the big excursions. They
-are the evenings, the changing light
-and the time spent watching the sun
-disappear over the water.
-</p>
+            <p>
+                We really loved Kuta. It has a relaxed,
+                youthful feel and is somewhere we were
+                very happy simply spending time.
+            </p>
 
-<p>
-Lombok gave us plenty of those moments.
-</p>
+            <p>
+                We enjoyed sitting in coffee shops,
+                watching the town go by and discovering
+                the little places that give the area
+                its character.
+            </p>
 
-</div>
+        </div>
 
-<img src="lombok3.jpeg" alt="A dramatic Lombok sunset" loading="lazy">
-<img src="lombok15.jpeg" alt="Sunset over the Lombok coastline" loading="lazy">
-<img src="lombok8.jpeg" alt="Evening light on a Lombok beach" loading="lazy">
+        <img src="lombok9.jpeg"
+             alt="Exploring the streets of Lombok"
+             loading="lazy">
 
-<div class="lb-mobile-story-copy">
+        <img src="lombok17.jpeg"
+             alt="A café and local street life in Lombok"
+             loading="lazy">
 
-<p class="section-label">THE ISLAND FEEL</p>
+        <img src="lombok20.jpeg"
+             alt="Fresh local produce at a Lombok market"
+             loading="lazy">
 
-<h3>Beautiful places and little discoveries.</h3>
 
-<p>
-From the quieter beaches to the busy
-little corners of the island, we loved
-the variety of experiences Lombok offered.
-</p>
+        <!-- SURF -->
 
-</div>
+        <div class="lb-mobile-story-copy">
 
-<img src="lombok12.jpeg" alt="An open stretch of Lombok beach" loading="lazy">
-<img src="lombok13.jpeg" alt="A beach framed by tropical trees" loading="lazy">
-<img src="lombok18.jpeg" alt="Evening sky above the sea" loading="lazy">
+            <p class="section-label">SURF &amp; SEA</p>
 
-</div>
+            <h3>Learning the rhythm of the coast.</h3>
+
+            <p>
+                We loved watching the boys learning to surf.
+                There is something very enjoyable about
+                spending time around the water, whether
+                you are getting in yourself or simply
+                watching from the beach.
+            </p>
+
+            <p>
+                The coastline around Kuta gives the
+                whole area a lovely surf culture.
+            </p>
+
+        </div>
+
+        <img src="lombok19.jpeg"
+             alt="Surfboards ready for a day on the water"
+             loading="lazy">
+
+        <img src="lombok16.jpeg"
+             alt="A surfer silhouetted against the evening light"
+             loading="lazy">
+
+        <img src="lombok14.jpeg"
+             alt="A quiet beach and surf along the Lombok coast"
+             loading="lazy">
+
+
+        <!-- THE GILIS -->
+
+        <div class="lb-mobile-story-copy">
+
+            <p class="section-label">THE GILI ISLANDS</p>
+
+            <h3>Clear water, reefs and island days.</h3>
+
+            <p>
+                The Gilis were one of the highlights
+                of our time in Lombok. We loved exploring
+                by boat, swimming in the clear water
+                and discovering the reefs around the islands.
+            </p>
+
+            <p>
+                We saw turtles and enjoyed the slower
+                pace on land just as much as the time
+                in the water.
+            </p>
+
+        </div>
+
+        <img src="lombok2.jpeg"
+             alt="Turquoise water and green islands around Lombok"
+             loading="lazy">
+
+        <img src="lombok11.jpeg"
+             alt="Clear water around the Gili Islands"
+             loading="lazy">
+
+        <img src="lombok22.jpeg"
+             alt="Family enjoying the shallow turquoise water"
+             loading="lazy">
+
+
+        <!-- EVENINGS -->
+
+        <div class="lb-mobile-story-copy">
+
+            <p class="section-label">THE EVENINGS</p>
+
+            <h3>Time to slow down.</h3>
+
+            <p>
+                Some of the best memories are not
+                necessarily the big excursions. They
+                are the evenings, the changing light
+                and the time spent watching the sun
+                disappear over the water.
+            </p>
+
+            <p>
+                Lombok gave us plenty of those moments.
+            </p>
+
+        </div>
+
+        <img src="lombok3.jpeg"
+             alt="A dramatic Lombok sunset"
+             loading="lazy">
+
+        <img src="lombok15.jpeg"
+             alt="Sunset over the Lombok coastline"
+             loading="lazy">
+
+
+        <!-- MORE MOMENTS -->
+
+        <div class="lb-mobile-story-copy">
+
+            <p class="section-label">THE ISLAND FEEL</p>
+
+            <h3>Beautiful places and little discoveries.</h3>
+
+            <p>
+                From the quieter beaches to the busy
+                little corners of the island, we loved
+                the variety of experiences Lombok offered.
+            </p>
+
+        </div>
+
+        <img src="lombok8.jpeg"
+             alt="Evening light on a Lombok beach"
+             loading="lazy">
+
+        <img src="lombok12.jpeg"
+             alt="An open stretch of Lombok beach"
+             loading="lazy">
+
+        <img src="lombok13.jpeg"
+             alt="A beach framed by tropical trees"
+             loading="lazy">
+
+        <img src="lombok18.jpeg"
+             alt="Evening sky above the sea"
+             loading="lazy">
+
+    </div>
+
 </section>
 
 
-<!-- PLANNING -->
+<!-- =====================================================
+     PLANNING YOUR VISIT
+====================================================== -->
 
 <section class="lb-mobile-info section">
 
-<div class="container">
+    <div class="container">
 
-<p class="section-label">PLANNING YOUR VISIT</p>
+        <p class="section-label">PLANNING YOUR VISIT</p>
 
-<h2>When to go and how to make the most of it.</h2>
+        <h2>When to go and how to make the most of it.</h2>
 
-<p>
-Lombok is an island that rewards a little
-planning, but we would also leave plenty
-of room for spontaneous stops and exploring.
-</p>
+        <p>
+            Lombok is an island that rewards a little
+            planning, but we would also leave plenty
+            of room for spontaneous stops and exploring.
+        </p>
 
-<div class="lb-mobile-info-item">
 
-<p class="section-label">BEST TIME TO VISIT</p>
-<h3>May – October</h3>
+        <div class="lb-mobile-info-item">
 
-<p>
-The dry season is generally the best time
-to explore Lombok, with sunnier weather
-and good conditions for beach days and
-getting out around the island.
-</p>
+            <p class="section-label">BEST TIME TO VISIT</p>
 
-<p>
-July and August are popular holiday months,
-so accommodation can be busier.
-</p>
+            <h3>May – October</h3>
 
-</div>
+            <p>
+                The dry season is generally the best time
+                to explore Lombok, with sunnier weather
+                and good conditions for beach days and
+                getting out around the island.
+            </p>
 
-<div class="lb-mobile-info-item">
+            <p>
+                July and August are popular holiday months,
+                so accommodation can be busier.
+            </p>
 
-<p class="section-label">WEATHER &amp; CONDITIONS</p>
-<h3>Warm and tropical</h3>
+        </div>
 
-<p>
-Lombok is warm throughout the year.
-The drier months generally bring more
-reliable sunshine, while the wetter
-season usually falls between November
-and March.
-</p>
 
-<p>
-Conditions can vary, particularly
-for surfing and boat trips.
-</p>
+        <div class="lb-mobile-info-item">
 
-</div>
+            <p class="section-label">WEATHER &amp; CONDITIONS</p>
 
-<div class="lb-mobile-info-item">
+            <h3>Warm and tropical</h3>
 
-<p class="section-label">HOW LONG TO STAY</p>
-<h3>Seven days or more</h3>
+            <p>
+                Lombok is warm throughout the year.
+                The drier months generally bring more
+                reliable sunshine, while the wetter
+                season usually falls between November
+                and March.
+            </p>
 
-<p>
-We would allow enough time to enjoy
-the different parts of the island
-rather than rushing between them.
-</p>
+            <p>
+                Conditions can vary, particularly
+                for surfing and boat trips.
+            </p>
 
-<p>
-A few nights in the south, time further
-along the coast and a couple of days
-exploring the Gilis makes a lovely trip.
-</p>
+        </div>
 
-</div>
 
-<div class="lb-mobile-info-item">
+        <div class="lb-mobile-info-item">
 
-<p class="section-label">GETTING THERE</p>
-<h3>Via Lombok Airport</h3>
+            <p class="section-label">HOW LONG TO STAY</p>
 
-<p>
-Lombok International Airport is the
-main arrival point. From there, the
-southern coast and other parts of
-the island can be reached by road.
-</p>
+            <h3>Seven days or more</h3>
 
-</div>
+            <p>
+                We would allow enough time to enjoy
+                the different parts of the island
+                rather than rushing between them.
+            </p>
 
-<div class="lb-mobile-info-item">
+            <p>
+                A few nights in the south, time further
+                along the coast and a couple of days
+                exploring the Gilis makes a lovely trip.
+            </p>
 
-<p class="section-label">GETTING AROUND</p>
-<h3>Explore by road and boat</h3>
+        </div>
 
-<p>
-We enjoyed moving between different
-parts of Lombok by road. For the Gili
-Islands, boats are an essential part
-of the experience.
-</p>
 
-<p>
-Allow time for the journeys rather
-than trying to fit too much into one day.
-</p>
+        <div class="lb-mobile-info-item">
 
-</div>
+            <p class="section-label">GETTING THERE</p>
 
-<div class="lb-mobile-info-item">
+            <h3>Via Lombok Airport</h3>
 
-<p class="section-label">WHO WILL LOVE IT</p>
-<h3>Families, couples and explorers</h3>
+            <p>
+                Lombok International Airport is the
+                main arrival point. From there, the
+                southern coast and other parts of
+                the island can be reached by road.
+            </p>
 
-<p>
-Lombok works particularly well for
-people who enjoy a mix of comfortable
-stays, beaches, good food, surfing
-and getting out to explore.
-</p>
+        </div>
 
-<p>
-It is a wonderful alternative to
-a conventional resort holiday.
-</p>
 
-</div>
+        <div class="lb-mobile-info-item">
 
-</div>
+            <p class="section-label">GETTING AROUND</p>
+
+            <h3>Explore by road and boat</h3>
+
+            <p>
+                We enjoyed moving between different
+                parts of Lombok by road. For the Gili
+                Islands, boats are an essential part
+                of the experience.
+            </p>
+
+            <p>
+                Allow time for the journeys rather
+                than trying to fit too much into one day.
+            </p>
+
+        </div>
+
+
+        <div class="lb-mobile-info-item">
+
+            <p class="section-label">WHO WILL LOVE IT</p>
+
+            <h3>Families, couples and explorers</h3>
+
+            <p>
+                Lombok works particularly well for
+                people who enjoy a mix of comfortable
+                stays, beaches, good food, surfing
+                and getting out to explore.
+            </p>
+
+            <p>
+                It is a wonderful alternative to
+                a conventional resort holiday.
+            </p>
+
+        </div>
+
+    </div>
+
 </section>
 
 
-<!-- RECOMMENDATIONS -->
+<!-- =====================================================
+     OUR RECOMMENDATIONS
+====================================================== -->
 
 <section class="lb-mobile-recommendations section">
 
-<div class="container">
+    <div class="container">
 
-<div class="section-heading">
-<p>OUR RECOMMENDATIONS</p>
-<h2>Places &amp; experiences we loved.</h2>
-</div>
+        <div class="section-heading">
 
-<article class="lb-mobile-recommendation">
-<p class="story-number">01</p>
-<h3>Lobster Bay</h3>
-<p>
-A private villa retreat in the south east.
-We loved the private pool, secluded beach,
-beautiful sunsets and especially the warm
-welcome from the family running the place.
-</p>
-</article>
+            <p>OUR RECOMMENDATIONS</p>
 
-<article class="lb-mobile-recommendation">
-<p class="story-number">02</p>
-<h3>Segara</h3>
-<p>
-A small collection of comfortable bungalows,
-a lovely pool and a superb beachfront
-restaurant serving fresh, healthy dishes.
-A great relaxed stop along the southern coast.
-</p>
-</article>
+            <h2>Places &amp; experiences we loved.</h2>
 
-<article class="lb-mobile-recommendation">
-<p class="story-number">03</p>
-<h3>The Oberoi</h3>
-<p>
-A great northern base for exploring the
-three Gili Islands and getting out on
-the water.
-</p>
-</article>
+        </div>
 
-<article class="lb-mobile-recommendation">
-<p class="story-number">04</p>
-<h3>Pondok Santi</h3>
-<p>
-A massive recommendation on Gili T.
-A small family-owned boutique on the
-quieter side of the island, with a
-beautiful reef, lovely accommodation
-and wonderful beachfront dining.
-</p>
-</article>
 
-<article class="lb-mobile-recommendation">
-<p class="story-number">05</p>
-<h3>The three Gili Islands</h3>
-<p>
-Make the effort to explore all three.
-We loved jumping between them by
-spider boat and discovering the
-different character of each island.
-</p>
-</article>
+        <article class="lb-mobile-recommendation">
 
-<article class="lb-mobile-recommendation">
-<p class="story-number">06</p>
-<h3>Kuta</h3>
-<p>
-A lovely place to spend time. Coffee
-shops, surfing, local restaurants
-and a relaxed atmosphere that makes
-it easy to settle in.
-</p>
-</article>
+            <p class="story-number">01</p>
 
-<article class="lb-mobile-recommendation">
-<p class="story-number">07</p>
-<h3>Tribe</h3>
-<p>
-One of our favourite Kuta stops.
-Grab a coffee and watch the skateboarders
-while the world goes by.
-</p>
-</article>
+            <h3>
+                <a href="partners.html#partner-lobster-bay">Lobster Bay</a>
+            </h3>
 
-<article class="lb-mobile-recommendation">
-<p class="story-number">08</p>
-<h3>Beach warungs</h3>
-<p>
-Do not overlook the simple places
-along the coast. Good food, cold
-drinks and somewhere to sit are
-sometimes all you need.
-</p>
-</article>
+            <p>
+                A private villa retreat in the south east.
+                We loved the private pool, secluded beach,
+                beautiful sunsets and especially the warm
+                welcome from the family running the place.
+            </p>
 
-</div>
+        </article>
+
+
+        <article class="lb-mobile-recommendation">
+
+            <p class="story-number">02</p>
+
+            <h3>
+                <a href="partners.html#partner-segara">Segara</a>
+            </h3>
+
+            <p>
+                A small collection of comfortable bungalows,
+                a lovely pool and a superb beachfront
+                restaurant serving fresh, healthy dishes.
+                A great relaxed stop along the southern coast.
+            </p>
+
+        </article>
+
+
+        <article class="lb-mobile-recommendation">
+
+            <p class="story-number">03</p>
+
+            <h3>
+                <a href="partners.html#partner-oberoi">The Oberoi</a>
+            </h3>
+
+            <p>
+                A great northern base for exploring the
+                three Gili Islands and getting out on
+                the water.
+            </p>
+
+        </article>
+
+
+        <article class="lb-mobile-recommendation">
+
+            <p class="story-number">04</p>
+
+            <h3>
+                <a href="partners.html#partner-pondok-santi">Pondok Santi</a>
+            </h3>
+
+            <p>
+                A massive recommendation on Gili T.
+                A small family-owned boutique on the
+                quieter side of the island, with a
+                beautiful reef, lovely accommodation
+                and wonderful beachfront dining.
+            </p>
+
+        </article>
+
+
+        <article class="lb-mobile-recommendation">
+
+            <p class="story-number">05</p>
+
+            <h3>The three Gili Islands</h3>
+
+            <p>
+                Make the effort to explore all three.
+                We loved jumping between them by
+                spider boat and discovering the
+                different character of each island.
+            </p>
+
+        </article>
+
+
+        <article class="lb-mobile-recommendation">
+
+            <p class="story-number">06</p>
+
+            <h3>Kuta</h3>
+
+            <p>
+                A lovely place to spend time. Coffee
+                shops, surfing, local restaurants
+                and a relaxed atmosphere that makes
+                it easy to settle in.
+            </p>
+
+        </article>
+
+
+        <article class="lb-mobile-recommendation">
+
+            <p class="story-number">07</p>
+
+            <h3>Tribe</h3>
+
+            <p>
+                One of our favourite Kuta stops.
+                Grab a coffee and watch the skateboarders
+                while the world goes by.
+            </p>
+
+        </article>
+
+
+        <article class="lb-mobile-recommendation">
+
+            <p class="story-number">08</p>
+
+            <h3>Beach warungs</h3>
+
+            <p>
+                Do not overlook the simple places
+                along the coast. Good food, cold
+                drinks and somewhere to sit are
+                sometimes all you need.
+            </p>
+
+        </article>
+
+    </div>
+
 </section>
 
 
-<!-- OUR EDIT -->
+<!-- =====================================================
+     OUR EDIT
+====================================================== -->
 
 <section class="lb-mobile-journal section">
 
-<div class="container">
+    <div class="container">
 
-<p class="section-label">OUR EDIT</p>
+        <p class="section-label">OUR EDIT</p>
 
-<h2>Don't stay in one place.</h2>
+        <h2>Don't stay in one place.</h2>
 
-<p>
-Lombok is an island we'd recommend exploring
-properly. We loved moving around and
-experiencing different parts of it rather
-than choosing one resort and staying there
-for the entire trip.
-</p>
+        <p>
+            Lombok is an island we'd recommend exploring
+            properly. We loved moving around and
+            experiencing different parts of it rather
+            than choosing one resort and staying there
+            for the entire trip.
+        </p>
 
-<p>
-Lobster Bay in the south east was a wonderful
-place to begin. The private villa, pool,
-secluded beach and warm family hospitality
-made it a particularly memorable stay.
-</p>
+        <p>
+            Lobster Bay in the south east was a wonderful
+            place to begin. The private villa, pool,
+            secluded beach and warm family hospitality
+            made it a particularly memorable stay.
+        </p>
 
-<p>
-Moving west to Segara gave us another
-lovely experience. Small bungalows, a
-great beachfront restaurant, healthy food
-and a relaxed pool setting. It was a
-different feel, but one we enjoyed just
-as much.
-</p>
+        <p>
+            Moving west to Segara gave us another
+            lovely experience. Small bungalows, a
+            great beachfront restaurant, healthy food
+            and a relaxed pool setting. It was a
+            different feel, but one we enjoyed just
+            as much.
+        </p>
 
-<p>
-Further north, The Oberoi worked brilliantly
-as a base for exploring the Gilis. We loved
-jumping between all three by spider boat,
-seeing turtles and discovering the different
-character of each island. Pondok Santi on
-Gili T was a real highlight.
-</p>
+        <p>
+            Further north, The Oberoi worked brilliantly
+            as a base for exploring the Gilis. We loved
+            jumping between all three by spider boat,
+            seeing turtles and discovering the different
+            character of each island. Pondok Santi on
+            Gili T was a real highlight.
+        </p>
 
-<p>
-And then there was Kuta. We loved the coffee
-shops, the skateboarders at Tribe, the boys
-learning to surf and the simple pleasure of
-sitting somewhere and watching the world go by.
-</p>
+        <p>
+            And then there was Kuta. We loved the coffee
+            shops, the skateboarders at Tribe, the boys
+            learning to surf and the simple pleasure of
+            sitting somewhere and watching the world go by.
+        </p>
 
-<p>
-For us, Lombok was about variety. Beautiful
-places to stay, great food, time on the water
-and plenty of little discoveries along the way.
-If we were planning the trip again, we would
-do exactly the same thing: move around,
-take our time and enjoy each part of the island.
-</p>
+        <p>
+            For us, Lombok was about variety. Beautiful
+            places to stay, great food, time on the water
+            and plenty of little discoveries along the way.
+            If we were planning the trip again, we would
+            do exactly the same thing: move around,
+            take our time and enjoy each part of the island.
+        </p>
 
-</div>
+    </div>
+
 </section>
 
 
-<!-- MAP -->
+<!-- =====================================================
+     MAP
+====================================================== -->
 
 <section class="edition-map section">
 
-<div class="container">
+    <div class="container">
 
-<div class="edition-map-inner">
+        <div class="edition-map-inner">
 
-<p class="section-label">OUR MAP</p>
+            <p class="section-label">OUR MAP</p>
 
-<h2>Lombok &amp; the Gilis.</h2>
+            <h2>Lombok &amp; the Gilis.</h2>
 
-<p>
-From the southern coast and its boutique
-villa stays to the Gili Islands further north,
-Lombok is best experienced by moving around
-and discovering what each part has to offer.
-</p>
+            <p>
+                From the southern coast and its boutique
+                villa stays to the Gili Islands further north,
+                Lombok is best experienced by moving around
+                and discovering what each part has to offer.
+            </p>
 
-</div>
-</div>
+        </div>
+
+    </div>
+
 </section>
 
 
@@ -2279,9 +2735,9 @@ and discovering what each part has to offer.
 
 <section class="edition-end">
 
-<a href="/" class="text-link">← Back to Home</a>
+    <a href="index.html" class="text-link">← Back to Home</a>
 
-<a href="editions.html" class="text-link">View All Editions →</a>
+    <a href="editions.html" class="text-link">View All Editions →</a>
 
 </section>
 
@@ -2289,38 +2745,106 @@ and discovering what each part has to offer.
 
 
 <!-- =====================================================
-     FOOTER
+     FOOTER — MATCHES KOMODO / JAVA
 ====================================================== -->
 
 <footer class="site-footer">
 
-<div class="site-footer-inner">
+    <div class="site-footer-inner">
 
-<div>
+        <div>
 
-<div class="footer-logo">THE EXPAT EDITS</div>
+            <a href="index.html" class="footer-logo">THE EXPAT EDITS</a>
 
-<p class="footer-description">
-Travel, places &amp; observations from life abroad.
-</p>
+            <p class="footer-description">
+                Travel, places &amp; observations from life abroad.
+            </p>
 
-</div>
+        </div>
 
-<nav class="footer-nav">
-<a href="editions.html">Editions</a>
-<a href="index-new.html#journal">Journal</a>
-<a href="index-new.html#map">Map</a>
-<a href="index-new.html#about">About</a>
-</nav>
+        <nav class="footer-nav" aria-label="Footer navigation">
 
-<a href="https://www.instagram.com/theexpatedits/" class="footer-social" target="_blank" rel="noopener">
-Instagram
-</a>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="editions.html">Editions</a>
+            <a href="journal.html">Journal</a>
+            <a href="partners.html">Partners</a>
 
-<p class="footer-copyright">© The Expat Edits</p>
+        </nav>
 
-</div>
+        <a href="https://www.instagram.com/theexpatedits/"
+           class="footer-social"
+           target="_blank"
+           rel="noopener">
+            Instagram
+        </a>
+
+        <p class="footer-copyright">
+            © The Expat Edits
+        </p>
+
+    </div>
+
 </footer>
+
+
+<!-- =====================================================
+     MOBILE NAVIGATION — JAVA / KOMODO SCRIPT
+====================================================== -->
+
+<script>
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const menuToggle = document.querySelector(".menu-toggle");
+    const mobileNav = document.querySelector("#mobile-navigation");
+
+    if (!menuToggle || !mobileNav) return;
+
+    function closeMenu() {
+
+        mobileNav.classList.remove("is-open");
+
+        menuToggle.setAttribute("aria-expanded", "false");
+
+        menuToggle.setAttribute("aria-label", "Open navigation");
+
+    }
+
+    menuToggle.addEventListener("click", function () {
+
+        const isOpen = mobileNav.classList.toggle("is-open");
+
+        menuToggle.setAttribute("aria-expanded", String(isOpen));
+
+        menuToggle.setAttribute(
+            "aria-label",
+            isOpen ? "Close navigation" : "Open navigation"
+        );
+
+    });
+
+    mobileNav.querySelectorAll("a").forEach(function (link) {
+
+        link.addEventListener("click", closeMenu);
+
+    });
+
+    document.addEventListener("keydown", function (event) {
+
+        if (event.key === "Escape") closeMenu();
+
+    });
+
+    window.addEventListener("resize", function () {
+
+        if (window.innerWidth > 768) closeMenu();
+
+    });
+
+});
+
+</script>
 
 </body>
 </html>

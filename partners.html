@@ -351,7 +351,7 @@
         }
 
         .mobile-nav.is-open {
-            display: flex;
+            display: flex !important;
             flex-direction: column;
             gap: 0;
             position: absolute;
@@ -360,20 +360,20 @@
             right: 0;
             z-index: 1001;
             padding: 12px 24px 22px;
-            background: #fff;
-            border-top: 1px solid rgba(0, 0, 0, 0.08);
-            box-shadow: 0 12px 20px rgba(0, 0, 0, 0.08);
+            background: #111111 !important;
+            border-top: 1px solid rgba(255, 255, 255, 0.12);
+            box-shadow: 0 12px 20px rgba(0, 0, 0, 0.2);
         }
 
         .mobile-nav a {
             display: block;
             padding: 13px 0;
-            color: inherit;
+            color: #ffffff !important;
             text-decoration: none;
             font-size: 12px;
             letter-spacing: 0.12em;
             text-transform: uppercase;
-            border-bottom: 1px solid rgba(0, 0, 0, 0.07);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.12);
         }
 
         .mobile-nav a:last-child {
@@ -1718,19 +1718,80 @@
 
             <div class="partner-property">
                 <div class="partner-property-name">
-                    <a href="bangkok.html">Pullman</a>
+                    <a href="#pullman-bangkok">Pullman Bangkok</a>
                 </div>
-                <div class="partner-property-location">Bangkok</div>
+                <div class="partner-property-location">Bangkok · Thailand</div>
             </div>
 
             <div class="partner-property">
                 <div class="partner-property-name">
-                    <a href="bangkok.html">Rosewood</a>
+                    <a href="bangkok.html">Rosewood Bangkok</a>
                 </div>
-                <div class="partner-property-location">Bangkok</div>
+                <div class="partner-property-location">Bangkok · Thailand</div>
             </div>
 
         </div>
+
+
+        <!-- BANGKOK HOTEL PROFILES -->
+
+        <section class="java-hotel-profiles" id="bangkok-hotels">
+
+            <h3 class="partners-subheading">
+                A Closer Look
+            </h3>
+
+            <p class="java-profiles-intro">
+                Bangkok was a brilliant family city break for us.
+                The river, temples and different neighbourhoods
+                made it a rewarding city to explore, while the
+                Pullman provided a comfortable base for our stay.
+            </p>
+
+
+            <article class="java-hotel-profile" id="pullman-bangkok">
+
+                <h3>Pullman Bangkok</h3>
+
+                <div class="java-hotel-location">
+                    Bangkok · Thailand
+                </div>
+
+                <p>
+                    We stayed at the Pullman and were very happy
+                    with our choice. Its location made it a
+                    convenient base for getting out and exploring
+                    Bangkok, without spending the whole trip
+                    travelling between places.
+                </p>
+
+                <p>
+                    The family room worked particularly well for us.
+                    Having enough space makes a real difference
+                    on a city break, especially when travelling
+                    with children.
+                </p>
+
+                <p>
+                    The rooftop bar was another highlight.
+                    It was a lovely place to return to after
+                    a day out, take in the skyline and enjoy
+                    a drink while Bangkok carried on below us.
+                </p>
+
+                <p>
+                    Our verdict: a practical and comfortable
+                    family choice, well located for exploring
+                    Bangkok and with a rooftop bar we enjoyed.
+                </p>
+
+                <a class="java-hotel-link" href="bangkok.html">
+                    Read the Bangkok Edition
+                </a>
+
+            </article>
+
+        </section>
 
 
         <!-- =================================================

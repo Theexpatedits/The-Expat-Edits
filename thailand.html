@@ -1,11 +1,29 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Thailand Islands | The Expat Edits</title>
-<meta name="description" content="Three islands, three different rhythms. Our first-hand guide to Koh Samui, Koh Phangan and Koh Tao.">
+
+<title>Thailand Islands Travel Guide | Koh Samui, Koh Phangan &amp; Koh Tao | The Expat Edits</title>
+
+<meta name="description" content="Three islands, three different rhythms. Our first-hand Thailand Islands travel guide to Sarei Samui, Koh Phangan, Koh Tao, hidden beaches, boat trips and unforgettable sunsets.">
+<meta name="author" content="The Expat Edits">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#242320">
+
+<meta property="og:type" content="article">
+<meta property="og:title" content="Thailand Islands | The Expat Edits">
+<meta property="og:description" content="Three islands, hidden beaches and a slower rhythm. Discover our first-hand journey through Koh Samui, Koh Phangan and Koh Tao.">
+<meta property="og:image" content="../images/home/samuihero.jpeg">
+<meta property="og:image:alt" content="Thailand island guardian statue">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Thailand Islands | The Expat Edits">
+<meta name="twitter:description" content="Our first-hand guide to Koh Samui, Koh Phangan and Koh Tao.">
+<meta name="twitter:image" content="../images/home/samuihero.jpeg">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,9 +33,10 @@
 <link rel="stylesheet" href="style-editions-new.css">
 
 <style>
+
 /* =========================================================
    THAILAND ISLANDS
-   KOMODO EDITORIAL ARCHITECTURE
+   KOMODO HOTEL-LED EDITORIAL ARCHITECTURE
 ========================================================= */
 
 .thailand-desktop { display:block; }
@@ -25,7 +44,6 @@
 
 .th-opening,
 .th-editorial,
-.th-hotel,
 .th-info,
 .th-recommendations,
 .th-journal,
@@ -52,9 +70,14 @@
     opacity:.65;
 }
 
-/* =========================================================
-   DESKTOP
-========================================================= */
+.th-kicker {
+    font-size:.7rem;
+    letter-spacing:.16em;
+    text-transform:uppercase;
+    opacity:.7;
+}
+
+/* DESKTOP */
 
 @media (min-width:769px) {
 
@@ -65,8 +88,6 @@
     --th-line:rgba(255,255,255,.12);
     --th-line-strong:rgba(255,255,255,.16);
 }
-
-/* OPENING */
 
 .th-opening {
     width:var(--th-wide);
@@ -126,14 +147,9 @@
 }
 
 .th-opening-intro h2 { margin:0 0 28px; }
-
 .th-opening-intro-copy { max-width:560px; }
-
 .th-opening-intro-copy p { margin:0 0 20px; }
-
 .th-opening-intro-copy p:last-child { margin-bottom:0; }
-
-/* EDITORIAL CANVAS */
 
 .th-editorial {
     width:var(--th-width);
@@ -155,7 +171,6 @@
 }
 
 .th-text { align-self:center; }
-
 .th-text .section-label { margin-bottom:12px; }
 
 /* HOTEL FEATURE */
@@ -169,6 +184,8 @@
     max-width:750px;
     margin-bottom:60px;
 }
+
+.th-hotel-heading h2 { margin-bottom:20px; }
 
 .th-hotel-layout {
     display:grid;
@@ -193,9 +210,7 @@
 .th-hotel-images img:last-child { margin-top:65px; }
 
 .th-hotel-copy { max-width:550px; }
-
 .th-hotel-copy h3 { margin-top:0; }
-
 .th-hotel-copy p { margin-top:0; }
 
 .th-hotel-note {
@@ -208,7 +223,8 @@
     display:grid;
     grid-template-columns:1fr 1fr;
     gap:90px;
-    padding:75px 0;
+    padding:75px 0 0;
+    margin-top:75px;
     border-top:1px solid var(--th-line);
 }
 
@@ -235,7 +251,7 @@
     display:block;
 }
 
-/* SAMUI */
+/* KOH SAMUI */
 
 .th-d1-text { grid-column:1 / span 3; padding-top:25px; }
 .th-d1-img1 { grid-column:4 / span 5; }
@@ -245,7 +261,7 @@
 .th-d2-text { grid-column:5 / span 3; padding:20px 5px 0; }
 .th-d2-img2 { grid-column:8 / span 5; padding-top:45px; }
 
-/* PHANGAN */
+/* KOH PHANGAN */
 
 .th-d3-text { grid-column:1 / span 3; padding-top:20px; }
 .th-d3-img1 { grid-column:4 / span 4; }
@@ -272,7 +288,7 @@
 .th-d7-img1 { grid-column:4 / span 5; }
 .th-d7-img2 { grid-column:9 / span 4; padding-top:60px; }
 
-/* TRAVEL INFORMATION */
+/* INFORMATION */
 
 .th-info {
     margin:30px 0 70px;
@@ -293,13 +309,11 @@
 }
 
 .th-info-item h3 { margin:10px 0 12px; }
-
 .th-info-item p { max-width:370px; }
 
 /* RECOMMENDATIONS */
 
 .th-recommendations { padding:30px 0 100px; }
-
 .th-recommendations-heading { margin-bottom:50px; }
 
 .th-recommendation-list {
@@ -349,7 +363,6 @@
 /* MAP */
 
 .th-map { padding:80px 0 70px; }
-
 .th-map-inner { max-width:650px; }
 
 /* END */
@@ -362,14 +375,15 @@
 
 }
 
-/* =========================================================
-   MOBILE — SEPARATE KOMODO-STYLE LAYOUT
-========================================================= */
+/* MOBILE NAVIGATION */
+
+.mobile-nav { display:none; }
+
+/* MOBILE */
 
 @media (max-width:768px) {
 
 .thailand-desktop { display:none; }
-
 .thailand-mobile { display:block; }
 
 .th-mobile-hotel { padding:55px 0; }
@@ -400,9 +414,7 @@
 .th-mobile-story-copy { padding:20px 0 30px; }
 
 .th-mobile-info { padding:55px 0; }
-
 .th-mobile-info-item { margin-bottom:35px; }
-
 .th-mobile-info-item:last-child { margin-bottom:0; }
 
 .th-mobile-recommendations { padding:55px 0; }
@@ -413,28 +425,111 @@
 }
 
 .th-mobile-recommendation h3 { margin:8px 0 12px; }
-
 .th-mobile-journal { padding:55px 0; }
 
+/* JAVA / KOMODO BLACK MOBILE MENU */
+
+.mobile-nav {
+    display:none;
+    position:absolute;
+    top:100%;
+    left:0;
+    right:0;
+    z-index:1000;
+    padding:25px 30px 30px;
+    background:#111;
+    border-top:1px solid rgba(255,255,255,.12);
+    border-bottom:1px solid rgba(255,255,255,.12);
+    flex-direction:column;
+    gap:22px;
 }
+
+.mobile-nav.is-open { display:flex; }
+
+.mobile-nav a {
+    display:block;
+    text-decoration:none;
+}
+
+}
+
+/* EXPLICIT MOBILE MENU OVERRIDE */
+
+@media (max-width:768px) {
+
+    header.site-header .mobile-nav {
+        display:none !important;
+        position:absolute !important;
+        top:100% !important;
+        left:0 !important;
+        right:0 !important;
+        width:100% !important;
+        box-sizing:border-box !important;
+        z-index:10000 !important;
+        padding:25px 30px 30px !important;
+        background:#111111 !important;
+        border-top:1px solid rgba(255,255,255,.12) !important;
+        border-bottom:1px solid rgba(255,255,255,.12) !important;
+        flex-direction:column !important;
+        gap:22px !important;
+    }
+
+    header.site-header .mobile-nav.is-open {
+        display:flex !important;
+    }
+
+    header.site-header .mobile-nav a {
+        display:block !important;
+        color:#eeeeee !important;
+        text-decoration:none !important;
+        padding:0 !important;
+        margin:0 !important;
+        font-size:1rem !important;
+    }
+
+}
+
 </style>
 </head>
 
 <body class="edition-page">
 
+<!-- HEADER — MATCHES KOMODO / JAVA -->
+
 <header class="site-header">
-<div class="site-header-inner">
-    <a href="/" class="site-logo">THE EXPAT EDITS</a>
-    <nav class="site-nav">
+
+    <div class="site-header-inner">
+
+        <a href="index.html" class="site-logo">THE EXPAT EDITS</a>
+
+        <nav class="site-nav" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="editions.html">Editions</a>
+            <a href="journal.html">Journal</a>
+            <a href="partners.html">Partners</a>
+        </nav>
+
+        <button class="menu-toggle"
+                type="button"
+                aria-label="Open navigation"
+                aria-expanded="false"
+                aria-controls="mobile-navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+    </div>
+
+    <nav class="mobile-nav" id="mobile-navigation" aria-label="Mobile navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
         <a href="editions.html">Editions</a>
-        <a href="index-new.html#journal">Journal</a>
-        <a href="index-new.html#map">Map</a>
-        <a href="index-new.html#about">About</a>
+        <a href="journal.html">Journal</a>
+        <a href="partners.html">Partners</a>
     </nav>
-    <button class="menu-toggle" type="button" aria-label="Open navigation">
-        <span></span><span></span><span></span>
-    </button>
-</div>
+
 </header>
 
 <!-- =====================================================
@@ -443,14 +538,16 @@
 
 <main class="thailand-desktop">
 
+<!-- OPENING -->
+
 <section class="th-opening">
 
     <div class="th-opening-hero">
-        <img
-            src="../images/home/samuihero.jpeg"
-            alt="Thailand island guardian statue"
-            loading="eager"
-        >
+
+        <img src="../images/home/samuihero.jpeg"
+             alt="Thailand island guardian statue"
+             loading="eager">
+
         <div class="edition-hero-overlay">
             <p class="eyebrow">THAILAND</p>
             <h1>Island Life</h1>
@@ -458,12 +555,17 @@
                 Three islands, hidden beaches and a slower rhythm.
             </p>
         </div>
+
     </div>
 
     <div class="th-opening-intro">
+
         <p class="section-label">THE EXPERIENCE</p>
+
         <h2>Three islands, one unforgettable escape.</h2>
+
         <div class="th-opening-intro-copy">
+
             <p>
                 There is something rather special about travelling
                 between the islands in the Gulf of Thailand. We
@@ -471,6 +573,7 @@
                 Samui, Koh Phangan and Koh Tao — and each offered
                 something quite different.
             </p>
+
             <p>
                 We began in the north of Koh Samui, where a quiet
                 beachfront hotel gave us a lovely base for exploring
@@ -479,12 +582,15 @@
                 finishing in Koh Tao, where the pace slowed down
                 once again.
             </p>
+
             <p>
                 Looking back, it was the contrast between the
                 three islands that made the trip work so well.
                 We wouldn't have wanted to choose just one.
             </p>
+
         </div>
+
     </div>
 
 </section>
@@ -496,31 +602,46 @@
 <section class="th-hotel">
 
     <div class="th-hotel-heading">
+
         <p class="section-label">WHERE WE STAYED</p>
+
         <h2>Three islands, three different bases.</h2>
+
         <p>
             Each island had its own character, and having a
             different base on each gave us the chance to
             experience them at their own pace.
         </p>
+
     </div>
 
-    <div class="th-hotel-layout">
+    <!-- SAREI SAMUI -->
+
+    <div class="th-hotel-layout" id="sarei-samui">
 
         <div class="th-hotel-images">
-            <img src="samui2.jpeg" alt="Sarei Samui" loading="lazy">
+
+            <img src="samui2.jpeg"
+                 alt="Our stay at Sarei Samui"
+                 loading="lazy">
+
         </div>
 
         <div class="th-hotel-copy">
+
             <p class="section-label">KOH SAMUI — THE STAY</p>
+
             <h3>Sarei Samui.</h3>
+
             <div class="th-rule"></div>
+
             <p>
                 We stayed in the north of Samui at Sarei Samui,
                 and it turned out to be a lovely choice. The
                 setting was peaceful, with the hotel sitting
                 directly on a beautiful, quiet beach.
             </p>
+
             <p>
                 The pool was great, but one of our favourite
                 parts of the stay was breakfast at the
@@ -528,22 +649,30 @@
                 to start the day before heading out to explore
                 the island.
             </p>
+
             <p>
                 The north worked particularly well as a base.
                 It gave us the quieter side of Samui while
                 keeping the rest of the island within easy
                 reach by car.
             </p>
+
         </div>
 
     </div>
 
+    <!-- OTHER ISLAND STAYS -->
+
     <div class="th-hotel-secondary">
 
-        <article>
+        <article id="varivana">
+
             <p class="section-label">KOH PHANGAN — THE STAY</p>
+
             <h3>Varivana.</h3>
+
             <div class="th-rule"></div>
+
             <p>
                 Our base on Koh Phangan was Varivana. This
                 was the island where we spent much of our
@@ -551,6 +680,7 @@
                 and discovering different stretches of
                 coastline.
             </p>
+
             <p>
                 Koh Phangan is a superb island to explore.
                 We found that arranging transport every day
@@ -558,12 +688,17 @@
                 getting out by boat became a much more
                 enjoyable way to discover the island.
             </p>
+
         </article>
 
-        <article>
+        <article id="heritage-hideaway">
+
             <p class="section-label">KOH TAO — THE STAY</p>
+
             <h3>The Heritage Hideaway.</h3>
+
             <div class="th-rule"></div>
+
             <p>
                 We finished the trip at The Heritage Hideaway
                 on Koh Tao. After the exploring and boat
@@ -571,12 +706,14 @@
                 was a lovely place to settle into a slower
                 rhythm.
             </p>
+
             <p>
                 Koh Tao was all about taking things a little
                 easier, wandering the streets, spending
                 time on the beaches and enjoying some
                 well-earned downtime.
             </p>
+
         </article>
 
     </div>
@@ -594,10 +731,16 @@
 
     <div class="th-destination-grid">
 
+        <!-- KOH SAMUI -->
+
         <div class="th-text th-d1-text">
+
             <p class="section-label">01 — KOH SAMUI</p>
+
             <h3>The quieter side of Samui.</h3>
+
             <div class="th-rule"></div>
+
             <p>
                 The north of Koh Samui was exactly what we
                 wanted at the start of the trip. Peaceful,
@@ -605,31 +748,54 @@
                 a chance to settle in before exploring
                 further afield.
             </p>
+
         </div>
 
-        <img class="th-d1-img1" src="samui1.png" alt="Koh Samui island scenery" loading="lazy">
-        <img class="th-d1-img2" src="samui3.jpeg" alt="Quiet beach on Koh Samui" loading="lazy">
+        <img class="th-d1-img1"
+             src="samui1.png"
+             alt="Koh Samui island scenery"
+             loading="lazy">
 
-        <img class="th-d2-img1" src="samui4.jpeg" alt="Koh Samui coastline" loading="lazy">
+        <img class="th-d1-img2"
+             src="samui3.jpeg"
+             alt="Quiet beach on Koh Samui"
+             loading="lazy">
+
+        <img class="th-d2-img1"
+             src="samui4.jpeg"
+             alt="Koh Samui coastline"
+             loading="lazy">
 
         <div class="th-text th-d2-text">
+
             <p class="section-label">EXPLORING BY CAR</p>
+
             <h3>Freedom to find your own way.</h3>
+
             <div class="th-rule"></div>
+
             <p>
                 We hired a car and loved having the freedom
                 to explore at our own pace. It made discovering
                 different parts of the island easy, with no
                 need to plan every stop in advance.
             </p>
+
         </div>
 
-        <img class="th-d2-img2" src="samui7.jpeg" alt="Koh Samui island sign surrounded by tropical greenery" loading="lazy">
+        <img class="th-d2-img2"
+             src="samui7.jpeg"
+             alt="Koh Samui island sign surrounded by tropical greenery"
+             loading="lazy">
 
         <div class="th-text th-d3-text">
+
             <p class="section-label">FISHERMAN'S VILLAGE</p>
+
             <h3>Evenings by the water.</h3>
+
             <div class="th-rule"></div>
+
             <p>
                 In the evenings we loved heading to
                 Fisherman's Village. It was a great place
@@ -637,18 +803,39 @@
                 the shops and enjoying a different side
                 of Samui after a day exploring.
             </p>
+
         </div>
 
-        <img class="th-d3-img1" src="samui16.jpeg" alt="Shaded tropical walkway" loading="lazy">
-        <img class="th-d3-img2" src="samui18.jpeg" alt="Swimming pool surrounded by tropical greenery" loading="lazy">
-        <img class="th-d3-img3" src="samui19.jpeg" alt="Colourful island signpost beside the sea" loading="lazy">
+        <img class="th-d3-img1"
+             src="samui16.jpeg"
+             alt="Shaded tropical walkway"
+             loading="lazy">
 
-        <img class="th-d4-img1" src="samui21.jpeg" alt="Tropical sea and island coastline" loading="lazy">
+        <img class="th-d3-img2"
+             src="samui18.jpeg"
+             alt="Swimming pool surrounded by tropical greenery"
+             loading="lazy">
+
+        <img class="th-d3-img3"
+             src="samui19.jpeg"
+             alt="Colourful island signpost beside the sea"
+             loading="lazy">
+
+        <!-- KOH PHANGAN -->
+
+        <img class="th-d4-img1"
+             src="samui21.jpeg"
+             alt="Tropical sea and island coastline"
+             loading="lazy">
 
         <div class="th-text th-d4-text">
+
             <p class="section-label">02 — KOH PHANGAN</p>
+
             <h3>The island adventure.</h3>
+
             <div class="th-rule"></div>
+
             <p>
                 Koh Phangan was probably the island we
                 enjoyed exploring most. Getting around
@@ -656,38 +843,70 @@
                 that would otherwise have been much
                 harder to reach.
             </p>
+
         </div>
 
-        <img class="th-d4-img2" src="samui12.jpeg" alt="Traditional longtail boat on a tropical beach" loading="lazy">
-        <img class="th-d4-img3" src="samui6.jpeg" alt="Secluded beach on Koh Phangan" loading="lazy">
+        <img class="th-d4-img2"
+             src="samui12.jpeg"
+             alt="Traditional longtail boat on a tropical beach"
+             loading="lazy">
+
+        <img class="th-d4-img3"
+             src="samui6.jpeg"
+             alt="Secluded beach on Koh Phangan"
+             loading="lazy">
 
         <div class="th-text th-d5-text">
+
             <p class="section-label">BOTTLE BEACH &amp; SECRET BEACH</p>
+
             <h3>One beach after another.</h3>
+
             <div class="th-rule"></div>
+
             <p>
                 We loved Bottle Beach and Secret Beach.
                 Simply bounding around the coast, stopping
                 at different beaches and seeing what each
                 one had to offer, was a joy.
             </p>
+
         </div>
 
-        <img class="th-d5-img1" src="samui5.jpeg" alt="Coastal view across the islands" loading="lazy">
-        <img class="th-d5-img2" src="samui8.jpeg" alt="Clear turquoise water and sandy beach" loading="lazy">
-        <img class="th-d5-img3" src="samui13.jpeg" alt="Sunset gathering overlooking the sea" loading="lazy">
+        <img class="th-d5-img1"
+             src="samui5.jpeg"
+             alt="Coastal view across the islands"
+             loading="lazy">
 
-        <img class="th-d6-img1" src="samui17.jpeg" alt="Sun setting over the sea framed by palm trees" loading="lazy">
+        <img class="th-d5-img2"
+             src="samui8.jpeg"
+             alt="Clear turquoise water and sandy beach"
+             loading="lazy">
+
+        <img class="th-d5-img3"
+             src="samui13.jpeg"
+             alt="Sunset gathering overlooking the sea"
+             loading="lazy">
+
+        <img class="th-d6-img1"
+             src="samui17.jpeg"
+             alt="Sun setting over the sea framed by palm trees"
+             loading="lazy">
 
         <div class="th-text th-d6-text">
+
             <p class="section-label">MA ISLAND &amp; AMSTERDAM BAR</p>
+
             <h3>A day on the water, then a remarkable sunset.</h3>
+
             <div class="th-rule"></div>
+
             <p>
                 We also took a boat over to Ma Island.
                 It was a fun day exploring another beautiful
                 part of the coastline.
             </p>
+
             <p>
                 We found Amsterdam Bar and all agreed
                 that it was possibly the best sunset bar
@@ -695,14 +914,24 @@
                 and the view made it one of those places
                 that stays with you.
             </p>
+
         </div>
 
-        <img class="th-d6-img2" src="samui9.jpeg" alt="Golden sunset across a tropical beach" loading="lazy">
+        <img class="th-d6-img2"
+             src="samui9.jpeg"
+             alt="Golden sunset across a tropical beach"
+             loading="lazy">
+
+        <!-- KOH TAO -->
 
         <div class="th-text th-d7-text">
+
             <p class="section-label">03 — KOH TAO</p>
+
             <h3>A slower finish.</h3>
+
             <div class="th-rule"></div>
+
             <p>
                 By the time we reached Koh Tao, we were
                 ready for a slightly slower pace. We
@@ -710,16 +939,25 @@
                 streets, discovering the island and
                 spending time relaxing on the beaches.
             </p>
+
             <p>
                 It felt like a different world again,
                 with a much more laid-back atmosphere
                 and plenty of time to simply enjoy
                 being there.
             </p>
+
         </div>
 
-        <img class="th-d7-img1" src="samui22.jpeg" alt="Elevated view over a turquoise bay on Koh Tao" loading="lazy">
-        <img class="th-d7-img2" src="samui20.jpeg" alt="Quiet sandy beach on a Thai island" loading="lazy">
+        <img class="th-d7-img1"
+             src="samui22.jpeg"
+             alt="Elevated view over a turquoise bay on Koh Tao"
+             loading="lazy">
+
+        <img class="th-d7-img2"
+             src="samui20.jpeg"
+             alt="Quiet sandy beach on a Thai island"
+             loading="lazy">
 
     </div>
 
@@ -737,55 +975,85 @@
     <div class="th-grid">
 
         <div class="th-text" style="grid-column:1 / span 3; padding-top:25px;">
+
             <p class="section-label">GOOD FOOD &amp; EVENINGS</p>
+
             <h3>Places that made the journey.</h3>
+
             <p>
                 From breakfast by the beach at Sarei to
                 dinner at Alcove and evenings around
                 Fisherman's Village, good food and
                 relaxed places were part of the trip.
             </p>
+
         </div>
 
-        <img style="grid-column:4 / span 4;" src="samui14.jpeg" alt="Fresh fruit bowl" loading="lazy">
-        <img style="grid-column:8 / span 2; padding-top:50px;" src="samui15.jpeg" alt="Alcove restaurant artwork" loading="lazy">
-        <img style="grid-column:10 / span 3; padding-top:15px;" src="samui10.jpeg" alt="Sunset over the water" loading="lazy">
-        <img style="grid-column:1 / span 4; padding-top:25px;" src="samui11.jpeg" alt="Warm evening sunset over the sea" loading="lazy">
+        <img style="grid-column:4 / span 4;"
+             src="samui14.jpeg"
+             alt="Fresh fruit bowl"
+             loading="lazy">
+
+        <img style="grid-column:8 / span 2; padding-top:50px;"
+             src="samui15.jpeg"
+             alt="Alcove restaurant artwork"
+             loading="lazy">
+
+        <img style="grid-column:10 / span 3; padding-top:15px;"
+             src="samui10.jpeg"
+             alt="Sunset over the water"
+             loading="lazy">
+
+        <img style="grid-column:1 / span 4; padding-top:25px;"
+             src="samui11.jpeg"
+             alt="Warm evening sunset over the sea"
+             loading="lazy">
 
     </div>
 
 </section>
 
-<!-- PLANNING -->
+<!-- PLANNING YOUR VISIT -->
 
 <section class="th-info">
 
     <div class="th-info-heading">
+
         <p class="section-label">PLANNING YOUR VISIT</p>
+
         <h2>Making the most of the Gulf Islands.</h2>
+
         <p>
             A few things we learned along the way that
             helped make our time across the three islands
             so enjoyable.
         </p>
+
     </div>
 
     <div class="th-info-grid">
 
         <div class="th-info-item">
+
             <p class="section-label">KOH SAMUI</p>
+
             <h3>Stay in the north</h3>
+
             <p>
                 We loved the peaceful feel of the north.
                 Staying by a quiet beach gave us a lovely
                 base, while hiring a car made exploring
                 the island straightforward.
             </p>
+
         </div>
 
         <div class="th-info-item">
+
             <p class="section-label">KOH PHANGAN</p>
+
             <h3>Explore by boat</h3>
+
             <p>
                 Taxis were eye-wateringly expensive
                 every day. Exploring the coastline by
@@ -793,113 +1061,153 @@
                 us the freedom to discover different
                 beaches.
             </p>
+
         </div>
 
         <div class="th-info-item">
+
             <p class="section-label">KOH TAO</p>
+
             <h3>Leave time to slow down</h3>
+
             <p>
                 Koh Tao was a lovely place to finish.
                 Enjoy the beaches, wander around the
                 streets and take the opportunity
                 to relax.
             </p>
+
         </div>
 
     </div>
 
 </section>
 
-<!-- RECOMMENDATIONS -->
+<!-- OUR RECOMMENDATIONS -->
 
 <section class="th-recommendations">
 
     <div class="th-recommendations-heading">
+
         <p class="section-label">OUR RECOMMENDATIONS</p>
+
         <h2>The places and experiences we loved.</h2>
+
     </div>
 
     <div class="th-recommendation-list">
 
         <article class="th-recommendation">
+
             <span class="th-rec-number">01</span>
-            <h3>Sarei Samui</h3>
+
+            <h3><a href="partners.html#sarei-samui">Sarei Samui</a></h3>
+
             <p>
                 A peaceful northern base, directly on
                 a beautiful quiet beach. We loved the
                 pool and especially breakfast at the
                 beachfront restaurant.
             </p>
+
         </article>
 
         <article class="th-recommendation">
+
             <span class="th-rec-number">02</span>
+
             <h3>Fisherman's Village</h3>
+
             <p>
                 A lovely place to spend the evening
                 on Samui, with restaurants, shopping
                 and plenty to wander around and discover.
             </p>
+
         </article>
 
         <article class="th-recommendation">
+
             <span class="th-rec-number">03</span>
-            <h3>Varivana</h3>
+
+            <h3><a href="partners.html#varivana">Varivana</a></h3>
+
             <p>
                 Our base on Koh Phangan while exploring
                 the island and its beautiful coastline.
             </p>
+
         </article>
 
         <article class="th-recommendation">
+
             <span class="th-rec-number">04</span>
+
             <h3>Bottle Beach &amp; Secret Beach</h3>
+
             <p>
                 Two of our favourite discoveries on
                 Koh Phangan. Exploring the coast and
                 finding different beaches was a
                 highlight of the trip.
             </p>
+
         </article>
 
         <article class="th-recommendation">
+
             <span class="th-rec-number">05</span>
+
             <h3>Ma Island</h3>
+
             <p>
                 A fun boat trip and a great way
                 to spend a day exploring the
                 surrounding coastline.
             </p>
+
         </article>
 
         <article class="th-recommendation">
+
             <span class="th-rec-number">06</span>
+
             <h3>Amsterdam Bar</h3>
+
             <p>
                 Possibly the best sunset bar in the
                 world. Great music, a wonderful
                 atmosphere and a view that made it
                 one of the highlights of the trip.
             </p>
+
         </article>
 
         <article class="th-recommendation">
+
             <span class="th-rec-number">07</span>
+
             <h3>Alcove</h3>
+
             <p>
                 A great place for dinner on
                 Koh Phangan and one we were
                 very happy to discover.
             </p>
+
         </article>
 
         <article class="th-recommendation">
+
             <span class="th-rec-number">08</span>
-            <h3>The Heritage Hideaway</h3>
+
+            <h3><a href="partners.html#heritage-hideaway">The Heritage Hideaway</a></h3>
+
             <p>
                 Our Koh Tao base for the final,
                 slower chapter of the trip.
             </p>
+
         </article>
 
     </div>
@@ -911,16 +1219,21 @@
 <section class="th-journal">
 
     <div>
+
         <p class="section-label">OUR EDIT</p>
+
         <h2>Don't just stay on one island.</h2>
+
     </div>
 
     <div class="th-journal-copy">
+
         <p>
             If we were planning this trip again,
             we wouldn't change the idea of visiting
             all three islands.
         </p>
+
         <p>
             Samui gave us the peaceful beachfront
             base and the freedom to explore by car.
@@ -928,16 +1241,19 @@
             boats, hidden beaches, Ma Island and
             that extraordinary sunset at Amsterdam Bar.
         </p>
+
         <p>
             Then Koh Tao gave us the chance to
             slow everything down, wander the
             streets and enjoy some time on the beach.
         </p>
+
         <p>
             Three islands, each with its own
             personality. Together, they made
             a wonderful trip.
         </p>
+
     </div>
 
 </section>
@@ -945,9 +1261,13 @@
 <!-- MAP -->
 
 <section class="th-map">
+
     <div class="th-map-inner">
+
         <p class="section-label">OUR MAP</p>
+
         <h2>The Gulf Islands.</h2>
+
         <p>
             Koh Samui, Koh Phangan and Koh Tao.
             Three islands in the Gulf of Thailand,
@@ -955,12 +1275,19 @@
             from quiet beaches and boat adventures
             to great sunsets and a slower way of life.
         </p>
+
     </div>
+
 </section>
 
+<!-- END -->
+
 <section class="th-end">
-    <a href="/" class="text-link">← Back to Home</a>
+
+    <a href="index.html" class="text-link">← Back to Home</a>
+
     <a href="editions.html" class="text-link">View All Editions →</a>
+
 </section>
 
 </div>
@@ -972,26 +1299,38 @@
 
 <main class="thailand-mobile">
 
-<!-- MOBILE HERO: CORRECT ORIGINAL IMAGE LOCATION -->
+<!-- HERO -->
 
 <section class="edition-hero" style="background-image:url('../images/home/samuihero.jpeg');">
+
     <div class="edition-hero-overlay">
+
         <p class="eyebrow">THAILAND</p>
+
         <h1>Island Life</h1>
+
         <p class="edition-hero-subtitle">
             Three islands, hidden beaches and a slower rhythm.
         </p>
+
     </div>
+
 </section>
 
 <!-- INTRO -->
 
 <section class="edition-intro section">
+
     <div class="container">
+
         <div class="edition-intro-inner">
+
             <p class="section-label">THE EXPERIENCE</p>
+
             <h2>Three islands, one unforgettable escape.</h2>
+
             <div class="edition-intro-text">
+
                 <p>
                     There is something rather special about travelling
                     between the islands in the Gulf of Thailand. We
@@ -999,6 +1338,7 @@
                     Samui, Koh Phangan and Koh Tao — and each offered
                     something quite different.
                 </p>
+
                 <p>
                     We began in the north of Koh Samui, where a quiet
                     beachfront hotel gave us a lovely base for exploring
@@ -1007,471 +1347,736 @@
                     finishing in Koh Tao, where the pace slowed down
                     once again.
                 </p>
+
                 <p>
                     Looking back, it was the contrast between the
                     three islands that made the trip work so well.
                     We wouldn't have wanted to choose just one.
                 </p>
+
             </div>
+
         </div>
+
     </div>
+
 </section>
 
 <!-- HOTEL STAYS -->
 
 <section class="th-mobile-hotel section">
-<div class="container">
 
-    <p class="section-label">WHERE WE STAYED</p>
-    <h2>Three islands, three different bases.</h2>
+    <div class="container">
 
-    <p class="section-label">KOH SAMUI — THE STAY</p>
-    <h3>Sarei Samui.</h3>
-    <img src="samui2.jpeg" alt="Sarei Samui" loading="lazy">
+        <p class="section-label">WHERE WE STAYED</p>
 
-    <div class="th-mobile-hotel-copy">
-        <p>
-            We stayed in the north of Samui at Sarei Samui,
-            and it turned out to be a lovely choice. The
-            setting was peaceful, with the hotel sitting
-            directly on a beautiful, quiet beach.
-        </p>
-        <p>
-            The pool was great, but one of our favourite
-            parts of the stay was breakfast at the
-            beachfront restaurant. It was a lovely way
-            to start the day before heading out to explore
-            the island.
-        </p>
-        <p>
-            The north worked particularly well as a base.
-            It gave us the quieter side of Samui while
-            keeping the rest of the island within easy
-            reach by car.
-        </p>
+        <h2>Three islands, three different bases.</h2>
+
+        <!-- SAREI SAMUI -->
+
+        <div id="sarei-samui-mobile">
+
+            <p class="section-label">KOH SAMUI — THE STAY</p>
+
+            <h3>Sarei Samui.</h3>
+
+            <img src="samui2.jpeg"
+                 alt="Our stay at Sarei Samui"
+                 loading="lazy">
+
+            <div class="th-mobile-hotel-copy">
+
+                <p>
+                    We stayed in the north of Samui at Sarei Samui,
+                    and it turned out to be a lovely choice. The
+                    setting was peaceful, with the hotel sitting
+                    directly on a beautiful, quiet beach.
+                </p>
+
+                <p>
+                    The pool was great, but one of our favourite
+                    parts of the stay was breakfast at the
+                    beachfront restaurant. It was a lovely way
+                    to start the day before heading out to explore
+                    the island.
+                </p>
+
+                <p>
+                    The north worked particularly well as a base.
+                    It gave us the quieter side of Samui while
+                    keeping the rest of the island within easy
+                    reach by car.
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- VARIVANA -->
+
+        <div class="th-mobile-stay" id="varivana-mobile">
+
+            <p class="section-label">KOH PHANGAN — THE STAY</p>
+
+            <h3>Varivana.</h3>
+
+            <p>
+                Our base on Koh Phangan was Varivana. This
+                was the island where we spent much of our
+                time exploring, getting out on the water
+                and discovering different stretches of
+                coastline.
+            </p>
+
+            <p>
+                Koh Phangan is a superb island to explore.
+                We found that arranging transport every day
+                could become eye-wateringly expensive, so
+                getting out by boat became a much more
+                enjoyable way to discover the island.
+            </p>
+
+        </div>
+
+        <!-- HERITAGE HIDEAWAY -->
+
+        <div class="th-mobile-stay" id="heritage-hideaway-mobile">
+
+            <p class="section-label">KOH TAO — THE STAY</p>
+
+            <h3>The Heritage Hideaway.</h3>
+
+            <p>
+                We finished the trip at The Heritage Hideaway
+                on Koh Tao. After the exploring and boat
+                adventures of the previous islands, this
+                was a lovely place to settle into a slower
+                rhythm.
+            </p>
+
+            <p>
+                Koh Tao was all about taking things a little
+                easier, wandering the streets, spending
+                time on the beaches and enjoying some
+                well-earned downtime.
+            </p>
+
+        </div>
+
     </div>
 
-    <div class="th-mobile-stay">
-        <p class="section-label">KOH PHANGAN — THE STAY</p>
-        <h3>Varivana.</h3>
-        <p>
-            Our base on Koh Phangan was Varivana. This
-            was the island where we spent much of our
-            time exploring, getting out on the water
-            and discovering different stretches of
-            coastline.
-        </p>
-        <p>
-            Koh Phangan is a superb island to explore.
-            We found that arranging transport every day
-            could become eye-wateringly expensive, so
-            getting out by boat became a much more
-            enjoyable way to discover the island.
-        </p>
-    </div>
-
-    <div class="th-mobile-stay">
-        <p class="section-label">KOH TAO — THE STAY</p>
-        <h3>The Heritage Hideaway.</h3>
-        <p>
-            We finished the trip at The Heritage Hideaway
-            on Koh Tao. After the exploring and boat
-            adventures of the previous islands, this
-            was a lovely place to settle into a slower
-            rhythm.
-        </p>
-        <p>
-            Koh Tao was all about taking things a little
-            easier, wandering the streets, spending
-            time on the beaches and enjoying some
-            well-earned downtime.
-        </p>
-    </div>
-
-</div>
 </section>
 
 <!-- DESTINATION STORY -->
 
 <section class="th-mobile-story section">
-<div class="container">
 
-    <div class="section-heading">
-        <p>BEYOND THE HOTELS</p>
-        <h2>Three islands, three different rhythms.</h2>
+    <div class="container">
+
+        <div class="section-heading">
+
+            <p>BEYOND THE HOTELS</p>
+
+            <h2>Three islands, three different rhythms.</h2>
+
+        </div>
+
+        <!-- KOH SAMUI -->
+
+        <div class="th-mobile-story-copy">
+
+            <p class="section-label">01 — KOH SAMUI</p>
+
+            <h3>The quieter side of Samui.</h3>
+
+            <p>
+                The north of Koh Samui was exactly what we
+                wanted at the start of the trip. Peaceful,
+                relaxed and right on the beach, it gave us
+                a chance to settle in before exploring
+                further afield.
+            </p>
+
+        </div>
+
+        <img src="samui1.png"
+             alt="Koh Samui island scenery"
+             loading="lazy">
+
+        <img src="samui3.jpeg"
+             alt="Quiet beach on Koh Samui"
+             loading="lazy">
+
+        <div class="th-mobile-story-copy">
+
+            <p class="section-label">EXPLORING BY CAR</p>
+
+            <h3>Freedom to find your own way.</h3>
+
+            <p>
+                We hired a car and loved having the freedom
+                to explore at our own pace. It made discovering
+                different parts of the island easy, with no
+                need to plan every stop in advance.
+            </p>
+
+        </div>
+
+        <img src="samui4.jpeg"
+             alt="Koh Samui coastline"
+             loading="lazy">
+
+        <img src="samui7.jpeg"
+             alt="Koh Samui island sign surrounded by tropical greenery"
+             loading="lazy">
+
+        <div class="th-mobile-story-copy">
+
+            <p class="section-label">FISHERMAN'S VILLAGE</p>
+
+            <h3>Evenings by the water.</h3>
+
+            <p>
+                In the evenings we loved heading to
+                Fisherman's Village. It was a great place
+                to spend time eating, wandering around
+                the shops and enjoying a different side
+                of Samui after a day exploring.
+            </p>
+
+        </div>
+
+        <img src="samui16.jpeg"
+             alt="Shaded tropical walkway"
+             loading="lazy">
+
+        <img src="samui18.jpeg"
+             alt="Swimming pool surrounded by tropical greenery"
+             loading="lazy">
+
+        <img src="samui19.jpeg"
+             alt="Colourful island signpost beside the sea"
+             loading="lazy">
+
+        <!-- KOH PHANGAN -->
+
+        <div class="th-mobile-story-copy">
+
+            <p class="section-label">02 — KOH PHANGAN</p>
+
+            <h3>The island adventure.</h3>
+
+            <p>
+                Koh Phangan was probably the island we
+                enjoyed exploring most. Getting around
+                by boat allowed us to discover beaches
+                that would otherwise have been much
+                harder to reach.
+            </p>
+
+            <p>
+                Taxis were eye-wateringly expensive
+                every day, so exploring by boat made
+                a lot of sense. More importantly, it
+                was great fun.
+            </p>
+
+        </div>
+
+        <img src="samui21.jpeg"
+             alt="Tropical sea and island coastline"
+             loading="lazy">
+
+        <img src="samui12.jpeg"
+             alt="Traditional longtail boat on a tropical beach"
+             loading="lazy">
+
+        <div class="th-mobile-story-copy">
+
+            <p class="section-label">BOTTLE BEACH &amp; SECRET BEACH</p>
+
+            <h3>One beach after another.</h3>
+
+            <p>
+                We loved Bottle Beach and Secret Beach.
+                Simply bounding around the coast, stopping
+                at different beaches and seeing what each
+                one had to offer, was a joy.
+            </p>
+
+        </div>
+
+        <img src="samui6.jpeg"
+             alt="Secluded beach on Koh Phangan"
+             loading="lazy">
+
+        <img src="samui5.jpeg"
+             alt="Coastal view across the islands"
+             loading="lazy">
+
+        <img src="samui8.jpeg"
+             alt="Clear turquoise water and sandy beach"
+             loading="lazy">
+
+        <div class="th-mobile-story-copy">
+
+            <p class="section-label">MA ISLAND &amp; AMSTERDAM BAR</p>
+
+            <h3>A day on the water, then a remarkable sunset.</h3>
+
+            <p>
+                We also took a boat over to Ma Island.
+                It was a fun day exploring another beautiful
+                part of the coastline.
+            </p>
+
+            <p>
+                We found Amsterdam Bar and all agreed
+                that it was possibly the best sunset bar
+                in the world. The atmosphere, the music
+                and the view made it one of those places
+                that stays with you.
+            </p>
+
+        </div>
+
+        <img src="samui13.jpeg"
+             alt="Sunset gathering overlooking the sea"
+             loading="lazy">
+
+        <img src="samui17.jpeg"
+             alt="Sun setting over the sea framed by palm trees"
+             loading="lazy">
+
+        <img src="samui9.jpeg"
+             alt="Golden sunset across a tropical beach"
+             loading="lazy">
+
+        <!-- KOH TAO -->
+
+        <div class="th-mobile-story-copy">
+
+            <p class="section-label">03 — KOH TAO</p>
+
+            <h3>A slower finish.</h3>
+
+            <p>
+                By the time we reached Koh Tao, we were
+                ready for a slightly slower pace. We
+                enjoyed walking around the cobbled
+                streets, discovering the island and
+                spending time relaxing on the beaches.
+            </p>
+
+            <p>
+                It felt like a different world again,
+                with a much more laid-back atmosphere
+                and plenty of time to simply enjoy being there.
+            </p>
+
+        </div>
+
+        <img src="samui22.jpeg"
+             alt="Elevated view over a turquoise bay on Koh Tao"
+             loading="lazy">
+
+        <img src="samui20.jpeg"
+             alt="Quiet sandy beach on a Thai island"
+             loading="lazy">
+
+        <!-- THE LITTLE DETAILS -->
+
+        <div class="th-mobile-story-copy">
+
+            <p class="section-label">THE LITTLE DETAILS</p>
+
+            <h3>Good food and island evenings.</h3>
+
+            <p>
+                From breakfast by the beach at Sarei to
+                dinner at Alcove and evenings around
+                Fisherman's Village, good food and
+                relaxed places were part of the trip.
+            </p>
+
+        </div>
+
+        <img src="samui14.jpeg"
+             alt="Fresh fruit bowl"
+             loading="lazy">
+
+        <img src="samui15.jpeg"
+             alt="Alcove restaurant artwork"
+             loading="lazy">
+
+        <img src="samui10.jpeg"
+             alt="Sunset over the water"
+             loading="lazy">
+
+        <img src="samui11.jpeg"
+             alt="Warm evening sunset over the sea"
+             loading="lazy">
+
     </div>
 
-    <div class="th-mobile-story-copy">
-        <p class="section-label">01 — KOH SAMUI</p>
-        <h3>The quieter side of Samui.</h3>
-        <p>
-            The north of Koh Samui was exactly what we
-            wanted at the start of the trip. Peaceful,
-            relaxed and right on the beach, it gave us
-            a chance to settle in before exploring
-            further afield.
-        </p>
-    </div>
-
-    <img src="samui1.png" alt="Koh Samui island scenery" loading="lazy">
-    <img src="samui3.jpeg" alt="Quiet beach on Koh Samui" loading="lazy">
-
-    <div class="th-mobile-story-copy">
-        <p class="section-label">EXPLORING BY CAR</p>
-        <h3>Freedom to find your own way.</h3>
-        <p>
-            We hired a car and loved having the freedom
-            to explore at our own pace. It made discovering
-            different parts of the island easy, with no
-            need to plan every stop in advance.
-        </p>
-    </div>
-
-    <img src="samui4.jpeg" alt="Koh Samui coastline" loading="lazy">
-    <img src="samui7.jpeg" alt="Koh Samui island sign surrounded by tropical greenery" loading="lazy">
-
-    <div class="th-mobile-story-copy">
-        <p class="section-label">FISHERMAN'S VILLAGE</p>
-        <h3>Evenings by the water.</h3>
-        <p>
-            In the evenings we loved heading to
-            Fisherman's Village. It was a great place
-            to spend time eating, wandering around
-            the shops and enjoying a different side
-            of Samui after a day exploring.
-        </p>
-    </div>
-
-    <img src="samui16.jpeg" alt="Shaded tropical walkway" loading="lazy">
-    <img src="samui18.jpeg" alt="Swimming pool surrounded by tropical greenery" loading="lazy">
-    <img src="samui19.jpeg" alt="Colourful island signpost beside the sea" loading="lazy">
-
-    <div class="th-mobile-story-copy">
-        <p class="section-label">02 — KOH PHANGAN</p>
-        <h3>The island adventure.</h3>
-        <p>
-            Koh Phangan was probably the island we
-            enjoyed exploring most. Getting around
-            by boat allowed us to discover beaches
-            that would otherwise have been much
-            harder to reach.
-        </p>
-        <p>
-            Taxis were eye-wateringly expensive
-            every day, so exploring by boat made
-            a lot of sense. More importantly, it
-            was great fun.
-        </p>
-    </div>
-
-    <img src="samui21.jpeg" alt="Tropical sea and island coastline" loading="lazy">
-    <img src="samui12.jpeg" alt="Traditional longtail boat on a tropical beach" loading="lazy">
-
-    <div class="th-mobile-story-copy">
-        <p class="section-label">BOTTLE BEACH &amp; SECRET BEACH</p>
-        <h3>One beach after another.</h3>
-        <p>
-            We loved Bottle Beach and Secret Beach.
-            Simply bounding around the coast, stopping
-            at different beaches and seeing what each
-            one had to offer, was a joy.
-        </p>
-    </div>
-
-    <img src="samui6.jpeg" alt="Secluded beach on Koh Phangan" loading="lazy">
-    <img src="samui5.jpeg" alt="Coastal view across the islands" loading="lazy">
-    <img src="samui8.jpeg" alt="Clear turquoise water and sandy beach" loading="lazy">
-
-    <div class="th-mobile-story-copy">
-        <p class="section-label">MA ISLAND &amp; AMSTERDAM BAR</p>
-        <h3>A day on the water, then a remarkable sunset.</h3>
-        <p>
-            We also took a boat over to Ma Island.
-            It was a fun day exploring another beautiful
-            part of the coastline.
-        </p>
-        <p>
-            We found Amsterdam Bar and all agreed
-            that it was possibly the best sunset bar
-            in the world. The atmosphere, the music
-            and the view made it one of those places
-            that stays with you.
-        </p>
-    </div>
-
-    <img src="samui13.jpeg" alt="Sunset gathering overlooking the sea" loading="lazy">
-    <img src="samui17.jpeg" alt="Sun setting over the sea framed by palm trees" loading="lazy">
-    <img src="samui9.jpeg" alt="Golden sunset across a tropical beach" loading="lazy">
-
-    <div class="th-mobile-story-copy">
-        <p class="section-label">03 — KOH TAO</p>
-        <h3>A slower finish.</h3>
-        <p>
-            By the time we reached Koh Tao, we were
-            ready for a slightly slower pace. We
-            enjoyed walking around the cobbled
-            streets, discovering the island and
-            spending time relaxing on the beaches.
-        </p>
-        <p>
-            It felt like a different world again,
-            with a much more laid-back atmosphere
-            and plenty of time to simply enjoy being there.
-        </p>
-    </div>
-
-    <img src="samui22.jpeg" alt="Elevated view over a turquoise bay on Koh Tao" loading="lazy">
-    <img src="samui20.jpeg" alt="Quiet sandy beach on a Thai island" loading="lazy">
-
-    <div class="th-mobile-story-copy">
-        <p class="section-label">THE LITTLE DETAILS</p>
-        <h3>Good food and island evenings.</h3>
-        <p>
-            From breakfast by the beach at Sarei to
-            dinner at Alcove and evenings around
-            Fisherman's Village, good food and
-            relaxed places were part of the trip.
-        </p>
-    </div>
-
-    <img src="samui14.jpeg" alt="Fresh fruit bowl" loading="lazy">
-    <img src="samui15.jpeg" alt="Alcove restaurant artwork" loading="lazy">
-    <img src="samui10.jpeg" alt="Sunset over the water" loading="lazy">
-    <img src="samui11.jpeg" alt="Warm evening sunset over the sea" loading="lazy">
-
-</div>
 </section>
 
-<!-- PLANNING -->
+<!-- PLANNING YOUR VISIT -->
 
 <section class="th-mobile-info section">
-<div class="container">
 
-    <p class="section-label">PLANNING YOUR VISIT</p>
-    <h2>Making the most of the Gulf Islands.</h2>
-    <p>
-        A few things we learned along the way that
-        helped make our time across the three islands
-        so enjoyable.
-    </p>
+    <div class="container">
 
-    <div class="th-mobile-info-item">
-        <p class="section-label">KOH SAMUI</p>
-        <h3>Stay in the north</h3>
+        <p class="section-label">PLANNING YOUR VISIT</p>
+
+        <h2>Making the most of the Gulf Islands.</h2>
+
         <p>
-            We loved the peaceful feel of the north.
-            Staying by a quiet beach gave us a lovely
-            base, while hiring a car made exploring
-            the island straightforward.
+            A few things we learned along the way that
+            helped make our time across the three islands
+            so enjoyable.
         </p>
+
+        <div class="th-mobile-info-item">
+
+            <p class="section-label">KOH SAMUI</p>
+
+            <h3>Stay in the north</h3>
+
+            <p>
+                We loved the peaceful feel of the north.
+                Staying by a quiet beach gave us a lovely
+                base, while hiring a car made exploring
+                the island straightforward.
+            </p>
+
+        </div>
+
+        <div class="th-mobile-info-item">
+
+            <p class="section-label">KOH PHANGAN</p>
+
+            <h3>Explore by boat</h3>
+
+            <p>
+                Taxis were eye-wateringly expensive
+                every day. Exploring the coastline by
+                boat was much more enjoyable and gave
+                us the freedom to discover different beaches.
+            </p>
+
+        </div>
+
+        <div class="th-mobile-info-item">
+
+            <p class="section-label">KOH TAO</p>
+
+            <h3>Leave time to slow down</h3>
+
+            <p>
+                Koh Tao was a lovely place to finish.
+                Enjoy the beaches, wander around the
+                streets and take the opportunity to relax.
+            </p>
+
+        </div>
+
     </div>
 
-    <div class="th-mobile-info-item">
-        <p class="section-label">KOH PHANGAN</p>
-        <h3>Explore by boat</h3>
-        <p>
-            Taxis were eye-wateringly expensive
-            every day. Exploring the coastline by
-            boat was much more enjoyable and gave
-            us the freedom to discover different beaches.
-        </p>
-    </div>
-
-    <div class="th-mobile-info-item">
-        <p class="section-label">KOH TAO</p>
-        <h3>Leave time to slow down</h3>
-        <p>
-            Koh Tao was a lovely place to finish.
-            Enjoy the beaches, wander around the
-            streets and take the opportunity to relax.
-        </p>
-    </div>
-
-</div>
 </section>
 
 <!-- RECOMMENDATIONS -->
 
 <section class="th-mobile-recommendations section">
-<div class="container">
 
-    <div class="section-heading">
-        <p>OUR RECOMMENDATIONS</p>
-        <h2>The places and experiences we loved.</h2>
+    <div class="container">
+
+        <div class="section-heading">
+
+            <p>OUR RECOMMENDATIONS</p>
+
+            <h2>The places and experiences we loved.</h2>
+
+        </div>
+
+        <article class="th-mobile-recommendation">
+
+            <p class="story-number">01</p>
+
+            <h3><a href="partners.html#sarei-samui">Sarei Samui</a></h3>
+
+            <p>
+                A peaceful northern base, directly on
+                a beautiful quiet beach. We loved the
+                pool and especially breakfast at the
+                beachfront restaurant.
+            </p>
+
+        </article>
+
+        <article class="th-mobile-recommendation">
+
+            <p class="story-number">02</p>
+
+            <h3>Fisherman's Village</h3>
+
+            <p>
+                A lovely place to spend the evening
+                on Samui, with restaurants, shopping
+                and plenty to wander around and discover.
+            </p>
+
+        </article>
+
+        <article class="th-mobile-recommendation">
+
+            <p class="story-number">03</p>
+
+            <h3><a href="partners.html#varivana">Varivana</a></h3>
+
+            <p>
+                Our base on Koh Phangan while exploring
+                the island and its beautiful coastline.
+            </p>
+
+        </article>
+
+        <article class="th-mobile-recommendation">
+
+            <p class="story-number">04</p>
+
+            <h3>Bottle Beach &amp; Secret Beach</h3>
+
+            <p>
+                Two of our favourite discoveries on
+                Koh Phangan. Exploring the coast and
+                finding different beaches was a highlight.
+            </p>
+
+        </article>
+
+        <article class="th-mobile-recommendation">
+
+            <p class="story-number">05</p>
+
+            <h3>Ma Island</h3>
+
+            <p>
+                A fun boat trip and a great way
+                to spend a day exploring the
+                surrounding coastline.
+            </p>
+
+        </article>
+
+        <article class="th-mobile-recommendation">
+
+            <p class="story-number">06</p>
+
+            <h3>Amsterdam Bar</h3>
+
+            <p>
+                Possibly the best sunset bar in the
+                world. Great music, a wonderful
+                atmosphere and a view that made it
+                one of the highlights of the trip.
+            </p>
+
+        </article>
+
+        <article class="th-mobile-recommendation">
+
+            <p class="story-number">07</p>
+
+            <h3>Alcove</h3>
+
+            <p>
+                A great place for dinner on
+                Koh Phangan and one we were
+                very happy to discover.
+            </p>
+
+        </article>
+
+        <article class="th-mobile-recommendation">
+
+            <p class="story-number">08</p>
+
+            <h3><a href="partners.html#heritage-hideaway">The Heritage Hideaway</a></h3>
+
+            <p>
+                Our Koh Tao base for the final,
+                slower chapter of the trip.
+            </p>
+
+        </article>
+
     </div>
 
-    <article class="th-mobile-recommendation">
-        <p class="story-number">01</p>
-        <h3>Sarei Samui</h3>
-        <p>
-            A peaceful northern base, directly on
-            a beautiful quiet beach. We loved the
-            pool and especially breakfast at the
-            beachfront restaurant.
-        </p>
-    </article>
-
-    <article class="th-mobile-recommendation">
-        <p class="story-number">02</p>
-        <h3>Fisherman's Village</h3>
-        <p>
-            A lovely place to spend the evening
-            on Samui, with restaurants, shopping
-            and plenty to wander around and discover.
-        </p>
-    </article>
-
-    <article class="th-mobile-recommendation">
-        <p class="story-number">03</p>
-        <h3>Varivana</h3>
-        <p>
-            Our base on Koh Phangan while exploring
-            the island and its beautiful coastline.
-        </p>
-    </article>
-
-    <article class="th-mobile-recommendation">
-        <p class="story-number">04</p>
-        <h3>Bottle Beach &amp; Secret Beach</h3>
-        <p>
-            Two of our favourite discoveries on
-            Koh Phangan. Exploring the coast and
-            finding different beaches was a highlight.
-        </p>
-    </article>
-
-    <article class="th-mobile-recommendation">
-        <p class="story-number">05</p>
-        <h3>Ma Island</h3>
-        <p>
-            A fun boat trip and a great way
-            to spend a day exploring the
-            surrounding coastline.
-        </p>
-    </article>
-
-    <article class="th-mobile-recommendation">
-        <p class="story-number">06</p>
-        <h3>Amsterdam Bar</h3>
-        <p>
-            Possibly the best sunset bar in the
-            world. Great music, a wonderful
-            atmosphere and a view that made it
-            one of the highlights of the trip.
-        </p>
-    </article>
-
-    <article class="th-mobile-recommendation">
-        <p class="story-number">07</p>
-        <h3>Alcove</h3>
-        <p>
-            A great place for dinner on
-            Koh Phangan and one we were
-            very happy to discover.
-        </p>
-    </article>
-
-    <article class="th-mobile-recommendation">
-        <p class="story-number">08</p>
-        <h3>The Heritage Hideaway</h3>
-        <p>
-            Our Koh Tao base for the final,
-            slower chapter of the trip.
-        </p>
-    </article>
-
-</div>
 </section>
 
 <!-- OUR EDIT -->
 
 <section class="th-mobile-journal section">
-<div class="container">
 
-    <p class="section-label">OUR EDIT</p>
-    <h2>Don't just stay on one island.</h2>
+    <div class="container">
 
-    <p>
-        If we were planning this trip again,
-        we wouldn't change the idea of visiting
-        all three islands.
-    </p>
-    <p>
-        Samui gave us the peaceful beachfront
-        base and the freedom to explore by car.
-        Koh Phangan brought the adventure:
-        boats, hidden beaches, Ma Island and
-        that extraordinary sunset at Amsterdam Bar.
-    </p>
-    <p>
-        Then Koh Tao gave us the chance to
-        slow everything down, wander the
-        streets and enjoy some time on the beach.
-    </p>
-    <p>
-        Three islands, each with its own
-        personality. Together, they made
-        a wonderful trip.
-    </p>
+        <p class="section-label">OUR EDIT</p>
 
-</div>
+        <h2>Don't just stay on one island.</h2>
+
+        <p>
+            If we were planning this trip again,
+            we wouldn't change the idea of visiting
+            all three islands.
+        </p>
+
+        <p>
+            Samui gave us the peaceful beachfront
+            base and the freedom to explore by car.
+            Koh Phangan brought the adventure:
+            boats, hidden beaches, Ma Island and
+            that extraordinary sunset at Amsterdam Bar.
+        </p>
+
+        <p>
+            Then Koh Tao gave us the chance to
+            slow everything down, wander the
+            streets and enjoy some time on the beach.
+        </p>
+
+        <p>
+            Three islands, each with its own
+            personality. Together, they made
+            a wonderful trip.
+        </p>
+
+    </div>
+
 </section>
 
 <!-- MAP -->
 
 <section class="edition-map section">
-<div class="container">
-    <div class="edition-map-inner">
-        <p class="section-label">OUR MAP</p>
-        <h2>The Gulf Islands.</h2>
-        <p>
-            Koh Samui, Koh Phangan and Koh Tao.
-            Three islands in the Gulf of Thailand,
-            each offering something different —
-            from quiet beaches and boat adventures
-            to great sunsets and a slower way of life.
-        </p>
+
+    <div class="container">
+
+        <div class="edition-map-inner">
+
+            <p class="section-label">OUR MAP</p>
+
+            <h2>The Gulf Islands.</h2>
+
+            <p>
+                Koh Samui, Koh Phangan and Koh Tao.
+                Three islands in the Gulf of Thailand,
+                each offering something different —
+                from quiet beaches and boat adventures
+                to great sunsets and a slower way of life.
+            </p>
+
+        </div>
+
     </div>
-</div>
+
 </section>
 
+<!-- END -->
+
 <section class="edition-end">
-    <a href="/" class="text-link">← Back to Home</a>
+
+    <a href="index.html" class="text-link">← Back to Home</a>
+
     <a href="editions.html" class="text-link">View All Editions →</a>
+
 </section>
 
 </main>
 
-<!-- FOOTER -->
+<!-- FOOTER — MATCHES KOMODO / JAVA -->
 
 <footer class="site-footer">
-<div class="site-footer-inner">
 
-    <div>
-        <div class="footer-logo">THE EXPAT EDITS</div>
-        <p class="footer-description">
-            Travel, places &amp; observations from life abroad.
+    <div class="site-footer-inner">
+
+        <div>
+
+            <a href="index.html" class="footer-logo">THE EXPAT EDITS</a>
+
+            <p class="footer-description">
+                Travel, places &amp; observations from life abroad.
+            </p>
+
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer navigation">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="editions.html">Editions</a>
+            <a href="journal.html">Journal</a>
+            <a href="partners.html">Partners</a>
+        </nav>
+
+        <a href="https://www.instagram.com/theexpatedits/"
+           class="footer-social"
+           target="_blank"
+           rel="noopener">
+            Instagram
+        </a>
+
+        <p class="footer-copyright">
+            © The Expat Edits
         </p>
+
     </div>
 
-    <nav class="footer-nav">
-        <a href="editions.html">Editions</a>
-        <a href="index-new.html#journal">Journal</a>
-        <a href="index-new.html#map">Map</a>
-        <a href="index-new.html#about">About</a>
-    </nav>
-
-    <a href="https://www.instagram.com/theexpatedits/"
-       class="footer-social"
-       target="_blank"
-       rel="noopener">
-        Instagram
-    </a>
-
-    <p class="footer-copyright">© The Expat Edits</p>
-
-</div>
 </footer>
+
+<!-- MOBILE NAVIGATION — JAVA / KOMODO SCRIPT -->
+
+<script>
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const menuToggle = document.querySelector(".menu-toggle");
+    const mobileNav = document.querySelector("#mobile-navigation");
+
+    if (!menuToggle || !mobileNav) return;
+
+    function closeMenu() {
+        mobileNav.classList.remove("is-open");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.setAttribute("aria-label", "Open navigation");
+    }
+
+    menuToggle.addEventListener("click", function () {
+
+        const isOpen = mobileNav.classList.toggle("is-open");
+
+        menuToggle.setAttribute("aria-expanded", String(isOpen));
+
+        menuToggle.setAttribute(
+            "aria-label",
+            isOpen ? "Close navigation" : "Open navigation"
+        );
+
+    });
+
+    mobileNav.querySelectorAll("a").forEach(function (link) {
+        link.addEventListener("click", closeMenu);
+    });
+
+    document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape") closeMenu();
+    });
+
+    window.addEventListener("resize", function () {
+        if (window.innerWidth > 768) closeMenu();
+    });
+
+});
+
+</script>
 
 </body>
 </html>

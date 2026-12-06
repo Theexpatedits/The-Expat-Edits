@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -499,6 +500,51 @@
 
             .partners-work p {
                 font-size: 14px;
+            }
+
+        }
+
+        /* =====================================================
+           MOBILE MENU — EXPLICIT BLACK MENU OVERRIDE
+        ====================================================== */
+
+        @media (max-width: 768px) {
+
+            header.site-header .mobile-nav {
+                display: none !important;
+                position: absolute !important;
+                top: 100% !important;
+                left: 0 !important;
+                right: 0 !important;
+                width: 100% !important;
+                box-sizing: border-box !important;
+                z-index: 10000 !important;
+                padding: 12px 24px 22px !important;
+                background: #111111 !important;
+                border-top: 1px solid rgba(255, 255, 255, 0.12) !important;
+                border-bottom: 1px solid rgba(255, 255, 255, 0.12) !important;
+                box-shadow: 0 12px 20px rgba(0, 0, 0, 0.2) !important;
+                flex-direction: column !important;
+                gap: 0 !important;
+            }
+
+            header.site-header .mobile-nav.is-open {
+                display: flex !important;
+            }
+
+            header.site-header .mobile-nav a {
+                display: block !important;
+                padding: 13px 0 !important;
+                color: #ffffff !important;
+                text-decoration: none !important;
+                font-size: 12px !important;
+                letter-spacing: 0.12em !important;
+                text-transform: uppercase !important;
+                border-bottom: 1px solid rgba(255, 255, 255, 0.12) !important;
+            }
+
+            header.site-header .mobile-nav a:last-child {
+                border-bottom: none !important;
             }
 
         }
@@ -1202,12 +1248,96 @@
 
             <div class="partner-property">
                 <div class="partner-property-name">
-                    <a href="vietnam.html">Grand Signature by M Village</a>
+                    <a href="#grand-signature-hoi-an">Grand Signature by M Village</a>
                 </div>
                 <div class="partner-property-location">Hoi An</div>
             </div>
 
         </div>
+
+
+        <!-- VIETNAM HOTEL PROFILES -->
+
+        <section class="java-hotel-profiles" id="vietnam-hotels">
+
+            <h3 class="partners-subheading">
+                A Closer Look
+            </h3>
+
+            <p class="java-profiles-intro">
+                Our time in Vietnam took us from Hanoi to the
+                more relaxed atmosphere of Hoi An. Grand Signature
+                by M Village provided a particularly good base
+                for our family, with plenty to enjoy at the hotel
+                and easy access to the Old Town.
+            </p>
+
+
+            <article class="java-hotel-profile" id="grand-signature-hoi-an">
+
+                <h3>Grand Signature Resort by M Village</h3>
+
+                <div class="java-hotel-location">
+                    Hoi An · Vietnam
+                </div>
+
+                <p>
+                    Grand Signature was a real highlight of our
+                    stay in Hoi An. The rooms were great, the
+                    team looked after us wonderfully and,
+                    most importantly, the facilities worked
+                    exceptionally well for a family.
+                </p>
+
+                <p>
+                    There were three swimming pools, all of
+                    which functioned really well, and a
+                    restaurant beside the main pool that
+                    became a great spot for lunch. It was
+                    easy to spend a relaxed part of the day
+                    at the hotel before heading back out
+                    to explore.
+                </p>
+
+                <p>
+                    The kids loved having a pool table and
+                    a padel court to enjoy, while there was
+                    even a small gym. It was one of those
+                    hotels where everyone had something
+                    to do, making it a particularly easy
+                    place to stay as a family.
+                </p>
+
+                <p>
+                    The location also suited us perfectly.
+                    It was only a short hop from the hotel
+                    into the Old Town, making it easy to
+                    enjoy the streets, shops and restaurants
+                    in the evenings without having to make
+                    a big journey of it.
+                </p>
+
+                <p>
+                    For a family visit to Hoi An, we found
+                    Grand Signature a particularly good fit:
+                    comfortable, welcoming and genuinely
+                    useful for keeping everyone happy.
+                </p>
+
+                <a class="java-hotel-link"
+                   href="https://www.m village.com/"
+                   target="_blank"
+                   rel="noopener">
+                    Hotel Website
+                </a>
+
+                <a class="java-hotel-link" href="vietnam.html">
+                    Read the Vietnam Edition
+                </a>
+
+            </article>
+
+        </section>
 
 
         <!-- =================================================

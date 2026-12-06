@@ -1,19 +1,39 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Penang | The Expat Edits</title>
-<meta name="description" content="Discover Penang with The Expat Edits. Our first-hand guide to the Blue Mansion, wandering George Town, Penang Hill and some memorable evenings around the table.">
+
+<title>Penang Travel Guide | The Blue Mansion &amp; George Town | The Expat Edits</title>
+
+<meta name="description" content="Discover Penang with The Expat Edits. Our first-hand travel guide to the Blue Mansion, wandering George Town, Penang Hill, Peninsula House and memorable evenings at Community Table.">
+<meta name="author" content="The Expat Edits">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#242320">
+
+<meta property="og:type" content="article">
+<meta property="og:title" content="Penang | The Expat Edits">
+<meta property="og:description" content="A characterful hotel, beautiful old streets and memorable evenings around the table. Explore our first-hand Penang experience.">
+<meta property="og:image" content="../images/home/penang-hero.jpeg">
+<meta property="og:image:alt" content="The Blue Mansion in George Town, Penang">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Penang | The Expat Edits">
+<meta name="twitter:description" content="Our first-hand guide to the Blue Mansion, George Town, Penang Hill and the food that made our stay memorable.">
+<meta name="twitter:image" content="../images/home/penang-hero.jpeg">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
 <link rel="stylesheet" href="style-new.css">
 <link rel="stylesheet" href="style-editions-new.css">
 
 <style>
+
 /* =========================================================
    PENANG
    HOTEL-LED EDITORIAL EDITION
@@ -37,6 +57,8 @@
     height:auto;
 }
 
+.pg-editorial-section { padding:70px 0; }
+
 .pg-text p { margin-top:0; }
 .pg-text h2,
 .pg-text h3 { margin-top:0; }
@@ -56,9 +78,7 @@
     opacity:.7;
 }
 
-/* =========================================================
-   DESKTOP
-========================================================= */
+/* DESKTOP */
 
 @media (min-width:769px) {
 
@@ -141,8 +161,6 @@
     margin:0 auto;
 }
 
-.pg-editorial-section { padding:70px 0; }
-
 .pg-grid {
     display:grid;
     grid-template-columns:repeat(12,minmax(0,1fr));
@@ -169,26 +187,26 @@
 
 .pg-hotel-heading {
     max-width:760px;
-    margin-bottom:45px;
+    margin-bottom:55px;
 }
 
 .pg-hotel-heading h2 { margin-bottom:20px; }
 
 .pg-hotel-layout {
     display:grid;
-    grid-template-columns:.8fr 1.2fr;
-    gap:90px;
-    align-items:start;
+    grid-template-columns:.85fr 1.15fr;
+    gap:75px;
+    align-items:center;
 }
 
 .pg-hotel-lead {
-    padding-top:8px;
-    max-width:420px;
+    max-width:480px;
 }
 
 .pg-hotel-copy { max-width:650px; }
 .pg-hotel-copy h3 { margin-top:0; }
 .pg-hotel-copy p { margin-top:0; }
+.pg-hotel-copy .pg-rule { margin:24px 0; }
 
 .pg-hotel-note {
     margin-top:30px;
@@ -196,7 +214,7 @@
     border-top:1px solid var(--pg-line);
 }
 
-/* GEORGE TOWN STORY */
+/* GEORGE TOWN */
 
 .pg-destination {
     padding:90px 0;
@@ -240,6 +258,13 @@
 .pg-d5-img2 { grid-column:8 / span 2; padding-top:50px; }
 .pg-d5-img3 { grid-column:10 / span 3; padding-top:15px; }
 
+/* WILDLIFE */
+
+.pg-wildlife {
+    padding:80px 0 90px;
+    border-top:1px solid var(--pg-line);
+}
+
 /* FOOD & EVENINGS */
 
 .pg-food {
@@ -274,7 +299,14 @@
 
 .pg-food-card h3 { margin:8px 0 12px; }
 
-/* TRAVEL INFORMATION */
+/* ADDITIONAL PHOTOGRAPHY */
+
+.pg-more {
+    padding:75px 0 90px;
+    border-top:1px solid var(--pg-line);
+}
+
+/* INFORMATION */
 
 .pg-info {
     margin:30px 0 70px;
@@ -361,9 +393,11 @@
 
 }
 
-/* =========================================================
-   MOBILE
-========================================================= */
+/* MOBILE NAVIGATION */
+
+.mobile-nav { display:none; }
+
+/* MOBILE */
 
 @media (max-width:768px) {
 
@@ -371,6 +405,13 @@
 .penang-mobile { display:block; }
 
 .pg-mobile-hotel { padding:55px 0; }
+
+.pg-mobile-hotel img {
+    display:block;
+    width:100%;
+    height:auto;
+    margin-bottom:22px;
+}
 
 .pg-mobile-hotel-copy { padding:25px 0 0; }
 
@@ -397,7 +438,6 @@
 }
 
 .pg-mobile-info { padding:55px 0; }
-
 .pg-mobile-info-item { margin-bottom:35px; }
 .pg-mobile-info-item:last-child { margin-bottom:0; }
 
@@ -409,32 +449,107 @@
 }
 
 .pg-mobile-recommendation h3 { margin:8px 0 12px; }
-
 .pg-mobile-journal { padding:55px 0; }
 
+/* JAVA-STYLE BLACK DROPDOWN */
+
+.mobile-nav {
+    display:none;
+    position:absolute;
+    top:100%;
+    left:0;
+    right:0;
+    z-index:1000;
+    padding:25px 30px 30px;
+    background:#111;
+    border-top:1px solid rgba(255,255,255,.12);
+    border-bottom:1px solid rgba(255,255,255,.12);
+    flex-direction:column;
+    gap:22px;
 }
+
+.mobile-nav.is-open { display:flex; }
+
+.mobile-nav a {
+    display:block;
+    text-decoration:none;
+}
+
+/* EXPLICIT SHARED-STYLESHEET OVERRIDE */
+
+header.site-header .mobile-nav {
+    display:none !important;
+    position:absolute !important;
+    top:100% !important;
+    left:0 !important;
+    right:0 !important;
+    width:100% !important;
+    box-sizing:border-box !important;
+    z-index:10000 !important;
+    padding:25px 30px 30px !important;
+    background:#111111 !important;
+    border-top:1px solid rgba(255,255,255,.12) !important;
+    border-bottom:1px solid rgba(255,255,255,.12) !important;
+    flex-direction:column !important;
+    gap:22px !important;
+}
+
+header.site-header .mobile-nav.is-open {
+    display:flex !important;
+}
+
+header.site-header .mobile-nav a {
+    display:block !important;
+    color:#eeeeee !important;
+    text-decoration:none !important;
+    padding:0 !important;
+    margin:0 !important;
+    font-size:1rem !important;
+}
+
+}
+
 </style>
 </head>
 
 <body class="edition-page">
 
-<!-- HEADER -->
+<!-- HEADER — MATCHES KOMODO / JAVA -->
 
 <header class="site-header">
-<div class="site-header-inner">
-    <a href="/" class="site-logo">THE EXPAT EDITS</a>
-    <nav class="site-nav">
+
+    <div class="site-header-inner">
+
+        <a href="index.html" class="site-logo">THE EXPAT EDITS</a>
+
+        <nav class="site-nav" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="editions.html">Editions</a>
+            <a href="journal.html">Journal</a>
+            <a href="partners.html">Partners</a>
+        </nav>
+
+        <button class="menu-toggle"
+                type="button"
+                aria-label="Open navigation"
+                aria-expanded="false"
+                aria-controls="mobile-navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+    </div>
+
+    <nav class="mobile-nav" id="mobile-navigation" aria-label="Mobile navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
         <a href="editions.html">Editions</a>
-        <a href="index-new.html#journal">Journal</a>
-        <a href="index-new.html#map">Map</a>
-        <a href="index-new.html#about">About</a>
+        <a href="journal.html">Journal</a>
+        <a href="partners.html">Partners</a>
     </nav>
-    <button class="menu-toggle" type="button" aria-label="Open navigation">
-        <span></span>
-        <span></span>
-        <span></span>
-    </button>
-</div>
+
 </header>
 
 <!-- =====================================================
@@ -448,31 +563,43 @@
 <section class="pg-opening">
 
     <div class="pg-opening-hero">
-        <img src="../images/home/penang-hero.jpeg" alt="The blue facade and garden of the Blue Mansion in George Town" loading="eager">
+
+        <img src="../images/home/penang-hero.jpeg"
+             alt="The blue facade and garden of the Blue Mansion in George Town"
+             loading="eager">
+
         <div class="edition-hero-overlay">
             <p class="eyebrow">OUR PENANG</p>
             <h1>Penang</h1>
-            <p class="edition-hero-subtitle">A city made for wandering, eating &amp; discovering.</p>
+            <p class="edition-hero-subtitle">
+                A city made for wandering, eating &amp; discovering.
+            </p>
         </div>
+
     </div>
 
     <div class="pg-opening-intro">
+
         <p class="section-label">OUR PENANG</p>
+
         <h2>A beautiful place to stay. A city full of character.</h2>
 
         <div class="pg-opening-intro-copy">
+
             <p>
                 We loved Penang. George Town is the sort of place
                 that rewards you for taking your time, with beautiful
                 streets, old shophouses, street art and something
                 interesting appearing around almost every corner.
             </p>
+
             <p>
                 We stayed at the Blue Mansion, a wonderfully
                 appointed hotel that gave us a memorable base
                 for exploring the city. After long days on foot,
                 it was lovely to return for a drink at the bar.
             </p>
+
             <p>
                 There was plenty beyond the old town, too. A day
                 up on Penang Hill brought wonderful views across
@@ -480,44 +607,59 @@
                 monkeys in the trees. And the food scene gave
                 us some of our favourite evenings of the trip.
             </p>
+
         </div>
+
     </div>
 
 </section>
 
 <div class="pg-editorial">
 
-<!-- THE STAY -->
+<!-- THE BLUE MANSION -->
 
-<section class="pg-hotel">
+<section class="pg-hotel" id="partner-blue-mansion">
 
     <div class="pg-hotel-heading">
+
         <p class="section-label">THE STAY</p>
+
         <h2>The Blue Mansion.</h2>
+
         <p>
             A characterful place to call home in George Town,
             and a lovely place to return to after a day exploring.
         </p>
+
     </div>
 
     <div class="pg-hotel-layout">
 
         <div class="pg-hotel-lead">
+
             <p class="section-label">OUR BASE IN GEORGE TOWN</p>
+
             <h3>A little time to slow down.</h3>
+
             <div class="pg-rule"></div>
+
             <p>
                 The Blue Mansion was a great fit for our stay.
                 It was beautifully appointed and had the sort
                 of atmosphere that made coming back at the end
                 of the day feel like part of the experience.
             </p>
+
         </div>
 
         <div class="pg-hotel-copy">
+
             <p class="section-label">OUR EXPERIENCE</p>
+
             <h3>Drinks after a day in the streets.</h3>
+
             <div class="pg-rule"></div>
+
             <p>
                 We spent much of our time exploring George Town
                 on foot, wandering through the old streets,
@@ -525,6 +667,7 @@
                 temples, street art and all the little details
                 that make the city so distinctive.
             </p>
+
             <p>
                 After those long days out, we particularly
                 enjoyed returning to the Blue Mansion and
@@ -533,6 +676,7 @@
                 heading out for dinner or simply enjoying
                 the atmosphere of the hotel.
             </p>
+
             <p>
                 The Blue Mansion felt very much in keeping
                 with the city around it. It gave us a
@@ -540,21 +684,25 @@
                 taking us away from the pleasure of
                 discovering George Town.
             </p>
+
             <div class="pg-hotel-note">
+
                 <p>
                     Our advice would be to choose somewhere
                     with character in the heart of George Town.
                     Being able to explore on foot was a big
                     part of what made our time in Penang so enjoyable.
                 </p>
+
             </div>
+
         </div>
 
     </div>
 
 </section>
 
-<!-- DESTINATION STORY -->
+<!-- GEORGE TOWN -->
 
 <section class="pg-destination">
 
@@ -568,32 +716,50 @@
         <!-- WANDERING THE STREETS -->
 
         <div class="pg-text pg-d1-text">
+
             <p class="section-label">GEORGE TOWN</p>
             <h3>A city made for wandering.</h3>
+
             <div class="pg-rule"></div>
+
             <p>
                 Our favourite way to see George Town was simply
                 on foot. We would head out without much of a plan
                 and let the streets decide where we went next.
             </p>
+
             <p>
                 Old shophouses, colourful facades and beautiful
                 little details give the city a character that
                 is difficult to reproduce anywhere else.
             </p>
+
         </div>
 
-        <img class="pg-d1-img1" src="penang1.jpeg" alt="Colourful umbrellas hanging above a George Town street" loading="lazy">
-        <img class="pg-d1-img2" src="penang4.jpeg" alt="Flowering trees and traditional buildings in George Town" loading="lazy">
+        <img class="pg-d1-img1"
+             src="penang1.jpeg"
+             alt="Colourful umbrellas hanging above a George Town street"
+             loading="lazy">
+
+        <img class="pg-d1-img2"
+             src="penang4.jpeg"
+             alt="Flowering trees and traditional buildings in George Town"
+             loading="lazy">
 
         <!-- STREET ART -->
 
-        <img class="pg-d2-img1" src="penang2.jpeg" alt="George Town street art depicting two people on a bicycle" loading="lazy">
+        <img class="pg-d2-img1"
+             src="penang2.jpeg"
+             alt="George Town street art depicting two people on a bicycle"
+             loading="lazy">
 
         <div class="pg-text pg-d2-text">
+
             <p class="section-label">STREET ART</p>
             <h3>Always something around the corner.</h3>
+
             <div class="pg-rule"></div>
+
             <p>
                 One of the pleasures of walking George Town
                 was spotting the street art. It never felt
@@ -601,47 +767,75 @@
                 was always another piece appearing as we
                 wandered through the city.
             </p>
+
         </div>
 
-        <img class="pg-d2-img2" src="penang20.jpeg" alt="Traditional Chinese shopfronts and signs in George Town" loading="lazy">
+        <img class="pg-d2-img2"
+             src="penang20.jpeg"
+             alt="Traditional Chinese shopfronts and signs in George Town"
+             loading="lazy">
 
         <div class="pg-text pg-d2-text2">
+
             <p class="section-label">THE OLD CITY</p>
             <h3>Look a little closer.</h3>
+
             <p>
                 The shopfronts, signs, colours and layers
                 of history make this a wonderfully
                 photogenic place. The pleasure is in
                 moving slowly enough to notice them.
             </p>
+
         </div>
 
-        <!-- TEMPLES AND LANDMARKS -->
+        <!-- TEMPLES -->
 
         <div class="pg-text pg-d3-text">
+
             <p class="section-label">TEMPLES &amp; LANDMARKS</p>
             <h3>Colour, detail and history.</h3>
+
             <div class="pg-rule"></div>
+
             <p>
                 The temples and religious buildings we
                 came across added another layer to the
                 city. Their decoration, lanterns and
                 intricate details were wonderful to explore.
             </p>
+
         </div>
 
-        <img class="pg-d3-img1" src="penang11.jpeg" alt="Colourful temple architecture and lanterns in Penang" loading="lazy">
-        <img class="pg-d3-img2" src="penang14.jpeg" alt="Intricate temple decorations and lanterns" loading="lazy">
-        <img class="pg-d3-img3" src="penang17.jpeg" alt="Temple statue and red lanterns in Penang" loading="lazy">
+        <img class="pg-d3-img1"
+             src="penang11.jpeg"
+             alt="Colourful temple architecture and lanterns in Penang"
+             loading="lazy">
+
+        <img class="pg-d3-img2"
+             src="penang14.jpeg"
+             alt="Intricate temple decorations and lanterns"
+             loading="lazy">
+
+        <img class="pg-d3-img3"
+             src="penang17.jpeg"
+             alt="Temple statue and red lanterns in Penang"
+             loading="lazy">
 
         <!-- MORE OF GEORGE TOWN -->
 
-        <img class="pg-d4-img1" src="penang13.jpeg" alt="Traditional religious building in Penang" loading="lazy">
+        <img class="pg-d4-img1"
+             src="penang13.jpeg"
+             alt="Traditional religious building in Penang"
+             loading="lazy">
 
         <div class="pg-text pg-d4-text">
+
             <p class="section-label">THE DETAILS</p>
             <h3>A city with its own rhythm.</h3>
+
             <div class="pg-rule"></div>
+
             <p>
                 Some of our favourite moments were the
                 small discoveries: a building we hadn't
@@ -649,33 +843,53 @@
                 a street that invited us to take a
                 different route.
             </p>
+
         </div>
 
-        <img class="pg-d4-img2" src="penang16.jpeg" alt="Ornate traditional Chinese temple architecture" loading="lazy">
+        <img class="pg-d4-img2"
+             src="penang16.jpeg"
+             alt="Ornate traditional Chinese temple architecture"
+             loading="lazy">
 
         <!-- PENANG HILL -->
 
         <div class="pg-text pg-d5-text">
+
             <p class="section-label">UP IN THE HILLS</p>
             <h3>A different view of Penang.</h3>
+
             <div class="pg-rule"></div>
+
             <p>
                 Penang Hill was one of our favourite days.
                 The views back over the whole city were
                 fantastic and gave us a completely
                 different perspective on George Town.
             </p>
+
             <p>
                 And then there were the monkeys. Seeing
                 them while walking through the hills
                 made the day feel much more like an
                 adventure than a sightseeing trip.
             </p>
+
         </div>
 
-        <img class="pg-d5-img1" src="penang5.jpeg" alt="Wide view across the hills and landscape of Penang" loading="lazy">
-        <img class="pg-d5-img2" src="penang6.jpeg" alt="View across George Town from Penang Hill" loading="lazy">
-        <img class="pg-d5-img3" src="penang7.jpeg" alt="Green hillside and flowering trees on Penang Hill" loading="lazy">
+        <img class="pg-d5-img1"
+             src="penang5.jpeg"
+             alt="Wide view across the hills and landscape of Penang"
+             loading="lazy">
+
+        <img class="pg-d5-img2"
+             src="penang6.jpeg"
+             alt="View across George Town from Penang Hill"
+             loading="lazy">
+
+        <img class="pg-d5-img3"
+             src="penang7.jpeg"
+             alt="Green hillside and flowering trees on Penang Hill"
+             loading="lazy">
 
     </div>
 
@@ -683,34 +897,56 @@
 
 <!-- WILDLIFE -->
 
-<section class="pg-editorial-section">
+<section class="pg-wildlife">
+
+    <div class="section-heading">
+        <p>ANOTHER SIDE OF PENANG</p>
+        <h2>A little closer to nature.</h2>
+    </div>
 
     <div class="pg-grid">
 
         <div class="pg-text" style="grid-column:1 / span 3;padding-top:25px;">
+
             <p class="section-label">THE WILDLIFE</p>
             <h3>An unexpected highlight.</h3>
+
             <div class="pg-rule"></div>
+
             <p>
                 The views were reason enough to make the
                 trip up the hill, but seeing monkeys
                 while walking through the trees made
                 the day even more memorable.
             </p>
+
             <p>
                 It was a lovely change of pace from
                 the streets and buildings of George Town.
             </p>
+
         </div>
 
-        <img style="grid-column:4 / span 4;" src="penang8.jpeg" alt="Monkey among the trees on Penang Hill" loading="lazy">
-        <img style="grid-column:8 / span 5;padding-top:45px;" src="penang9.jpeg" alt="Monkey in the foliage on Penang Hill" loading="lazy">
+        <img style="grid-column:4 / span 4;"
+             src="penang8.jpeg"
+             alt="Monkey among the trees on Penang Hill"
+             loading="lazy">
 
-        <img style="grid-column:1 / span 4;padding-top:25px;" src="penang10.jpeg" alt="Sculptural detail among the trees in Penang" loading="lazy">
+        <img style="grid-column:8 / span 5;padding-top:45px;"
+             src="penang9.jpeg"
+             alt="Monkey in the foliage on Penang Hill"
+             loading="lazy">
+
+        <img style="grid-column:1 / span 4;padding-top:25px;"
+             src="penang10.jpeg"
+             alt="Sculptural detail among the trees in Penang"
+             loading="lazy">
 
         <div class="pg-text" style="grid-column:5 / span 3;padding:20px 5px 0;">
+
             <p class="section-label">A CHANGE OF PACE</p>
             <h3>Above the city.</h3>
+
             <p>
                 Penang Hill gave us a chance to step
                 away from the busy streets and see
@@ -718,6 +954,7 @@
                 We would definitely make time for it
                 again.
             </p>
+
         </div>
 
     </div>
@@ -729,21 +966,29 @@
 <section class="pg-food">
 
     <div class="pg-food-heading">
+
         <p class="section-label">AT THE TABLE</p>
+
         <h2>Some very memorable evenings.</h2>
+
         <p>
             Food was a big part of what made Penang
             work for us. Two evenings in particular
             stand out, each for quite different reasons.
         </p>
+
     </div>
 
     <div class="pg-food-layout">
 
         <div class="pg-food-story">
+
             <p class="section-label">OUR FAVOURITE RESTAURANT</p>
+
             <h3>Peninsula House.</h3>
+
             <div class="pg-rule"></div>
+
             <p>
                 Peninsula House was probably our favourite
                 restaurant in Penang. It had exactly the
@@ -751,6 +996,7 @@
                 a lovely atmosphere and a real sense
                 of care behind the food.
             </p>
+
             <p>
                 What particularly interested us was its
                 eco-grow operation in-house, providing
@@ -759,18 +1005,24 @@
                 made the experience feel even more
                 thoughtful.
             </p>
+
             <p>
                 It was the sort of restaurant where
                 you could settle in, enjoy the evening
                 and not feel hurried. We would happily
                 return.
             </p>
+
         </div>
 
         <div class="pg-food-story">
+
             <p class="section-label">DINNER &amp; A NIGHTCAP</p>
+
             <h3>Community Table.</h3>
+
             <div class="pg-rule"></div>
+
             <p>
                 We also had a brilliant evening at
                 Community Table. Dinner was served
@@ -778,18 +1030,21 @@
                 sit and watch the chefs working
                 in front of us.
             </p>
+
             <p>
                 But the evening didn't finish when
                 dinner did. Afterwards, we were taken
                 upstairs to a great wine bar to
                 continue the night.
             </p>
+
             <p>
                 That combination of an engaging
                 dinner and somewhere lovely to
                 finish with a glass of wine made
                 it another memorable Penang evening.
             </p>
+
         </div>
 
     </div>
@@ -798,7 +1053,7 @@
 
 <!-- ADDITIONAL PHOTOGRAPHY -->
 
-<section class="pg-editorial-section">
+<section class="pg-more">
 
     <div class="section-heading">
         <p>MORE FROM OUR CAMERA</p>
@@ -808,25 +1063,44 @@
     <div class="pg-grid">
 
         <div class="pg-text" style="grid-column:1 / span 3;padding-top:25px;">
+
             <p class="section-label">THE STREET SCENES</p>
             <h3>Always worth another look.</h3>
+
             <p>
                 From the old shopfronts to the colourful
                 streets and the details of everyday life,
                 George Town kept giving us reasons
                 to stop and take another photograph.
             </p>
+
         </div>
 
-        <img style="grid-column:4 / span 4;" src="penang12.jpeg" alt="Colourful market display in Penang" loading="lazy">
-        <img style="grid-column:8 / span 2;padding-top:50px;" src="penang15.jpeg" alt="Traditional shop display and greenery in Penang" loading="lazy">
-        <img style="grid-column:10 / span 3;padding-top:15px;" src="penang18.jpeg" alt="Street detail and traditional architecture in George Town" loading="lazy">
+        <img style="grid-column:4 / span 4;"
+             src="penang12.jpeg"
+             alt="Colourful market display in Penang"
+             loading="lazy">
 
-        <img style="grid-column:1 / span 4;padding-top:25px;" src="penang19.jpeg" alt="The historic Central Fire Station in George Town" loading="lazy">
+        <img style="grid-column:8 / span 2;padding-top:50px;"
+             src="penang15.jpeg"
+             alt="Traditional shop display and greenery in Penang"
+             loading="lazy">
+
+        <img style="grid-column:10 / span 3;padding-top:15px;"
+             src="penang18.jpeg"
+             alt="Street detail and traditional architecture in George Town"
+             loading="lazy">
+
+        <img style="grid-column:1 / span 4;padding-top:25px;"
+             src="penang19.jpeg"
+             alt="The historic Central Fire Station in George Town"
+             loading="lazy">
 
         <div class="pg-text" style="grid-column:5 / span 3;padding:20px 5px 0;">
+
             <p class="section-label">A FINAL IMPRESSION</p>
             <h3>A place that stays with you.</h3>
+
             <p>
                 We left Penang with memories of
                 beautiful streets, a wonderful hotel,
@@ -834,6 +1108,7 @@
                 that gave us a different view of
                 the city.
             </p>
+
         </div>
 
     </div>
@@ -845,21 +1120,27 @@
 <section class="pg-info">
 
     <div class="pg-info-heading">
+
         <p class="section-label">PLANNING YOUR VISIT</p>
+
         <h2>Making the most of Penang.</h2>
+
         <p>
             Penang is a destination that rewards
             allowing time to explore. These are
             a few thoughts based on how we enjoyed
             our stay.
         </p>
+
     </div>
 
     <div class="pg-info-grid">
 
         <div class="pg-info-item">
+
             <p class="section-label">WHERE TO STAY</p>
             <h3>George Town</h3>
+
             <p>
                 We stayed at the Blue Mansion and
                 loved having a characterful base
@@ -867,11 +1148,14 @@
                 centrally makes it easy to explore
                 the streets on foot.
             </p>
+
         </div>
 
         <div class="pg-info-item">
+
             <p class="section-label">HOW TO EXPLORE</p>
             <h3>Take your time</h3>
+
             <p>
                 Walking was our favourite way to
                 discover George Town. Leave room
@@ -879,11 +1163,14 @@
                 old buildings, temples and
                 unexpected discoveries.
             </p>
+
         </div>
 
         <div class="pg-info-item">
+
             <p class="section-label">A CHANGE OF SCENE</p>
             <h3>Penang Hill</h3>
+
             <p>
                 Set aside time to head up into
                 the hills. The views back over
@@ -891,11 +1178,14 @@
                 keep an eye out for monkeys
                 along the walking routes.
             </p>
+
         </div>
 
         <div class="pg-info-item">
+
             <p class="section-label">FOOD &amp; DINING</p>
             <h3>Make time for dinner</h3>
+
             <p>
                 We had some of our favourite
                 experiences around the table.
@@ -903,11 +1193,14 @@
                 Table are two evenings we
                 still remember.
             </p>
+
         </div>
 
         <div class="pg-info-item">
+
             <p class="section-label">HOW LONG TO STAY</p>
             <h3>Allow a few days</h3>
+
             <p>
                 Give yourself enough time to
                 explore George Town properly,
@@ -915,11 +1208,14 @@
                 make a separate trip up
                 to Penang Hill.
             </p>
+
         </div>
 
         <div class="pg-info-item">
+
             <p class="section-label">WHO WILL LOVE IT</p>
             <h3>Culture, food and exploring</h3>
+
             <p>
                 Penang is a lovely choice for
                 travellers who enjoy historic
@@ -927,6 +1223,7 @@
                 restaurants and discovering
                 a place at their own pace.
             </p>
+
         </div>
 
     </div>
@@ -938,15 +1235,20 @@
 <section class="pg-recommendations">
 
     <div class="pg-recommendations-heading">
+
         <p class="section-label">OUR RECOMMENDATIONS</p>
         <h2>Places &amp; experiences we loved.</h2>
+
     </div>
 
     <div class="pg-recommendation-list">
 
         <article class="pg-recommendation">
+
             <span class="pg-rec-number">01</span>
-            <h3>The Blue Mansion</h3>
+
+            <h3><a href="partners.html#partner-blue-mansion">The Blue Mansion</a></h3>
+
             <p>
                 Our hotel in George Town. Beautifully
                 appointed, full of character and
@@ -954,11 +1256,15 @@
                 drinks at the bar after a day
                 exploring the city.
             </p>
+
         </article>
 
         <article class="pg-recommendation">
+
             <span class="pg-rec-number">02</span>
+
             <h3>Peninsula House</h3>
+
             <p>
                 Our favourite restaurant in Penang.
                 A relaxed but elegant atmosphere,
@@ -966,33 +1272,45 @@
                 fresh vegetables and ingredients
                 for the kitchen.
             </p>
+
         </article>
 
         <article class="pg-recommendation">
+
             <span class="pg-rec-number">03</span>
+
             <h3>Community Table</h3>
+
             <p>
                 Dinner at the long counter watching
                 the chefs, followed by a visit to
                 the upstairs wine bar. A wonderful
                 way to spend an evening.
             </p>
+
         </article>
 
         <article class="pg-recommendation">
+
             <span class="pg-rec-number">04</span>
+
             <h3>Penang Hill</h3>
+
             <p>
                 Fantastic views back over George Town,
                 beautiful hill scenery and the added
                 excitement of seeing monkeys while
                 walking around.
             </p>
+
         </article>
 
         <article class="pg-recommendation">
+
             <span class="pg-rec-number">05</span>
+
             <h3>George Town</h3>
+
             <p>
                 The best way to experience the city
                 is simply to walk. Old shophouses,
@@ -1000,6 +1318,7 @@
                 details make wandering part of
                 the attraction.
             </p>
+
         </article>
 
     </div>
@@ -1011,11 +1330,14 @@
 <section class="pg-journal">
 
     <div>
+
         <p class="section-label">OUR EDIT</p>
         <h2>A city to explore slowly, and savour properly.</h2>
+
     </div>
 
     <div class="pg-journal-copy">
+
         <p>
             What we loved most about Penang was the
             variety of the experience. We could spend
@@ -1024,6 +1346,7 @@
             and temples, then return to the Blue
             Mansion for a drink at the bar.
         </p>
+
         <p>
             Penang Hill gave us a completely
             different perspective. The views
@@ -1032,6 +1355,7 @@
             through the hills made the day
             even more memorable.
         </p>
+
         <p>
             But the food was every bit as important.
             Peninsula House had just the right
@@ -1039,12 +1363,14 @@
             Community Table gave us an evening
             that continued upstairs over wine.
         </p>
+
         <p>
             For us, Penang was a lovely combination
             of character, culture, good food and
             the simple pleasure of taking your
             time. We'd happily go back.
         </p>
+
     </div>
 
 </section>
@@ -1052,23 +1378,30 @@
 <!-- MAP -->
 
 <section class="pg-map">
+
     <div class="pg-map-inner">
+
         <p class="section-label">OUR MAP</p>
         <h2>Penang.</h2>
+
         <p>
             The Blue Mansion, George Town, Penang Hill
             and the restaurants, streets, temples
             and places that made this such a
             pleasure to explore.
         </p>
+
     </div>
+
 </section>
 
 <!-- END -->
 
 <section class="pg-end">
-    <a href="/" class="text-link">← Back to Home</a>
+
+    <a href="index.html" class="text-link">← Back to Home</a>
     <a href="editions.html" class="text-link">View All Editions →</a>
+
 </section>
 
 </div>
@@ -1083,103 +1416,134 @@
 <!-- HERO -->
 
 <section class="edition-hero" style="background-image:url('../images/home/penang-hero.jpeg');">
+
     <div class="edition-hero-overlay">
+
         <p class="eyebrow">OUR PENANG</p>
         <h1>Penang</h1>
-        <p class="edition-hero-subtitle">A city made for wandering, eating &amp; discovering.</p>
+
+        <p class="edition-hero-subtitle">
+            A city made for wandering, eating &amp; discovering.
+        </p>
+
     </div>
+
 </section>
 
 <!-- INTRO -->
 
 <section class="edition-intro section">
+
     <div class="container">
+
         <div class="edition-intro-inner">
+
             <p class="section-label">OUR PENANG</p>
+
             <h2>A beautiful place to stay. A city full of character.</h2>
 
             <div class="edition-intro-text">
+
                 <p>
-                    We loved Penang. George Town is the sort of
-                    place that rewards you for taking your time,
-                    with beautiful streets, old shophouses,
-                    street art and something interesting
-                    appearing around almost every corner.
+                    We loved Penang. George Town is the sort of place
+                    that rewards you for taking your time, with beautiful
+                    streets, old shophouses, street art and something
+                    interesting appearing around almost every corner.
                 </p>
+
                 <p>
                     We stayed at the Blue Mansion, a wonderfully
-                    appointed hotel that gave us a memorable
-                    base for exploring the city. After long
-                    days on foot, it was lovely to return
-                    for a drink at the bar.
+                    appointed hotel that gave us a memorable base
+                    for exploring the city. After long days on foot,
+                    it was lovely to return for a drink at the bar.
                 </p>
+
                 <p>
-                    There was plenty beyond the old town, too.
-                    A day up on Penang Hill brought wonderful
-                    views across the city and the unexpected
-                    pleasure of seeing monkeys in the trees.
-                    And the food scene gave us some of our
-                    favourite evenings of the trip.
+                    There was plenty beyond the old town, too. A day
+                    up on Penang Hill brought wonderful views across
+                    the city and the unexpected pleasure of seeing
+                    monkeys in the trees. And the food scene gave
+                    us some of our favourite evenings of the trip.
                 </p>
+
             </div>
+
         </div>
+
     </div>
+
 </section>
 
 <!-- THE BLUE MANSION -->
 
-<section class="pg-mobile-hotel section">
+<section class="pg-mobile-hotel section" id="partner-blue-mansion-mobile">
+
     <div class="container">
 
         <p class="section-label">THE STAY</p>
+
         <h2>The Blue Mansion.</h2>
+
         <p>
             A characterful place to call home in George Town,
             and a lovely place to return to after a day exploring.
         </p>
 
-        <div class="pg-mobile-hotel-copy">
-            <p class="section-label">OUR BASE IN GEORGE TOWN</p>
-            <h3>A little time to slow down.</h3>
-            <p>
-                The Blue Mansion was a great fit for our stay.
-                It was beautifully appointed and had the sort
-                of atmosphere that made coming back at the
-                end of the day feel like part of the experience.
-            </p>
+        <p class="section-label">OUR BASE IN GEORGE TOWN</p>
 
-            <p class="section-label">OUR EXPERIENCE</p>
-            <h3>Drinks after a day in the streets.</h3>
-            <p>
-                We spent much of our time exploring George Town
-                on foot, wandering through the old streets,
-                looking at the shophouses and discovering
-                temples, street art and all the little details
-                that make the city so distinctive.
-            </p>
-            <p>
-                After those long days out, we particularly
-                enjoyed returning to the Blue Mansion and
-                settling in for drinks at the bar. It was
-                a relaxed way to finish the day before
-                heading out for dinner or simply enjoying
-                the atmosphere of the hotel.
-            </p>
-            <p>
-                The Blue Mansion felt very much in keeping
-                with the city around it. It gave us a
-                comfortable and memorable base, without
-                taking us away from the pleasure of
-                discovering George Town.
-            </p>
-        </div>
+        <h3>A little time to slow down.</h3>
+
+        <p>
+            The Blue Mansion was a great fit for our stay.
+            It was beautifully appointed and had the sort
+            of atmosphere that made coming back at the
+            end of the day feel like part of the experience.
+        </p>
+
+        <p class="section-label">OUR EXPERIENCE</p>
+
+        <h3>Drinks after a day in the streets.</h3>
+
+        <p>
+            We spent much of our time exploring George Town
+            on foot, wandering through the old streets,
+            looking at the shophouses and discovering
+            temples, street art and all the little details
+            that make the city so distinctive.
+        </p>
+
+        <p>
+            After those long days out, we particularly
+            enjoyed returning to the Blue Mansion and
+            settling in for drinks at the bar. It was
+            a relaxed way to finish the day before
+            heading out for dinner or simply enjoying
+            the atmosphere of the hotel.
+        </p>
+
+        <p>
+            The Blue Mansion felt very much in keeping
+            with the city around it. It gave us a
+            comfortable and memorable base, without
+            taking us away from the pleasure of
+            discovering George Town.
+        </p>
+
+        <p>
+            Our advice would be to choose somewhere
+            with character in the heart of George Town.
+            Being able to explore on foot was a big
+            part of what made our time in Penang so enjoyable.
+        </p>
 
     </div>
+
 </section>
 
 <!-- GEORGE TOWN STORY -->
 
 <section class="pg-mobile-story section">
+
     <div class="container">
 
         <div class="section-heading">
@@ -1187,26 +1551,39 @@
             <h2>Discovering George Town.</h2>
         </div>
 
+        <!-- WANDERING THE STREETS -->
+
         <div class="pg-mobile-story-copy">
+
             <p class="section-label">GEORGE TOWN</p>
             <h3>A city made for wandering.</h3>
+
             <p>
                 Our favourite way to see George Town was simply
-                on foot. We would head out without much of a
-                plan and let the streets decide where we went
-                next. Old shophouses, colourful facades and
-                beautiful little details give the city a
-                character that is difficult to reproduce
-                anywhere else.
+                on foot. We would head out without much of a plan
+                and let the streets decide where we went next.
+                Old shophouses, colourful facades and beautiful
+                little details give the city a character that
+                is difficult to reproduce anywhere else.
             </p>
+
         </div>
 
-        <img src="penang1.jpeg" alt="Colourful umbrellas hanging above a George Town street" loading="lazy">
-        <img src="penang4.jpeg" alt="Flowering trees and traditional buildings in George Town" loading="lazy">
+        <img src="penang1.jpeg"
+             alt="Colourful umbrellas hanging above a George Town street"
+             loading="lazy">
+
+        <img src="penang4.jpeg"
+             alt="Flowering trees and traditional buildings in George Town"
+             loading="lazy">
+
+        <!-- STREET ART -->
 
         <div class="pg-mobile-story-copy">
+
             <p class="section-label">STREET ART</p>
             <h3>Always something around the corner.</h3>
+
             <p>
                 One of the pleasures of walking George Town
                 was spotting the street art. It never felt
@@ -1214,29 +1591,52 @@
                 was always another piece appearing as we
                 wandered through the city.
             </p>
+
         </div>
 
-        <img src="penang2.jpeg" alt="George Town street art depicting two people on a bicycle" loading="lazy">
-        <img src="penang20.jpeg" alt="Traditional Chinese shopfronts and signs in George Town" loading="lazy">
+        <img src="penang2.jpeg"
+             alt="George Town street art depicting two people on a bicycle"
+             loading="lazy">
+
+        <img src="penang20.jpeg"
+             alt="Traditional Chinese shopfronts and signs in George Town"
+             loading="lazy">
+
+        <!-- TEMPLES -->
 
         <div class="pg-mobile-story-copy">
+
             <p class="section-label">TEMPLES &amp; LANDMARKS</p>
             <h3>Colour, detail and history.</h3>
+
             <p>
                 The temples and religious buildings we came
                 across added another layer to the city.
                 Their decoration, lanterns and intricate
                 details were wonderful to explore.
             </p>
+
         </div>
 
-        <img src="penang11.jpeg" alt="Colourful temple architecture and lanterns in Penang" loading="lazy">
-        <img src="penang14.jpeg" alt="Intricate temple decorations and lanterns" loading="lazy">
-        <img src="penang17.jpeg" alt="Temple statue and red lanterns in Penang" loading="lazy">
+        <img src="penang11.jpeg"
+             alt="Colourful temple architecture and lanterns in Penang"
+             loading="lazy">
+
+        <img src="penang14.jpeg"
+             alt="Intricate temple decorations and lanterns"
+             loading="lazy">
+
+        <img src="penang17.jpeg"
+             alt="Temple statue and red lanterns in Penang"
+             loading="lazy">
+
+        <!-- CITY DETAILS -->
 
         <div class="pg-mobile-story-copy">
+
             <p class="section-label">THE DETAILS</p>
             <h3>A city with its own rhythm.</h3>
+
             <p>
                 Some of our favourite moments were the
                 small discoveries: a building we hadn't
@@ -1244,14 +1644,24 @@
                 a street that invited us to take a
                 different route.
             </p>
+
         </div>
 
-        <img src="penang13.jpeg" alt="Traditional religious building in Penang" loading="lazy">
-        <img src="penang16.jpeg" alt="Ornate traditional Chinese temple architecture" loading="lazy">
+        <img src="penang13.jpeg"
+             alt="Traditional religious building in Penang"
+             loading="lazy">
+
+        <img src="penang16.jpeg"
+             alt="Ornate traditional Chinese temple architecture"
+             loading="lazy">
+
+        <!-- PENANG HILL -->
 
         <div class="pg-mobile-story-copy">
+
             <p class="section-label">UP IN THE HILLS</p>
             <h3>A different view of Penang.</h3>
+
             <p>
                 Penang Hill was one of our favourite days.
                 The views back over the whole city were
@@ -1262,15 +1672,28 @@
                 made the day feel much more like an
                 adventure than a sightseeing trip.
             </p>
+
         </div>
 
-        <img src="penang5.jpeg" alt="Wide view across the hills and landscape of Penang" loading="lazy">
-        <img src="penang6.jpeg" alt="View across George Town from Penang Hill" loading="lazy">
-        <img src="penang7.jpeg" alt="Green hillside and flowering trees on Penang Hill" loading="lazy">
+        <img src="penang5.jpeg"
+             alt="Wide view across the hills and landscape of Penang"
+             loading="lazy">
+
+        <img src="penang6.jpeg"
+             alt="View across George Town from Penang Hill"
+             loading="lazy">
+
+        <img src="penang7.jpeg"
+             alt="Green hillside and flowering trees on Penang Hill"
+             loading="lazy">
+
+        <!-- WILDLIFE -->
 
         <div class="pg-mobile-story-copy">
+
             <p class="section-label">THE WILDLIFE</p>
             <h3>An unexpected highlight.</h3>
+
             <p>
                 The views were reason enough to make the
                 trip up the hill, but seeing monkeys
@@ -1279,22 +1702,35 @@
                 a lovely change of pace from the
                 streets and buildings of George Town.
             </p>
+
         </div>
 
-        <img src="penang8.jpeg" alt="Monkey among the trees on Penang Hill" loading="lazy">
-        <img src="penang9.jpeg" alt="Monkey in the foliage on Penang Hill" loading="lazy">
-        <img src="penang10.jpeg" alt="Sculptural detail among the trees in Penang" loading="lazy">
+        <img src="penang8.jpeg"
+             alt="Monkey among the trees on Penang Hill"
+             loading="lazy">
+
+        <img src="penang9.jpeg"
+             alt="Monkey in the foliage on Penang Hill"
+             loading="lazy">
+
+        <img src="penang10.jpeg"
+             alt="Sculptural detail among the trees in Penang"
+             loading="lazy">
 
     </div>
+
 </section>
 
 <!-- FOOD AND EVENINGS -->
 
 <section class="pg-mobile-food section">
+
     <div class="container">
 
         <p class="section-label">AT THE TABLE</p>
+
         <h2>Some very memorable evenings.</h2>
+
         <p>
             Food was a big part of what made Penang
             work for us. Two evenings in particular
@@ -1302,8 +1738,11 @@
         </p>
 
         <div class="pg-mobile-food-card">
+
             <p class="section-label">OUR FAVOURITE RESTAURANT</p>
+
             <h3>Peninsula House.</h3>
+
             <p>
                 Peninsula House was probably our favourite
                 restaurant in Penang. It had exactly the
@@ -1311,6 +1750,7 @@
                 a lovely atmosphere and a real sense
                 of care behind the food.
             </p>
+
             <p>
                 What particularly interested us was its
                 eco-grow operation in-house, providing
@@ -1318,16 +1758,21 @@
                 the kitchen. It was a lovely idea and
                 made the experience feel even more thoughtful.
             </p>
+
             <p>
                 It was the sort of restaurant where you
                 could settle in, enjoy the evening and
                 not feel hurried. We would happily return.
             </p>
+
         </div>
 
         <div class="pg-mobile-food-card">
+
             <p class="section-label">DINNER &amp; A NIGHTCAP</p>
+
             <h3>Community Table.</h3>
+
             <p>
                 We also had a brilliant evening at
                 Community Table. Dinner was served
@@ -1335,26 +1780,31 @@
                 sit and watch the chefs working
                 in front of us.
             </p>
+
             <p>
                 But the evening didn't finish when
                 dinner did. Afterwards, we were taken
                 upstairs to a great wine bar to
                 continue the night.
             </p>
+
             <p>
                 That combination of an engaging
                 dinner and somewhere lovely to
                 finish with a glass of wine made
                 it another memorable Penang evening.
             </p>
+
         </div>
 
     </div>
+
 </section>
 
-<!-- MORE FROM CAMERA -->
+<!-- MORE FROM OUR CAMERA -->
 
 <section class="pg-mobile-story section">
+
     <div class="container">
 
         <div class="section-heading">
@@ -1363,42 +1813,63 @@
         </div>
 
         <div class="pg-mobile-story-copy">
+
             <p class="section-label">THE STREET SCENES</p>
             <h3>Always worth another look.</h3>
+
             <p>
                 From the old shopfronts to the colourful
                 streets and the details of everyday life,
-                George Town kept giving us reasons to
-                stop and take another photograph.
+                George Town kept giving us reasons
+                to stop and take another photograph.
             </p>
+
         </div>
 
-        <img src="penang12.jpeg" alt="Colourful market display in Penang" loading="lazy">
-        <img src="penang15.jpeg" alt="Traditional shop display and greenery in Penang" loading="lazy">
-        <img src="penang18.jpeg" alt="Street detail and traditional architecture in George Town" loading="lazy">
-        <img src="penang19.jpeg" alt="The historic Central Fire Station in George Town" loading="lazy">
+        <img src="penang12.jpeg"
+             alt="Colourful market display in Penang"
+             loading="lazy">
+
+        <img src="penang15.jpeg"
+             alt="Traditional shop display and greenery in Penang"
+             loading="lazy">
+
+        <img src="penang18.jpeg"
+             alt="Street detail and traditional architecture in George Town"
+             loading="lazy">
+
+        <img src="penang19.jpeg"
+             alt="The historic Central Fire Station in George Town"
+             loading="lazy">
 
         <div class="pg-mobile-story-copy">
+
             <p class="section-label">A FINAL IMPRESSION</p>
             <h3>A place that stays with you.</h3>
+
             <p>
                 We left Penang with memories of beautiful
                 streets, a wonderful hotel, great food
                 and a day in the hills that gave us
                 a different view of the city.
             </p>
+
         </div>
 
     </div>
+
 </section>
 
 <!-- PLANNING YOUR VISIT -->
 
 <section class="pg-mobile-info section">
+
     <div class="container">
 
         <p class="section-label">PLANNING YOUR VISIT</p>
+
         <h2>Making the most of Penang.</h2>
+
         <p>
             Penang is a destination that rewards
             allowing time to explore. These are
@@ -1407,8 +1878,10 @@
         </p>
 
         <div class="pg-mobile-info-item">
+
             <p class="section-label">WHERE TO STAY</p>
             <h3>George Town</h3>
+
             <p>
                 We stayed at the Blue Mansion and
                 loved having a characterful base
@@ -1416,11 +1889,14 @@
                 centrally makes it easy to explore
                 the streets on foot.
             </p>
+
         </div>
 
         <div class="pg-mobile-info-item">
+
             <p class="section-label">HOW TO EXPLORE</p>
             <h3>Take your time</h3>
+
             <p>
                 Walking was our favourite way to
                 discover George Town. Leave room
@@ -1428,11 +1904,14 @@
                 old buildings, temples and
                 unexpected discoveries.
             </p>
+
         </div>
 
         <div class="pg-mobile-info-item">
+
             <p class="section-label">A CHANGE OF SCENE</p>
             <h3>Penang Hill</h3>
+
             <p>
                 Set aside time to head up into
                 the hills. The views back over
@@ -1440,11 +1919,14 @@
                 keep an eye out for monkeys
                 along the walking routes.
             </p>
+
         </div>
 
         <div class="pg-mobile-info-item">
+
             <p class="section-label">FOOD &amp; DINING</p>
             <h3>Make time for dinner</h3>
+
             <p>
                 We had some of our favourite
                 experiences around the table.
@@ -1452,11 +1934,14 @@
                 Table are two evenings we
                 still remember.
             </p>
+
         </div>
 
         <div class="pg-mobile-info-item">
+
             <p class="section-label">HOW LONG TO STAY</p>
             <h3>Allow a few days</h3>
+
             <p>
                 Give yourself enough time to
                 explore George Town properly,
@@ -1464,11 +1949,14 @@
                 make a separate trip up
                 to Penang Hill.
             </p>
+
         </div>
 
         <div class="pg-mobile-info-item">
+
             <p class="section-label">WHO WILL LOVE IT</p>
             <h3>Culture, food and exploring</h3>
+
             <p>
                 Penang is a lovely choice for
                 travellers who enjoy historic
@@ -1476,14 +1964,17 @@
                 restaurants and discovering
                 a place at their own pace.
             </p>
+
         </div>
 
     </div>
+
 </section>
 
 <!-- RECOMMENDATIONS -->
 
 <section class="pg-mobile-recommendations section">
+
     <div class="container">
 
         <div class="section-heading">
@@ -1492,8 +1983,11 @@
         </div>
 
         <article class="pg-mobile-recommendation">
+
             <p class="story-number">01</p>
-            <h3>The Blue Mansion</h3>
+
+            <h3><a href="partners.html#partner-blue-mansion">The Blue Mansion</a></h3>
+
             <p>
                 Our hotel in George Town. Beautifully
                 appointed, full of character and
@@ -1501,11 +1995,15 @@
                 drinks at the bar after a day
                 exploring the city.
             </p>
+
         </article>
 
         <article class="pg-mobile-recommendation">
+
             <p class="story-number">02</p>
+
             <h3>Peninsula House</h3>
+
             <p>
                 Our favourite restaurant in Penang.
                 A relaxed but elegant atmosphere,
@@ -1513,33 +2011,45 @@
                 fresh vegetables and ingredients
                 for the kitchen.
             </p>
+
         </article>
 
         <article class="pg-mobile-recommendation">
+
             <p class="story-number">03</p>
+
             <h3>Community Table</h3>
+
             <p>
                 Dinner at the long counter watching
                 the chefs, followed by a visit to
                 the upstairs wine bar. A wonderful
                 way to spend an evening.
             </p>
+
         </article>
 
         <article class="pg-mobile-recommendation">
+
             <p class="story-number">04</p>
+
             <h3>Penang Hill</h3>
+
             <p>
                 Fantastic views back over George Town,
                 beautiful hill scenery and the added
                 excitement of seeing monkeys while
                 walking around.
             </p>
+
         </article>
 
         <article class="pg-mobile-recommendation">
+
             <p class="story-number">05</p>
+
             <h3>George Town</h3>
+
             <p>
                 The best way to experience the city
                 is simply to walk. Old shophouses,
@@ -1547,17 +2057,21 @@
                 details make wandering part of
                 the attraction.
             </p>
+
         </article>
 
     </div>
+
 </section>
 
 <!-- OUR EDIT -->
 
 <section class="pg-mobile-journal section">
+
     <div class="container">
 
         <p class="section-label">OUR EDIT</p>
+
         <h2>A city to explore slowly, and savour properly.</h2>
 
         <p>
@@ -1594,61 +2108,128 @@
         </p>
 
     </div>
+
 </section>
 
 <!-- MAP -->
 
 <section class="edition-map section">
+
     <div class="container">
+
         <div class="edition-map-inner">
+
             <p class="section-label">OUR MAP</p>
             <h2>Penang.</h2>
+
             <p>
                 The Blue Mansion, George Town, Penang Hill
                 and the restaurants, streets, temples
                 and places that made this such a
                 pleasure to explore.
             </p>
+
         </div>
+
     </div>
+
 </section>
 
 <!-- END -->
 
 <section class="edition-end">
-    <a href="/" class="text-link">← Back to Home</a>
+
+    <a href="index.html" class="text-link">← Back to Home</a>
     <a href="editions.html" class="text-link">View All Editions →</a>
+
 </section>
 
 </main>
 
-<!-- FOOTER -->
+<!-- FOOTER — MATCHES KOMODO / JAVA -->
 
 <footer class="site-footer">
-<div class="site-footer-inner">
 
-    <div>
-        <div class="footer-logo">THE EXPAT EDITS</div>
-        <p class="footer-description">
-            Travel, places &amp; observations from life abroad.
+    <div class="site-footer-inner">
+
+        <div>
+
+            <a href="index.html" class="footer-logo">THE EXPAT EDITS</a>
+
+            <p class="footer-description">
+                Travel, places &amp; observations from life abroad.
+            </p>
+
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer navigation">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="editions.html">Editions</a>
+            <a href="journal.html">Journal</a>
+            <a href="partners.html">Partners</a>
+        </nav>
+
+        <a href="https://www.instagram.com/theexpatedits/"
+           class="footer-social"
+           target="_blank"
+           rel="noopener">
+            Instagram
+        </a>
+
+        <p class="footer-copyright">
+            © The Expat Edits
         </p>
+
     </div>
 
-    <nav class="footer-nav">
-        <a href="editions.html">Editions</a>
-        <a href="index-new.html#journal">Journal</a>
-        <a href="index-new.html#map">Map</a>
-        <a href="index-new.html#about">About</a>
-    </nav>
-
-    <a href="https://www.instagram.com/theexpatedits/" class="footer-social" target="_blank" rel="noopener">
-        Instagram
-    </a>
-
-    <p class="footer-copyright">© The Expat Edits</p>
-
-</div>
 </footer>
+
+<!-- MOBILE NAVIGATION — JAVA SCRIPT -->
+
+<script>
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const menuToggle = document.querySelector(".menu-toggle");
+    const mobileNav = document.querySelector("#mobile-navigation");
+
+    if (!menuToggle || !mobileNav) return;
+
+    function closeMenu() {
+        mobileNav.classList.remove("is-open");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.setAttribute("aria-label", "Open navigation");
+    }
+
+    menuToggle.addEventListener("click", function () {
+
+        const isOpen = mobileNav.classList.toggle("is-open");
+
+        menuToggle.setAttribute("aria-expanded", String(isOpen));
+
+        menuToggle.setAttribute(
+            "aria-label",
+            isOpen ? "Close navigation" : "Open navigation"
+        );
+
+    });
+
+    mobileNav.querySelectorAll("a").forEach(function (link) {
+        link.addEventListener("click", closeMenu);
+    });
+
+    document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape") closeMenu();
+    });
+
+    window.addEventListener("resize", function () {
+        if (window.innerWidth > 768) closeMenu();
+    });
+
+});
+
+</script>
 
 </body>
 </html>

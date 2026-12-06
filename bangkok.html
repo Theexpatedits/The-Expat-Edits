@@ -1,28 +1,49 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Bangkok | The Expat Edits</title>
-<meta name="description" content="Discover Bangkok with The Expat Edits. Our first-hand family guide to the Chao Phraya River, temples, Pullman, Asiatique, rooftop bars and a memorable excursion to Hua Hin.">
+
+<title>Bangkok Travel Guide — Hotels, Temples & the Chao Phraya | The Expat Edits</title>
+
+<meta name="description" content="Explore Bangkok with The Expat Edits: our first-hand family guide to the Pullman, Chao Phraya River, temples, Asiatique, rooftop bars and Hua Hin.">
+
+<meta property="og:type" content="article">
+<meta property="og:title" content="Bangkok — The Expat Edits">
+<meta property="og:description" content="A first-hand family guide to Bangkok, from riverside journeys and temples to the Pullman, Asiatique and evenings above the city.">
+<meta property="og:image" content="bk-hero.jpeg">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Bangkok — The Expat Edits">
+<meta name="twitter:description" content="A city of contrasts, best explored by river.">
+<meta name="twitter:image" content="bk-hero.jpeg">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
 <link rel="stylesheet" href="style-new.css">
 <link rel="stylesheet" href="style-editions-new.css">
 
 <style>
+
 /* =========================================================
    BANGKOK — HOTEL-LED EDITORIAL EDITION
-   Built from the approved Komodo Edition architecture
+   Komodo-inspired desktop and mobile architecture
 ========================================================= */
 
 .bangkok-desktop{display:block}
 .bangkok-mobile{display:none}
 
-.bk-opening,.bk-editorial,.bk-info,.bk-recommendations,
-.bk-journal,.bk-map,.bk-end{box-sizing:border-box}
+.bk-opening,
+.bk-editorial,
+.bk-info,
+.bk-recommendations,
+.bk-journal,
+.bk-map,
+.bk-end{
+    box-sizing:border-box;
+}
 
 .bk-editorial img{
     display:block;
@@ -30,9 +51,9 @@
     height:auto;
 }
 
-.bk-editorial-section{padding:70px 0}
 .bk-text p{margin-top:0}
-.bk-text h2,.bk-text h3{margin-top:0}
+.bk-text h2,
+.bk-text h3{margin-top:0}
 
 .bk-rule{
     width:42px;
@@ -42,12 +63,20 @@
     opacity:.65;
 }
 
+.bk-opening-hero img{
+    display:block;
+    width:100%;
+    height:auto;
+}
+
 .bk-section-intro{
     max-width:720px;
     margin:0 0 55px;
 }
 
-/* DESKTOP */
+/* =========================================================
+   DESKTOP
+========================================================= */
 
 @media(min-width:769px){
 
@@ -76,12 +105,6 @@
     overflow:hidden;
     width:100%;
     background:#090909;
-}
-
-.bk-opening-hero img{
-    display:block;
-    width:100%;
-    height:auto;
 }
 
 .bk-opening-hero:after{
@@ -182,6 +205,7 @@
 }
 
 .bk-hotel-images img:last-child{margin-top:65px}
+
 .bk-hotel-copy{max-width:550px}
 .bk-hotel-copy h3{margin-top:0}
 .bk-hotel-copy p{margin-top:0}
@@ -451,12 +475,25 @@
 
 }
 
-/* MOBILE */
+/* =========================================================
+   MOBILE
+========================================================= */
 
 @media(max-width:768px){
 
 .bangkok-desktop{display:none}
 .bangkok-mobile{display:block}
+
+.bk-mobile-hotel,
+.bk-mobile-river,
+.bk-mobile-story,
+.bk-mobile-asiatique,
+.bk-mobile-huahin,
+.bk-mobile-info,
+.bk-mobile-recommendations,
+.bk-mobile-journal{
+    box-sizing:border-box;
+}
 
 .bk-mobile-hotel{padding:55px 0}
 .bk-mobile-hotel img,
@@ -489,29 +526,106 @@
 
 }
 
+/* =========================================================
+   MOBILE NAVIGATION
+========================================================= */
+
+.mobile-nav{
+    display:none;
+}
+
+@media(max-width:768px){
+
+.mobile-nav{
+    position:absolute;
+    top:100%;
+    left:0;
+    right:0;
+    z-index:1000;
+    display:none;
+    flex-direction:column;
+    gap:0;
+    padding:12px 25px 22px;
+    background:#111111 !important;
+    border-top:1px solid rgba(255,255,255,.12);
+}
+
+.mobile-nav.is-open{
+    display:flex !important;
+    background:#111111 !important;
+}
+
+.mobile-nav a{
+    display:block;
+    padding:13px 0;
+    color:#ffffff !important;
+    text-decoration:none;
+    border-bottom:1px solid rgba(255,255,255,.12);
+    font-size:.9rem;
+    letter-spacing:.04em;
+}
+
+.mobile-nav a:last-child{
+    border-bottom:none;
+}
+
+.site-header{
+    position:relative;
+}
+
+.menu-toggle{
+    cursor:pointer;
+}
+
+}
+
 </style>
 </head>
 
 <body class="edition-page">
 
-<!-- HEADER -->
+<!-- =====================================================
+     HEADER
+===================================================== -->
 
 <header class="site-header">
-<div class="site-header-inner">
-    <a href="/" class="site-logo">THE EXPAT EDITS</a>
-    <nav class="site-nav">
+    <div class="site-header-inner">
+
+        <a href="/" class="site-logo">THE EXPAT EDITS</a>
+
+        <nav class="site-nav" aria-label="Main navigation">
+            <a href="editions.html">Editions</a>
+            <a href="index-new.html#journal">Journal</a>
+            <a href="index-new.html#map">Map</a>
+            <a href="index-new.html#about">About</a>
+            <a href="partners.html">Partners</a>
+        </nav>
+
+        <button class="menu-toggle"
+                type="button"
+                aria-label="Open navigation"
+                aria-expanded="false"
+                aria-controls="mobile-navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+    </div>
+
+    <nav class="mobile-nav" id="mobile-navigation" aria-label="Mobile navigation">
         <a href="editions.html">Editions</a>
         <a href="index-new.html#journal">Journal</a>
         <a href="index-new.html#map">Map</a>
         <a href="index-new.html#about">About</a>
+        <a href="partners.html">Partners</a>
     </nav>
-    <button class="menu-toggle" type="button" aria-label="Open navigation">
-        <span></span><span></span><span></span>
-    </button>
-</div>
 </header>
 
-<!-- DESKTOP EDITION -->
+
+<!-- =====================================================
+     DESKTOP EDITION
+===================================================== -->
 
 <main class="bangkok-desktop">
 
@@ -520,17 +634,23 @@
 <section class="bk-opening">
 
     <div class="bk-opening-hero">
-        <img src="bk-hero.jpeg" alt="Bangkok and the Chao Phraya River" loading="eager">
+        <img src="bk-hero.jpeg"
+             alt="Bangkok and the Chao Phraya River"
+             loading="eager">
+
         <div class="edition-hero-overlay">
             <p class="eyebrow">OUR BANGKOK</p>
             <h1>Bangkok</h1>
-            <p class="edition-hero-subtitle">A city of contrasts, best explored by river.</p>
+            <p class="edition-hero-subtitle">
+                A city of contrasts, best explored by river.
+            </p>
         </div>
     </div>
 
     <div class="bk-opening-intro">
         <p class="section-label">OUR BANGKOK</p>
         <h2>A city that keeps surprising you.</h2>
+
         <div class="bk-opening-intro-copy">
             <p>
                 Bangkok is a city of contrasts. Ancient temples sit
@@ -538,24 +658,25 @@
                 to busy streets, and the river offers a completely
                 different perspective on the city.
             </p>
+
             <p>
                 We came as a family and found it a brilliant city
                 to explore. Some of our favourite days were spent
                 travelling by boat along the Chao Phraya, stopping
-                to visit temples and taking in the life that unfolds
-                along the riverbanks.
+                to visit temples and taking in life along the riverbanks.
             </p>
+
             <p>
                 We stayed at the Pullman, which worked particularly
                 well for us as a family. Between the rooftop bar,
                 river journeys, evening markets and a few memorable
-                surprises along the way, Bangkok gave us plenty
-                to remember.
+                surprises, Bangkok gave us plenty to remember.
             </p>
         </div>
     </div>
 
 </section>
+
 
 <div class="bk-editorial">
 
@@ -575,8 +696,13 @@
     <div class="bk-hotel-layout">
 
         <div class="bk-hotel-images">
-            <img src="bk18.jpeg" alt="Bangkok skyline at dusk" loading="lazy">
-            <img src="bk17.jpeg" alt="Bangkok and the river" loading="lazy">
+            <img src="bk18.jpeg"
+                 alt="Bangkok skyline at dusk"
+                 loading="lazy">
+
+            <img src="bk17.jpeg"
+                 alt="Bangkok and the river"
+                 loading="lazy">
         </div>
 
         <div class="bk-hotel-copy">
@@ -588,29 +714,27 @@
                 We stayed at the Pullman and were very happy with
                 our choice. Its location made it a convenient base
                 for getting out and exploring Bangkok, without
-                feeling that we were spending the whole trip
-                travelling between places.
+                spending the whole trip travelling between places.
             </p>
 
             <p>
                 The family room worked particularly well for us.
-                Having enough space for everyone makes a real
-                difference on a city break, especially when
-                you are travelling with children.
+                Having enough space makes a real difference on
+                a city break, especially when travelling with children.
             </p>
 
             <p>
                 The rooftop bar was another highlight. It was a
-                lovely place to come back to after a day out,
-                take in the city skyline and enjoy a drink while
-                Bangkok carried on below us.
+                lovely place to return to after a day out, take in
+                the skyline and enjoy a drink while Bangkok carried
+                on below us.
             </p>
 
             <div class="bk-hotel-note">
                 <p>
-                    Our verdict: a practical and comfortable
-                    family choice, well located for exploring
-                    Bangkok and with a rooftop bar that we enjoyed.
+                    Our verdict: a practical and comfortable family
+                    choice, well located for exploring Bangkok and
+                    with a rooftop bar we enjoyed.
                 </p>
             </div>
         </div>
@@ -618,6 +742,7 @@
     </div>
 
 </section>
+
 
 <!-- THE CITY SETTING -->
 
@@ -627,6 +752,7 @@
         <p class="section-label">THE CITY</p>
         <h3>A skyline that never stands still.</h3>
         <div class="bk-rule"></div>
+
         <p>
             One of the things we enjoyed about Bangkok was the
             contrast between its different neighbourhoods.
@@ -634,16 +760,25 @@
             are looking down from above or making your way
             through the streets.
         </p>
+
         <p>
             It is a city that rewards getting out and exploring
             rather than staying in one place.
         </p>
     </div>
 
-    <img class="bk-setting-img1" src="bk19.jpeg" alt="Bangkok city scene" loading="lazy">
-    <img class="bk-setting-img2" src="bk20.jpeg" alt="Bangkok after dark" loading="lazy">
+    <img class="bk-setting-img1"
+         src="bk19.jpeg"
+         alt="Bangkok city scene"
+         loading="lazy">
+
+    <img class="bk-setting-img2"
+         src="bk20.jpeg"
+         alt="Bangkok after dark"
+         loading="lazy">
 
 </section>
+
 
 <!-- THE RIVER -->
 
@@ -654,8 +789,8 @@
         <h2>Bangkok is best seen from the water.</h2>
         <p>
             Travelling along the river became one of our favourite
-            parts of the trip. It is an easy and enjoyable way to
-            reach many of the city's most famous sights.
+            parts of the trip. It is an enjoyable way to reach many
+            of the city's most famous sights.
         </p>
     </div>
 
@@ -675,8 +810,8 @@
 
             <p>
                 It also gives you a welcome break from the traffic.
-                From the water, Bangkok feels more open and
-                relaxed, even when the streets are busy.
+                From the water, Bangkok feels more open and relaxed,
+                even when the streets are busy.
             </p>
 
             <p>
@@ -687,13 +822,19 @@
         </div>
 
         <div class="bk-river-images">
-            <img src="bk5.jpeg" alt="A riverside temple in Bangkok" loading="lazy">
-            <img src="bk6.jpeg" alt="Temple architecture beside the river" loading="lazy">
+            <img src="bk5.jpeg"
+                 alt="A riverside temple in Bangkok"
+                 loading="lazy">
+
+            <img src="bk6.jpeg"
+                 alt="Temple architecture beside the river"
+                 loading="lazy">
         </div>
 
     </div>
 
 </section>
+
 
 <!-- TEMPLES AND THE CITY -->
 
@@ -706,95 +847,146 @@
 
     <div class="bk-destination-grid">
 
-        <!-- TEMPLES -->
-
         <div class="bk-text bk-d1-text">
             <p class="section-label">THE TEMPLES</p>
             <h3>A city rich in history.</h3>
             <div class="bk-rule"></div>
+
             <p>
                 Bangkok's temples are among its most memorable
                 sights. Their intricate details, golden decoration
                 and quiet courtyards offer a striking contrast
                 to the pace of the surrounding city.
             </p>
+
             <p>
                 We loved taking the time to explore them,
-                rather than rushing from one attraction
-                to the next.
+                rather than rushing from one attraction to the next.
             </p>
         </div>
 
-        <img class="bk-d1-img1" src="bk7.jpeg" alt="Ornate Bangkok temple architecture" loading="lazy">
-        <img class="bk-d1-img2" src="bk8.jpeg" alt="Temple details in Bangkok" loading="lazy">
+        <img class="bk-d1-img1"
+             src="bk7.jpeg"
+             alt="Ornate Bangkok temple architecture"
+             loading="lazy">
 
-        <!-- TEMPLE DETAILS -->
+        <img class="bk-d1-img2"
+             src="bk8.jpeg"
+             alt="Temple details in Bangkok"
+             loading="lazy">
 
-        <img class="bk-d2-img1" src="bk9.jpeg" alt="Buddha statue and temple architecture" loading="lazy">
+
+        <img class="bk-d2-img1"
+             src="bk9.jpeg"
+             alt="Buddha statue and temple architecture"
+             loading="lazy">
 
         <div class="bk-text bk-d2-text">
             <p class="section-label">THE DETAILS</p>
             <h3>Look a little closer.</h3>
             <div class="bk-rule"></div>
+
             <p>
                 Some of the most interesting moments came from
                 the details: the decoration, the statues and
-                the architecture that make each temple feel
-                different.
+                the architecture that make each temple feel different.
             </p>
+
             <p>
-                There is plenty to take in, and the quieter
-                corners can be just as rewarding as the
-                best-known viewpoints.
+                There is plenty to take in, and the quieter corners
+                can be just as rewarding as the best-known viewpoints.
             </p>
         </div>
 
-        <img class="bk-d2-img2" src="bk10.jpeg" alt="Buddha and ornate temple details" loading="lazy">
+        <img class="bk-d2-img2"
+             src="bk10.jpeg"
+             alt="Buddha and ornate temple details"
+             loading="lazy">
 
-        <!-- CITY LIFE -->
 
         <div class="bk-text bk-d3-text">
             <p class="section-label">THE CONTRAST</p>
             <h3>Old Bangkok and the modern city.</h3>
             <div class="bk-rule"></div>
+
             <p>
                 What makes Bangkok so interesting is the way
-                its different worlds sit side by side.
-                Traditional buildings and temples are never
-                far from the traffic, towers and energy
-                of the modern city.
+                its different worlds sit side by side. Traditional
+                buildings and temples are never far from the traffic,
+                towers and energy of the modern city.
             </p>
         </div>
 
-        <img class="bk-d3-img1" src="bk11.jpeg" alt="Bangkok temple and city architecture" loading="lazy">
-        <img class="bk-d3-img2" src="bk12.jpeg" alt="A closer look at Bangkok temple architecture" loading="lazy">
-        <img class="bk-d3-img3" src="bk13.jpeg" alt="Bangkok city and cultural detail" loading="lazy">
+        <img class="bk-d3-img1"
+             src="bk11.jpeg"
+             alt="Bangkok temple and city architecture"
+             loading="lazy">
 
-        <!-- EXPLORING -->
+        <img class="bk-d3-img2"
+             src="bk12.jpeg"
+             alt="A closer look at Bangkok temple architecture"
+             loading="lazy">
 
-        <img class="bk-d4-img1" src="bk14.jpeg" alt="Exploring Bangkok" loading="lazy">
+        <img class="bk-d3-img3"
+             src="bk13.jpeg"
+             alt="Bangkok city and cultural detail"
+             loading="lazy">
+
+
+        <img class="bk-d4-img1"
+             src="bk14.jpeg"
+             alt="Exploring Bangkok"
+             loading="lazy">
 
         <div class="bk-text bk-d4-text">
             <p class="section-label">OUT AND ABOUT</p>
             <h3>Take the city as it comes.</h3>
             <div class="bk-rule"></div>
+
             <p>
-                Bangkok is a place to wander, stop when
-                something catches your eye and enjoy
-                the unexpected.
+                Bangkok is a place to wander, stop when something
+                catches your eye and enjoy the unexpected.
             </p>
+
             <p>
-                We found that some of the best moments
-                came when we were not following a
-                particularly strict plan.
+                We found that some of the best moments came
+                when we were not following a particularly strict plan.
             </p>
         </div>
 
-        <img class="bk-d4-img2" src="bk15.jpeg" alt="Bangkok street and city life" loading="lazy">
+        <img class="bk-d4-img2"
+             src="bk15.jpeg"
+             alt="Bangkok street and city life"
+             loading="lazy">
+
+        <img class="bk-d4-img3"
+             src="bk4.jpeg"
+             alt="Bangkok travel photograph"
+             loading="lazy">
+
+
+        <div class="bk-text bk-d5-text">
+            <p class="section-label">ANOTHER PERSPECTIVE</p>
+            <h3>More to discover.</h3>
+            <div class="bk-rule"></div>
+
+            <p>
+                Bangkok is a city that keeps offering different
+                perspectives. It is worth leaving time to explore
+                beyond the main sights and enjoy the atmosphere
+                along the way.
+            </p>
+        </div>
+
+        <img class="bk-d5-img1"
+             src="bk16.jpeg"
+             alt="Bangkok travel photograph"
+             loading="lazy">
 
     </div>
 
 </section>
+
 
 <!-- ASIATIQUE -->
 
@@ -836,13 +1028,19 @@
         </div>
 
         <div class="bk-asiatique-images">
-            <img src="bk2.jpeg" alt="Bangkok at sunset" loading="lazy">
-            <img src="bk3.jpeg" alt="An evening scene from our Bangkok trip" loading="lazy">
+            <img src="bk2.jpeg"
+                 alt="Bangkok at sunset"
+                 loading="lazy">
+
+            <img src="bk3.jpeg"
+                 alt="An evening scene from our Bangkok trip"
+                 loading="lazy">
         </div>
 
     </div>
 
 </section>
+
 
 <!-- HUA HIN EXCURSION -->
 
@@ -852,9 +1050,9 @@
         <p class="section-label">BEYOND BANGKOK</p>
         <h2>A family experience in Hua Hin.</h2>
         <p>
-            Not part of the city itself, but one of the
-            experiences from our wider Thailand trip
-            that deserves a place in the story.
+            Not part of the city itself, but one of the experiences
+            from our wider Thailand trip that deserves a place
+            in the story.
         </p>
     </div>
 
@@ -866,34 +1064,34 @@
             <div class="bk-rule"></div>
 
             <p>
-                Our elephant encounter took place at a
-                sanctuary in Hua Hin, rather than in
-                Bangkok itself.
+                Our elephant encounter took place at a sanctuary
+                in Hua Hin, rather than in Bangkok itself.
             </p>
 
             <p>
-                It was a lovely family experience and
-                something different from the temples,
-                river journeys and city exploring that
-                made up the Bangkok part of our trip.
+                It was a lovely family experience and something
+                different from the temples, river journeys and
+                city exploring that made up the Bangkok part
+                of our trip.
             </p>
 
             <p>
-                We wanted to include it here as part
-                of the wider family travel story, while
-                keeping clear that Hua Hin was a
-                separate excursion beyond the city.
+                We wanted to include it here as part of the wider
+                family travel story, while keeping clear that
+                Hua Hin was a separate excursion beyond the city.
             </p>
         </div>
 
         <div class="bk-huahin-images">
-            <img src="bk1.jpeg" alt="Elephant encounter at a sanctuary in Hua Hin" loading="lazy">
-            <img src="bk3.jpeg" alt="Elephants at the Hua Hin sanctuary" loading="lazy">
+            <img src="bk1.jpeg"
+                 alt="Elephant encounter at a sanctuary in Hua Hin"
+                 loading="lazy">
         </div>
 
     </div>
 
 </section>
+
 
 <!-- PLANNING YOUR VISIT -->
 
@@ -903,9 +1101,9 @@
         <p class="section-label">PLANNING YOUR VISIT</p>
         <h2>How to make the most of Bangkok.</h2>
         <p>
-            Bangkok can feel busy at first, but a little
-            planning makes it a very rewarding city to
-            explore. These are a few thoughts from our trip.
+            Bangkok can feel busy at first, but a little planning
+            makes it a rewarding city to explore. These are a few
+            thoughts from our trip.
         </p>
     </div>
 
@@ -915,10 +1113,9 @@
             <p class="section-label">BEST TIME TO VISIT</p>
             <h3>November – February</h3>
             <p>
-                The cooler, drier months are generally
-                the most comfortable time to explore
-                Bangkok. Temperatures remain warm,
-                but the humidity is usually more manageable.
+                The cooler, drier months are generally the most
+                comfortable time to explore Bangkok. Temperatures
+                remain warm, but the humidity is usually more manageable.
             </p>
         </div>
 
@@ -926,10 +1123,9 @@
             <p class="section-label">WEATHER</p>
             <h3>Hot and humid</h3>
             <p>
-                Bangkok is hot for much of the year.
-                Plan outdoor sightseeing for earlier
-                in the day where possible, take breaks
-                and keep water with you.
+                Bangkok is hot for much of the year. Plan outdoor
+                sightseeing for earlier in the day where possible,
+                take breaks and keep water with you.
             </p>
         </div>
 
@@ -937,11 +1133,9 @@
             <p class="section-label">HOW LONG TO STAY</p>
             <h3>Three to five days</h3>
             <p>
-                We would allow at least three days
-                to explore the temples, river and
-                different neighbourhoods, with
-                longer if you want to take things
-                at a more relaxed pace.
+                We would allow at least three days to explore
+                the temples, river and different neighbourhoods,
+                with longer if you prefer a more relaxed pace.
             </p>
         </div>
 
@@ -949,10 +1143,9 @@
             <p class="section-label">GETTING AROUND</p>
             <h3>Use the river</h3>
             <p>
-                The Chao Phraya boats are a great
-                way to reach riverside sights and
-                enjoy another perspective on the city.
-                Combine them with other transport
+                The Chao Phraya boats are a great way to reach
+                riverside sights and enjoy another perspective
+                on the city. Combine them with other transport
                 depending on where you are going.
             </p>
         </div>
@@ -961,10 +1154,9 @@
             <p class="section-label">WHAT NOT TO MISS</p>
             <h3>Temples and street food</h3>
             <p>
-                Make time for the temples, explore
-                the river and try the local food.
-                Bangkok's street food and markets
-                are a big part of its character.
+                Make time for the temples, explore the river
+                and try the local food. Bangkok's street food
+                and markets are a big part of its character.
             </p>
         </div>
 
@@ -972,17 +1164,16 @@
             <p class="section-label">WHO WILL LOVE IT</p>
             <h3>Curious families and city explorers</h3>
             <p>
-                Bangkok is a great city break for
-                families who enjoy culture, food,
-                exploring and a little adventure.
-                There is plenty to keep everyone
-                interested.
+                Bangkok is a great city break for families
+                who enjoy culture, food, exploring and a little
+                adventure. There is plenty to keep everyone interested.
             </p>
         </div>
 
     </div>
 
 </section>
+
 
 <!-- OUR RECOMMENDATIONS -->
 
@@ -1010,8 +1201,8 @@
             <h3>The Chao Phraya River</h3>
             <p>
                 One of our favourite ways to explore Bangkok.
-                Take a boat along the river and enjoy the
-                temples and everyday life along its banks.
+                Take a boat along the river and enjoy the temples
+                and everyday life along its banks.
             </p>
         </article>
 
@@ -1020,8 +1211,8 @@
             <h3>Bangkok's temples</h3>
             <p>
                 Allow time to explore the city's extraordinary
-                temples and the details within their
-                courtyards and buildings.
+                temples and the details within their courtyards
+                and buildings.
             </p>
         </article>
 
@@ -1029,9 +1220,8 @@
             <span class="bk-rec-number">04</span>
             <h3>Asiatique</h3>
             <p>
-                We loved an evening stroll around this
-                riverside destination. A relaxed way
-                to enjoy Bangkok after dark.
+                We loved an evening stroll around this riverside
+                destination. A relaxed way to enjoy Bangkok after dark.
             </p>
         </article>
 
@@ -1039,9 +1229,8 @@
             <span class="bk-rec-number">05</span>
             <h3>Lebua State Tower</h3>
             <p>
-                A famous rooftop experience and a
-                memorable way to see the Bangkok
-                skyline from above.
+                A famous rooftop experience and a memorable
+                way to see the Bangkok skyline from above.
             </p>
         </article>
 
@@ -1049,10 +1238,9 @@
             <span class="bk-rec-number">06</span>
             <h3>The floating markets</h3>
             <p>
-                Worth considering as an excursion
-                beyond the main city sights for
-                another perspective on local life
-                and the waterways.
+                Worth considering as an excursion beyond the
+                main city sights for another perspective on
+                local life and the waterways.
             </p>
         </article>
 
@@ -1060,15 +1248,16 @@
             <span class="bk-rec-number">07</span>
             <h3>Hua Hin elephant sanctuary</h3>
             <p>
-                A memorable family experience from
-                our time in Thailand. The sanctuary
-                is in Hua Hin, outside Bangkok.
+                A memorable family experience from our time
+                in Thailand. The sanctuary is in Hua Hin,
+                outside Bangkok.
             </p>
         </article>
 
     </div>
 
 </section>
+
 
 <!-- OUR EDIT -->
 
@@ -1081,39 +1270,37 @@
 
     <div class="bk-journal-copy">
         <p>
-            Bangkok was a brilliant family city break.
-            We enjoyed the contrast between the temples
-            and the modern city, and found that travelling
-            along the river was one of the best ways
-            to experience it.
+            Bangkok was a brilliant family city break. We enjoyed
+            the contrast between the temples and the modern city,
+            and found that travelling along the river was one
+            of the best ways to experience it.
         </p>
 
         <p>
-            Pullman worked well for us as a base, the
-            family room made the stay comfortable and
-            the rooftop bar gave us somewhere to relax
-            at the end of the day. We loved the evenings
-            around Asiatique and the chance to see
-            Bangkok from above at Lebua.
+            Pullman worked well for us as a base, the family room
+            made the stay comfortable and the rooftop bar gave
+            us somewhere to relax at the end of the day. We loved
+            the evenings around Asiatique and seeing Bangkok
+            from above at Lebua.
         </p>
 
         <p>
-            One of our favourite memories was an
-            unplanned moment when the boys ended up
-            playing pool with some local people.
-            It was a small thing, but exactly the sort
-            of unexpected experience that makes
-            travelling as a family so enjoyable.
+            One of our favourite memories was an unplanned moment
+            when the boys ended up playing pool with some local
+            people. It was a small thing, but exactly the sort
+            of unexpected experience that makes travelling
+            as a family so enjoyable.
         </p>
 
         <p>
-            Our advice is to give Bangkok a few days,
-            make the river part of your plans and
-            leave room for the unexpected.
+            Our advice is to give Bangkok a few days, make
+            the river part of your plans and leave room
+            for the unexpected.
         </p>
     </div>
 
 </section>
+
 
 <!-- MAP -->
 
@@ -1122,14 +1309,14 @@
         <p class="section-label">OUR MAP</p>
         <h2>Bangkok, Thailand.</h2>
         <p>
-            The hotel, river, temples, markets and
-            experiences that made this such an
-            enjoyable family city break. Hua Hin,
-            where we visited the elephant sanctuary,
+            The hotel, river, temples, markets and experiences
+            that made this such an enjoyable family city break.
+            Hua Hin, where we visited the elephant sanctuary,
             is a separate destination beyond Bangkok.
         </p>
     </div>
 </section>
+
 
 <!-- END -->
 
@@ -1141,27 +1328,38 @@
 </div>
 </main>
 
-<!-- MOBILE EDITION -->
+
+<!-- =====================================================
+     MOBILE EDITION
+===================================================== -->
 
 <main class="bangkok-mobile">
 
 <!-- HERO -->
 
-<section class="edition-hero" style="background-image:url('bk-hero.jpeg');">
+<section class="edition-hero"
+         style="background-image:url('bk-hero.jpeg');">
+
     <div class="edition-hero-overlay">
         <p class="eyebrow">OUR BANGKOK</p>
         <h1>Bangkok</h1>
-        <p class="edition-hero-subtitle">A city of contrasts, best explored by river.</p>
+        <p class="edition-hero-subtitle">
+            A city of contrasts, best explored by river.
+        </p>
     </div>
+
 </section>
+
 
 <!-- INTRO -->
 
 <section class="edition-intro section">
     <div class="container">
+
         <div class="edition-intro-inner">
             <p class="section-label">OUR BANGKOK</p>
             <h2>A city that keeps surprising you.</h2>
+
             <div class="edition-intro-text">
                 <p>
                     Bangkok is a city of contrasts. Ancient temples
@@ -1169,26 +1367,28 @@
                     give way to busy streets, and the river offers
                     a completely different perspective on the city.
                 </p>
+
                 <p>
                     We came as a family and found it a brilliant
                     city to explore. Some of our favourite days
                     were spent travelling by boat along the
                     Chao Phraya, stopping to visit temples and
-                    taking in the life that unfolds along
-                    the riverbanks.
+                    taking in life along the riverbanks.
                 </p>
+
                 <p>
                     We stayed at the Pullman, which worked
                     particularly well for us as a family.
                     Between the rooftop bar, river journeys,
-                    evening markets and a few memorable
-                    surprises along the way, Bangkok gave
-                    us plenty to remember.
+                    evening markets and a few memorable surprises,
+                    Bangkok gave us plenty to remember.
                 </p>
             </div>
         </div>
+
     </div>
 </section>
+
 
 <!-- PULLMAN HOTEL -->
 
@@ -1202,8 +1402,13 @@
             with a family room that worked very well for us.
         </p>
 
-        <img src="bk18.jpeg" alt="Bangkok skyline at dusk" loading="lazy">
-        <img src="bk17.jpeg" alt="Bangkok and the river" loading="lazy">
+        <img src="bk18.jpeg"
+             alt="Bangkok skyline at dusk"
+             loading="lazy">
+
+        <img src="bk17.jpeg"
+             alt="Bangkok and the river"
+             loading="lazy">
 
         <div class="bk-mobile-hotel-copy">
             <p class="section-label">OUR EXPERIENCE</p>
@@ -1213,47 +1418,53 @@
                 We stayed at the Pullman and were very happy
                 with our choice. Its location made it a
                 convenient base for getting out and exploring
-                Bangkok, without feeling that we were spending
-                the whole trip travelling between places.
+                Bangkok, without spending the whole trip
+                travelling between places.
             </p>
 
             <p>
-                The family room worked particularly well
-                for us. Having enough space for everyone
-                makes a real difference on a city break,
-                especially when you are travelling with children.
+                The family room worked particularly well for us.
+                Having enough space makes a real difference
+                on a city break, especially when travelling
+                with children.
             </p>
 
             <p>
-                The rooftop bar was another highlight.
-                It was a lovely place to come back to after
-                a day out, take in the city skyline and
-                enjoy a drink while Bangkok carried on below us.
+                The rooftop bar was another highlight. It was
+                a lovely place to return to after a day out,
+                take in the skyline and enjoy a drink while
+                Bangkok carried on below us.
             </p>
 
             <p>
-                Our verdict: a practical and comfortable
-                family choice, well located for exploring
-                Bangkok and with a rooftop bar that we enjoyed.
+                Our verdict: a practical and comfortable family
+                choice, well located for exploring Bangkok
+                and with a rooftop bar we enjoyed.
             </p>
         </div>
 
-        <img src="bk19.jpeg" alt="Bangkok city scene" loading="lazy">
-        <img src="bk20.jpeg" alt="Bangkok after dark" loading="lazy">
+        <img src="bk19.jpeg"
+             alt="Bangkok city scene"
+             loading="lazy">
+
+        <img src="bk20.jpeg"
+             alt="Bangkok after dark"
+             loading="lazy">
 
         <p class="section-label">THE CITY</p>
         <h3>A skyline that never stands still.</h3>
+
         <p>
-            One of the things we enjoyed about Bangkok
-            was the contrast between its different
-            neighbourhoods. There is always something
-            happening, whether you are looking down
-            from above or making your way through
-            the streets.
+            One of the things we enjoyed about Bangkok was
+            the contrast between its different neighbourhoods.
+            There is always something happening, whether
+            you are looking down from above or making your
+            way through the streets.
         </p>
 
     </div>
 </section>
+
 
 <!-- THE RIVER -->
 
@@ -1262,42 +1473,46 @@
 
         <p class="section-label">THE CHAO PHRAYA</p>
         <h2>Bangkok is best seen from the water.</h2>
+
         <p>
-            Travelling along the river became one of
-            our favourite parts of the trip. It is an
-            easy and enjoyable way to reach many of
-            the city's most famous sights.
+            Travelling along the river became one of our
+            favourite parts of the trip. It is an enjoyable
+            way to reach many of the city's most famous sights.
         </p>
 
-        <img src="bk5.jpeg" alt="A riverside temple in Bangkok" loading="lazy">
+        <img src="bk5.jpeg"
+             alt="A riverside temple in Bangkok"
+             loading="lazy">
 
         <p class="section-label">LIFE ON THE RIVER</p>
         <h3>A different view of the city.</h3>
+
         <p>
             We loved using the river boats to get around.
-            The journey itself becomes part of the
-            experience, passing temples, riverside
-            buildings, local boats and the everyday
-            activity along the banks.
-        </p>
-        <p>
-            It also gives you a welcome break from
-            the traffic. From the water, Bangkok feels
-            more open and relaxed, even when the
-            streets are busy.
+            The journey itself becomes part of the experience,
+            passing temples, riverside buildings, local boats
+            and the everyday activity along the banks.
         </p>
 
-        <img src="bk6.jpeg" alt="Temple architecture beside the river" loading="lazy">
+        <p>
+            It also gives you a welcome break from the traffic.
+            From the water, Bangkok feels more open and relaxed,
+            even when the streets are busy.
+        </p>
+
+        <img src="bk6.jpeg"
+             alt="Temple architecture beside the river"
+             loading="lazy">
 
         <p>
-            We would definitely recommend making
-            the river part of your plans rather than
-            treating it simply as a way to get from
-            one attraction to another.
+            We would definitely recommend making the river
+            part of your plans rather than treating it simply
+            as a way to get from one attraction to another.
         </p>
 
     </div>
 </section>
+
 
 <!-- TEMPLES AND THE CITY -->
 
@@ -1312,74 +1527,107 @@
         <div class="bk-mobile-story-copy">
             <p class="section-label">THE TEMPLES</p>
             <h3>A city rich in history.</h3>
+
             <p>
-                Bangkok's temples are among its most
-                memorable sights. Their intricate details,
-                golden decoration and quiet courtyards
-                offer a striking contrast to the pace
-                of the surrounding city.
+                Bangkok's temples are among its most memorable
+                sights. Their intricate details, golden decoration
+                and quiet courtyards offer a striking contrast
+                to the pace of the surrounding city.
             </p>
+
             <p>
                 We loved taking the time to explore them,
-                rather than rushing from one attraction
-                to the next.
+                rather than rushing from one attraction to the next.
             </p>
         </div>
 
-        <img src="bk7.jpeg" alt="Ornate Bangkok temple architecture" loading="lazy">
-        <img src="bk8.jpeg" alt="Temple details in Bangkok" loading="lazy">
+        <img src="bk7.jpeg"
+             alt="Ornate Bangkok temple architecture"
+             loading="lazy">
+
+        <img src="bk8.jpeg"
+             alt="Temple details in Bangkok"
+             loading="lazy">
+
 
         <div class="bk-mobile-story-copy">
             <p class="section-label">THE DETAILS</p>
             <h3>Look a little closer.</h3>
+
             <p>
-                Some of the most interesting moments
-                came from the details: the decoration,
-                the statues and the architecture that
-                make each temple feel different.
-                There is plenty to take in, and the
-                quieter corners can be just as
-                rewarding as the best-known viewpoints.
+                Some of the most interesting moments came from
+                the details: the decoration, the statues and
+                the architecture that make each temple feel different.
+                There is plenty to take in, and the quieter corners
+                can be just as rewarding as the best-known viewpoints.
             </p>
         </div>
 
-        <img src="bk9.jpeg" alt="Buddha statue and temple architecture" loading="lazy">
-        <img src="bk10.jpeg" alt="Buddha and ornate temple details" loading="lazy">
+        <img src="bk9.jpeg"
+             alt="Buddha statue and temple architecture"
+             loading="lazy">
+
+        <img src="bk10.jpeg"
+             alt="Buddha and ornate temple details"
+             loading="lazy">
+
 
         <div class="bk-mobile-story-copy">
             <p class="section-label">THE CONTRAST</p>
             <h3>Old Bangkok and the modern city.</h3>
+
             <p>
-                What makes Bangkok so interesting is
-                the way its different worlds sit side
-                by side. Traditional buildings and
-                temples are never far from the traffic,
+                What makes Bangkok so interesting is the way
+                its different worlds sit side by side. Traditional
+                buildings and temples are never far from the traffic,
                 towers and energy of the modern city.
             </p>
         </div>
 
-        <img src="bk11.jpeg" alt="Bangkok temple and city architecture" loading="lazy">
-        <img src="bk12.jpeg" alt="A closer look at Bangkok temple architecture" loading="lazy">
-        <img src="bk13.jpeg" alt="Bangkok city and cultural detail" loading="lazy">
+        <img src="bk11.jpeg"
+             alt="Bangkok temple and city architecture"
+             loading="lazy">
+
+        <img src="bk12.jpeg"
+             alt="A closer look at Bangkok temple architecture"
+             loading="lazy">
+
+        <img src="bk13.jpeg"
+             alt="Bangkok city and cultural detail"
+             loading="lazy">
+
 
         <div class="bk-mobile-story-copy">
             <p class="section-label">OUT AND ABOUT</p>
             <h3>Take the city as it comes.</h3>
+
             <p>
-                Bangkok is a place to wander, stop
-                when something catches your eye
-                and enjoy the unexpected. We found
-                that some of the best moments came
-                when we were not following a
-                particularly strict plan.
+                Bangkok is a place to wander, stop when something
+                catches your eye and enjoy the unexpected.
+                We found that some of the best moments came
+                when we were not following a particularly strict plan.
             </p>
         </div>
 
-        <img src="bk14.jpeg" alt="Exploring Bangkok" loading="lazy">
-        <img src="bk15.jpeg" alt="Bangkok street and city life" loading="lazy">
+        <img src="bk14.jpeg"
+             alt="Exploring Bangkok"
+             loading="lazy">
+
+        <img src="bk15.jpeg"
+             alt="Bangkok street and city life"
+             loading="lazy">
+
+        <img src="bk4.jpeg"
+             alt="Bangkok travel photograph"
+             loading="lazy">
+
+        <img src="bk16.jpeg"
+             alt="Bangkok travel photograph"
+             loading="lazy">
 
     </div>
 </section>
+
 
 <!-- ASIATIQUE -->
 
@@ -1389,36 +1637,41 @@
         <p class="section-label">AFTER DARK</p>
         <h2>An evening at Asiatique.</h2>
 
-        <img src="bk2.jpeg" alt="Bangkok at sunset" loading="lazy">
-        <img src="bk3.jpeg" alt="An evening scene from our Bangkok trip" loading="lazy">
+        <img src="bk2.jpeg"
+             alt="Bangkok at sunset"
+             loading="lazy">
+
+        <img src="bk3.jpeg"
+             alt="An evening scene from our Bangkok trip"
+             loading="lazy">
 
         <p class="section-label">RIVERSIDE EVENINGS</p>
         <h3>A lovely way to spend an evening.</h3>
 
         <p>
-            We particularly enjoyed strolling around
-            Asiatique at night. Set beside the river,
-            it has a lively atmosphere, with plenty
-            to look at and somewhere to stop for
-            something to eat or drink.
+            We particularly enjoyed strolling around Asiatique
+            at night. Set beside the river, it has a lively
+            atmosphere, with plenty to look at and somewhere
+            to stop for something to eat or drink.
         </p>
 
         <p>
-            It was one of those easy family evenings
-            where there was no real need for a plan.
-            We could simply wander, enjoy the lights
-            and take in a different side of Bangkok.
+            It was one of those easy family evenings where
+            there was no real need for a plan. We could simply
+            wander, enjoy the lights and take in a different
+            side of Bangkok.
         </p>
 
         <p>
-            We also made time for the city's rooftop
-            bars, including the famous Lebua State
-            Tower. Seeing Bangkok from above is
-            another experience worth making time for.
+            We also made time for the city's rooftop bars,
+            including the famous Lebua State Tower. Seeing
+            Bangkok from above is another experience worth
+            making time for.
         </p>
 
     </div>
 </section>
+
 
 <!-- HUA HIN ELEPHANT SANCTUARY -->
 
@@ -1427,40 +1680,41 @@
 
         <p class="section-label">BEYOND BANGKOK</p>
         <h2>A family experience in Hua Hin.</h2>
+
         <p>
-            Not part of the city itself, but one of
-            the experiences from our wider Thailand
-            trip that deserves a place in the story.
+            Not part of the city itself, but one of the
+            experiences from our wider Thailand trip
+            that deserves a place in the story.
         </p>
 
-        <img src="bk1.jpeg" alt="Elephant encounter at a sanctuary in Hua Hin" loading="lazy">
-        <img src="bk3.jpeg" alt="Elephants at the Hua Hin sanctuary" loading="lazy">
+        <img src="bk1.jpeg"
+             alt="Elephant encounter at a sanctuary in Hua Hin"
+             loading="lazy">
 
         <p class="section-label">THE ELEPHANT SANCTUARY</p>
         <h3>A memorable day with elephants.</h3>
 
         <p>
-            Our elephant encounter took place at
-            a sanctuary in Hua Hin, rather than
-            in Bangkok itself.
+            Our elephant encounter took place at a sanctuary
+            in Hua Hin, rather than in Bangkok itself.
         </p>
 
         <p>
-            It was a lovely family experience and
-            something different from the temples,
-            river journeys and city exploring that
-            made up the Bangkok part of our trip.
+            It was a lovely family experience and something
+            different from the temples, river journeys and
+            city exploring that made up the Bangkok part
+            of our trip.
         </p>
 
         <p>
-            We wanted to include it here as part
-            of the wider family travel story, while
-            keeping clear that Hua Hin was a
-            separate excursion beyond the city.
+            We wanted to include it here as part of the wider
+            family travel story, while keeping clear that
+            Hua Hin was a separate excursion beyond the city.
         </p>
 
     </div>
 </section>
+
 
 <!-- PLANNING YOUR VISIT -->
 
@@ -1469,21 +1723,20 @@
 
         <p class="section-label">PLANNING YOUR VISIT</p>
         <h2>How to make the most of Bangkok.</h2>
+
         <p>
-            Bangkok can feel busy at first, but a little
-            planning makes it a very rewarding city
-            to explore. These are a few thoughts
-            from our trip.
+            Bangkok can feel busy at first, but a little planning
+            makes it a rewarding city to explore. These are
+            a few thoughts from our trip.
         </p>
 
         <div class="bk-mobile-info-item">
             <p class="section-label">BEST TIME TO VISIT</p>
             <h3>November – February</h3>
             <p>
-                The cooler, drier months are generally
-                the most comfortable time to explore
-                Bangkok. Temperatures remain warm,
-                but the humidity is usually more manageable.
+                The cooler, drier months are generally the most
+                comfortable time to explore Bangkok. Temperatures
+                remain warm, but the humidity is usually more manageable.
             </p>
         </div>
 
@@ -1491,10 +1744,9 @@
             <p class="section-label">WEATHER</p>
             <h3>Hot and humid</h3>
             <p>
-                Bangkok is hot for much of the year.
-                Plan outdoor sightseeing for earlier
-                in the day where possible, take breaks
-                and keep water with you.
+                Bangkok is hot for much of the year. Plan outdoor
+                sightseeing for earlier in the day where possible,
+                take breaks and keep water with you.
             </p>
         </div>
 
@@ -1502,11 +1754,9 @@
             <p class="section-label">HOW LONG TO STAY</p>
             <h3>Three to five days</h3>
             <p>
-                We would allow at least three days
-                to explore the temples, river and
-                different neighbourhoods, with
-                longer if you want to take things
-                at a more relaxed pace.
+                We would allow at least three days to explore
+                the temples, river and different neighbourhoods,
+                with longer if you prefer a more relaxed pace.
             </p>
         </div>
 
@@ -1514,10 +1764,9 @@
             <p class="section-label">GETTING AROUND</p>
             <h3>Use the river</h3>
             <p>
-                The Chao Phraya boats are a great
-                way to reach riverside sights and
-                enjoy another perspective on the city.
-                Combine them with other transport
+                The Chao Phraya boats are a great way to reach
+                riverside sights and enjoy another perspective
+                on the city. Combine them with other transport
                 depending on where you are going.
             </p>
         </div>
@@ -1526,10 +1775,9 @@
             <p class="section-label">WHAT NOT TO MISS</p>
             <h3>Temples and street food</h3>
             <p>
-                Make time for the temples, explore
-                the river and try the local food.
-                Bangkok's street food and markets
-                are a big part of its character.
+                Make time for the temples, explore the river
+                and try the local food. Bangkok's street food
+                and markets are a big part of its character.
             </p>
         </div>
 
@@ -1537,16 +1785,15 @@
             <p class="section-label">WHO WILL LOVE IT</p>
             <h3>Curious families and city explorers</h3>
             <p>
-                Bangkok is a great city break for
-                families who enjoy culture, food,
-                exploring and a little adventure.
-                There is plenty to keep everyone
-                interested.
+                Bangkok is a great city break for families
+                who enjoy culture, food, exploring and a little
+                adventure. There is plenty to keep everyone interested.
             </p>
         </div>
 
     </div>
 </section>
+
 
 <!-- RECOMMENDATIONS -->
 
@@ -1573,8 +1820,8 @@
             <h3>The Chao Phraya River</h3>
             <p>
                 One of our favourite ways to explore Bangkok.
-                Take a boat along the river and enjoy the
-                temples and everyday life along its banks.
+                Take a boat along the river and enjoy the temples
+                and everyday life along its banks.
             </p>
         </article>
 
@@ -1583,8 +1830,8 @@
             <h3>Bangkok's temples</h3>
             <p>
                 Allow time to explore the city's extraordinary
-                temples and the details within their
-                courtyards and buildings.
+                temples and the details within their courtyards
+                and buildings.
             </p>
         </article>
 
@@ -1592,9 +1839,8 @@
             <p class="story-number">04</p>
             <h3>Asiatique</h3>
             <p>
-                We loved an evening stroll around this
-                riverside destination. A relaxed way
-                to enjoy Bangkok after dark.
+                We loved an evening stroll around this riverside
+                destination. A relaxed way to enjoy Bangkok after dark.
             </p>
         </article>
 
@@ -1602,9 +1848,8 @@
             <p class="story-number">05</p>
             <h3>Lebua State Tower</h3>
             <p>
-                A famous rooftop experience and a
-                memorable way to see the Bangkok
-                skyline from above.
+                A famous rooftop experience and a memorable
+                way to see the Bangkok skyline from above.
             </p>
         </article>
 
@@ -1612,10 +1857,9 @@
             <p class="story-number">06</p>
             <h3>The floating markets</h3>
             <p>
-                Worth considering as an excursion
-                beyond the main city sights for
-                another perspective on local life
-                and the waterways.
+                Worth considering as an excursion beyond the
+                main city sights for another perspective on
+                local life and the waterways.
             </p>
         </article>
 
@@ -1623,14 +1867,15 @@
             <p class="story-number">07</p>
             <h3>Hua Hin elephant sanctuary</h3>
             <p>
-                A memorable family experience from
-                our time in Thailand. The sanctuary
-                is in Hua Hin, outside Bangkok.
+                A memorable family experience from our time
+                in Thailand. The sanctuary is in Hua Hin,
+                outside Bangkok.
             </p>
         </article>
 
     </div>
 </section>
+
 
 <!-- OUR EDIT -->
 
@@ -1641,57 +1886,58 @@
         <h2>A city best explored at your own pace.</h2>
 
         <p>
-            Bangkok was a brilliant family city break.
-            We enjoyed the contrast between the temples
-            and the modern city, and found that travelling
-            along the river was one of the best ways
-            to experience it.
+            Bangkok was a brilliant family city break. We enjoyed
+            the contrast between the temples and the modern city,
+            and found that travelling along the river was one
+            of the best ways to experience it.
         </p>
 
         <p>
-            Pullman worked well for us as a base, the
-            family room made the stay comfortable and
-            the rooftop bar gave us somewhere to relax
-            at the end of the day. We loved the evenings
-            around Asiatique and the chance to see
-            Bangkok from above at Lebua.
+            Pullman worked well for us as a base, the family room
+            made the stay comfortable and the rooftop bar gave
+            us somewhere to relax at the end of the day. We loved
+            the evenings around Asiatique and seeing Bangkok
+            from above at Lebua.
         </p>
 
         <p>
-            One of our favourite memories was an
-            unplanned moment when the boys ended up
-            playing pool with some local people.
-            It was a small thing, but exactly the sort
-            of unexpected experience that makes
-            travelling as a family so enjoyable.
+            One of our favourite memories was an unplanned moment
+            when the boys ended up playing pool with some local
+            people. It was a small thing, but exactly the sort
+            of unexpected experience that makes travelling
+            as a family so enjoyable.
         </p>
 
         <p>
-            Our advice is to give Bangkok a few days,
-            make the river part of your plans and
-            leave room for the unexpected.
+            Our advice is to give Bangkok a few days, make
+            the river part of your plans and leave room
+            for the unexpected.
         </p>
 
     </div>
 </section>
+
 
 <!-- MAP -->
 
 <section class="edition-map section">
     <div class="container">
+
         <div class="edition-map-inner">
             <p class="section-label">OUR MAP</p>
             <h2>Bangkok, Thailand.</h2>
+
             <p>
-                The hotel, river, temples, markets and
-                experiences that made this such an
-                enjoyable family city break. Hua Hin,
-                where we visited the elephant sanctuary,
+                The hotel, river, temples, markets and experiences
+                that made this such an enjoyable family city break.
+                Hua Hin, where we visited the elephant sanctuary,
                 is a separate destination beyond Bangkok.
             </p>
         </div>
+
     </div>
 </section>
+
 
 <!-- END -->
 
@@ -1702,34 +1948,77 @@
 
 </main>
 
-<!-- FOOTER -->
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
 
 <footer class="site-footer">
-<div class="site-footer-inner">
+    <div class="site-footer-inner">
 
-    <div>
-        <div class="footer-logo">THE EXPAT EDITS</div>
-        <p class="footer-description">
-            Travel, places &amp; observations from life abroad.
-        </p>
+        <div>
+            <div class="footer-logo">THE EXPAT EDITS</div>
+            <p class="footer-description">
+                Travel, places &amp; observations from life abroad.
+            </p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer navigation">
+            <a href="editions.html">Editions</a>
+            <a href="index-new.html#journal">Journal</a>
+            <a href="index-new.html#map">Map</a>
+            <a href="index-new.html#about">About</a>
+            <a href="partners.html">Partners</a>
+        </nav>
+
+        <a href="https://www.instagram.com/theexpatedits/"
+           class="footer-social"
+           target="_blank"
+           rel="noopener">
+            Instagram
+        </a>
+
+        <p class="footer-copyright">© The Expat Edits</p>
+
     </div>
-
-    <nav class="footer-nav">
-        <a href="editions.html">Editions</a>
-        <a href="index-new.html#journal">Journal</a>
-        <a href="index-new.html#map">Map</a>
-        <a href="index-new.html#about">About</a>
-    </nav>
-
-    <a href="https://www.instagram.com/theexpatedits/"
-       class="footer-social" target="_blank" rel="noopener">
-        Instagram
-    </a>
-
-    <p class="footer-copyright">© The Expat Edits</p>
-
-</div>
 </footer>
+
+
+<!-- MOBILE NAVIGATION SCRIPT -->
+
+<script>
+document.addEventListener("DOMContentLoaded", function(){
+
+    const menuToggle = document.querySelector(".menu-toggle");
+    const mobileNav = document.querySelector(".mobile-nav");
+
+    if(!menuToggle || !mobileNav) return;
+
+    menuToggle.addEventListener("click", function(){
+
+        const isOpen = mobileNav.classList.toggle("is-open");
+
+        menuToggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
+        menuToggle.setAttribute(
+            "aria-label",
+            isOpen ? "Close navigation" : "Open navigation"
+        );
+
+    });
+
+    mobileNav.querySelectorAll("a").forEach(function(link){
+
+        link.addEventListener("click", function(){
+            mobileNav.classList.remove("is-open");
+            menuToggle.setAttribute("aria-expanded", "false");
+            menuToggle.setAttribute("aria-label", "Open navigation");
+        });
+
+    });
+
+});
+
+</script>
 
 </body>
 </html>

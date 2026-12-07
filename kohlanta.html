@@ -1,11 +1,28 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Koh Lanta | The Expat Edits</title>
-<meta name="description" content="Discover Koh Lanta with The Expat Edits. Our first-hand guide to Pimalai Resort & Spa, an extraordinary three-storey private pool villa, family life, Muay Thai and slow island days.">
+
+<title>Koh Lanta Travel Guide | Pimalai Resort &amp; Spa | The Expat Edits</title>
+
+<meta name="description" content="Discover Koh Lanta with The Expat Edits. Our first-hand travel guide to Pimalai Resort & Spa, a three-storey private pool villa, Muay Thai, family life and slow island days.">
+<meta name="author" content="The Expat Edits">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#242320">
+
+<meta property="og:type" content="article">
+<meta property="og:title" content="Koh Lanta | The Expat Edits">
+<meta property="og:description" content="A beautiful villa, warm water and a slower pace of island life. Discover our family experience at Pimalai on Koh Lanta.">
+<meta property="og:image" content="lanta-hero.jpeg">
+<meta property="og:image:alt" content="Sunset over the Andaman Sea at Koh Lanta">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Koh Lanta | The Expat Edits">
+<meta name="twitter:description" content="Our first-hand guide to Koh Lanta, Pimalai Resort & Spa and slow island life.">
+<meta name="twitter:image" content="lanta-hero.jpeg">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,9 +32,11 @@
 <link rel="stylesheet" href="style-editions-new.css">
 
 <style>
+
 /* =========================================================
    KOH LANTA
-   KOMODO MASTER — HOTEL-LED EDITORIAL EDITION
+   HOTEL-LED EDITORIAL EDITION
+   KOMODO MASTER ARCHITECTURE
 ========================================================= */
 
 .lanta-desktop { display:block; }
@@ -61,6 +80,8 @@
     max-width:720px;
     margin:0 0 55px;
 }
+
+.ko-section-intro p:last-child { margin-bottom:0; }
 
 /* =========================================================
    DESKTOP
@@ -136,11 +157,8 @@
 }
 
 .ko-opening-intro h2 { margin:0 0 28px; }
-
 .ko-opening-intro-copy { max-width:560px; }
-
 .ko-opening-intro-copy p { margin:0 0 20px; }
-
 .ko-opening-intro-copy p:last-child { margin-bottom:0; }
 
 /* EDITORIAL CANVAS */
@@ -165,10 +183,9 @@
 }
 
 .ko-text { align-self:center; }
-
 .ko-text .section-label { margin-bottom:12px; }
 
-/* PIMALAI HOTEL FEATURE */
+/* PIMALAI HOTEL */
 
 .ko-hotel {
     padding:90px 0 100px;
@@ -205,10 +222,8 @@
 .ko-hotel-images img:last-child { margin-top:65px; }
 
 .ko-hotel-copy { max-width:550px; }
-
 .ko-hotel-copy h3 { margin-top:0; }
 .ko-hotel-copy p { margin-top:0; }
-
 .ko-hotel-copy .ko-rule { margin:24px 0; }
 
 .ko-hotel-note {
@@ -217,7 +232,7 @@
     border-top:1px solid var(--ko-line);
 }
 
-/* THE VILLA */
+/* HOTEL SETTING */
 
 .ko-hotel-setting {
     display:grid;
@@ -228,18 +243,18 @@
 }
 
 .ko-setting-text {
-    grid-column:1 / span 3;
+    grid-column:2 / span 3;
     padding-top:30px;
 }
 
-.ko-setting-img1 { grid-column:4 / span 4; }
+.ko-setting-img1 { grid-column:5 / span 4; }
 
 .ko-setting-img2 {
-    grid-column:8 / span 5;
+    grid-column:9 / span 4;
     padding-top:70px;
 }
 
-/* THE EXPERIENCE */
+/* LIFE AT THE VILLA */
 
 .ko-samara {
     padding:90px 0;
@@ -310,7 +325,24 @@
 .ko-d3-img2 { grid-column:8 / span 2; padding-top:55px; }
 .ko-d3-img3 { grid-column:10 / span 3; padding-top:10px; }
 
-/* PLANNING */
+/* ADDITIONAL STORY */
+
+.ko-additional {
+    padding:70px 0 90px;
+    border-top:1px solid var(--ko-line);
+}
+
+.ko-additional-layout {
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:90px;
+    align-items:center;
+}
+
+.ko-additional-copy { max-width:560px; }
+.ko-additional-copy p { margin-top:0; }
+
+/* INFORMATION */
 
 .ko-info {
     margin:30px 0 70px;
@@ -337,7 +369,6 @@
 /* RECOMMENDATIONS */
 
 .ko-recommendations { padding:30px 0 100px; }
-
 .ko-recommendations-heading { margin-bottom:50px; }
 
 .ko-recommendation-list {
@@ -399,6 +430,12 @@
 
 }
 
+/* MOBILE NAVIGATION — JAVA BASE RULE */
+
+.mobile-nav {
+    display:none;
+}
+
 /* =========================================================
    MOBILE
 ========================================================= */
@@ -440,9 +477,7 @@
 .ko-mobile-story-copy { padding:20px 0 30px; }
 
 .ko-mobile-info { padding:55px 0; }
-
 .ko-mobile-info-item { margin-bottom:35px; }
-
 .ko-mobile-info-item:last-child { margin-bottom:0; }
 
 .ko-mobile-recommendations { padding:55px 0; }
@@ -453,36 +488,111 @@
 }
 
 .ko-mobile-recommendation h3 { margin:8px 0 12px; }
-
 .ko-mobile-journal { padding:55px 0; }
 
+/* MOBILE NAVIGATION — JAVA STYLE */
+
+.mobile-nav {
+    display:none;
+    position:absolute;
+    top:100%;
+    left:0;
+    right:0;
+    z-index:1000;
+    padding:25px 30px 30px;
+    background:#111;
+    border-top:1px solid rgba(255,255,255,.12);
+    border-bottom:1px solid rgba(255,255,255,.12);
+    flex-direction:column;
+    gap:22px;
 }
+
+.mobile-nav.is-open { display:flex; }
+
+.mobile-nav a {
+    display:block;
+    text-decoration:none;
+}
+
+}
+
+/* =====================================================
+   MOBILE MENU — EXPLICIT JAVA-STYLE OVERRIDE
+===================================================== */
+
+@media (max-width:768px) {
+
+    header.site-header .mobile-nav {
+        display:none !important;
+        position:absolute !important;
+        top:100% !important;
+        left:0 !important;
+        right:0 !important;
+        width:100% !important;
+        box-sizing:border-box !important;
+        z-index:10000 !important;
+        padding:25px 30px 30px !important;
+        background:#111111 !important;
+        border-top:1px solid rgba(255,255,255,.12) !important;
+        border-bottom:1px solid rgba(255,255,255,.12) !important;
+        flex-direction:column !important;
+        gap:22px !important;
+    }
+
+    header.site-header .mobile-nav.is-open {
+        display:flex !important;
+    }
+
+    header.site-header .mobile-nav a {
+        display:block !important;
+        color:#eeeeee !important;
+        text-decoration:none !important;
+        padding:0 !important;
+        margin:0 !important;
+        font-size:1rem !important;
+    }
+
+}
+
 </style>
 </head>
 
 <body class="edition-page">
 
-<!-- HEADER -->
+<!-- HEADER — MATCHES KOMODO / JAVA -->
 
 <header class="site-header">
-<div class="site-header-inner">
+    <div class="site-header-inner">
 
-    <a href="/" class="site-logo">THE EXPAT EDITS</a>
+        <a href="index.html" class="site-logo">THE EXPAT EDITS</a>
 
-    <nav class="site-nav">
+        <nav class="site-nav" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="editions.html">Editions</a>
+            <a href="journal.html">Journal</a>
+            <a href="partners.html">Partners</a>
+        </nav>
+
+        <button class="menu-toggle"
+                type="button"
+                aria-label="Open navigation"
+                aria-expanded="false"
+                aria-controls="mobile-navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+    </div>
+
+    <nav class="mobile-nav" id="mobile-navigation" aria-label="Mobile navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
         <a href="editions.html">Editions</a>
-        <a href="index-new.html#journal">Journal</a>
-        <a href="index-new.html#map">Map</a>
-        <a href="index-new.html#about">About</a>
+        <a href="journal.html">Journal</a>
+        <a href="partners.html">Partners</a>
     </nav>
-
-    <button class="menu-toggle" type="button" aria-label="Open navigation">
-        <span></span>
-        <span></span>
-        <span></span>
-    </button>
-
-</div>
 </header>
 
 <!-- =====================================================
@@ -515,9 +625,7 @@
 
         <p class="section-label">OUR KOH LANTA</p>
 
-        <h2>
-            A beautiful place to stay. An island that reminded us to slow down.
-        </h2>
+        <h2>A beautiful place to stay. An island that reminded us to slow down.</h2>
 
         <div class="ko-opening-intro-copy">
 
@@ -551,11 +659,9 @@
 
 <div class="ko-editorial">
 
-<!-- =====================================================
-     THE STAY — PIMALAI
-====================================================== -->
+<!-- PIMALAI HOTEL -->
 
-<section class="ko-hotel">
+<section class="ko-hotel" id="partner-pimalai-koh-lanta">
 
     <div class="ko-hotel-heading">
 
@@ -638,7 +744,7 @@
 
 </section>
 
-<!-- THE SETTING -->
+<!-- HOTEL SETTING -->
 
 <section class="ko-hotel-setting">
 
@@ -677,9 +783,7 @@
 
 </section>
 
-<!-- =====================================================
-     LIFE AT THE VILLA
-====================================================== -->
+<!-- LIFE AT THE VILLA -->
 
 <section class="ko-samara">
 
@@ -749,9 +853,7 @@
 
 </section>
 
-<!-- =====================================================
-     DESTINATION STORY
-====================================================== -->
+<!-- DESTINATION STORY -->
 
 <section class="ko-destination">
 
@@ -793,7 +895,7 @@
 
         <img class="ko-d1-img1"
              src="lanta10.jpeg"
-             alt="The beautiful coastline and water around Koh Lanta"
+             alt="Starting the day with our morning routine on Koh Lanta"
              loading="lazy">
 
         <img class="ko-d1-img2"
@@ -871,37 +973,31 @@
 
         <img class="ko-d3-img2"
              src="lanta1.jpeg"
-             alt="An evening view across the sea"
+             alt="An evening view across the Andaman Sea"
              loading="lazy">
-
-        <img class="ko-d3-img3"
-             src="lanta10.jpeg"
-             alt="The island coastline"
-             loading="lazy"
-             style="display:none;">
 
     </div>
 
 </section>
 
-<!-- =====================================================
-     ADDITIONAL PHOTOGRAPHY
-====================================================== -->
+<!-- THE UNEXPECTED MOMENTS -->
 
-<section class="ko-editorial-section">
+<section class="ko-additional">
 
     <div class="section-heading">
         <p>THE UNEXPECTED MOMENTS</p>
         <h2>A few surprises along the way.</h2>
     </div>
 
-    <div class="ko-grid">
+    <div class="ko-additional-layout">
 
-        <div class="ko-text" style="grid-column:1 / span 3; padding-top:25px;">
+        <div class="ko-additional-copy">
 
             <p class="section-label">ISLAND LIFE</p>
 
             <h3>Even the monkeys wanted to join us.</h3>
+
+            <div class="ko-rule"></div>
 
             <p>
                 Of course, no island holiday is complete
@@ -914,27 +1010,41 @@
                 experience and gave us a story to take home.
             </p>
 
+            <p>
+                It was a reminder that island life has
+                its own rules, and not every visitor
+                necessarily waits for an invitation.
+            </p>
+
         </div>
 
-        <img style="grid-column:4 / span 5;"
-             src="lanta11.jpeg"
-             alt="The tropical setting at Pimalai"
-             loading="lazy"
-             style="display:none;">
+        <div class="ko-additional-copy">
 
-        <img style="grid-column:4 / span 5;"
-             src="lanta12.jpeg"
-             alt="A relaxed moment during our Koh Lanta stay"
-             loading="lazy"
-             style="display:none;">
+            <p class="section-label">THE MEMORY</p>
+
+            <h3>It's often the little things that stay with you.</h3>
+
+            <div class="ko-rule"></div>
+
+            <p>
+                The villa, the beach and the sunsets were
+                all wonderful, but it was the simple
+                routines and unexpected moments that
+                made this holiday feel so personal.
+            </p>
+
+            <p>
+                We didn't really need to go anywhere.
+                That was rather the point.
+            </p>
+
+        </div>
 
     </div>
 
 </section>
 
-<!-- =====================================================
-     PLANNING YOUR VISIT
-====================================================== -->
+<!-- PLANNING YOUR VISIT -->
 
 <section class="ko-info">
 
@@ -958,7 +1068,6 @@
         <div class="ko-info-item">
 
             <p class="section-label">BEST TIME TO VISIT</p>
-
             <h3>November – April</h3>
 
             <p>
@@ -977,7 +1086,6 @@
         <div class="ko-info-item">
 
             <p class="section-label">THE EXPERIENCE</p>
-
             <h3>Slow and relaxed</h3>
 
             <p>
@@ -997,7 +1105,6 @@
         <div class="ko-info-item">
 
             <p class="section-label">HOW LONG TO STAY</p>
-
             <h3>Five to seven days</h3>
 
             <p>
@@ -1017,7 +1124,6 @@
         <div class="ko-info-item">
 
             <p class="section-label">GETTING THERE</p>
-
             <h3>Thailand's Andaman coast</h3>
 
             <p>
@@ -1037,7 +1143,6 @@
         <div class="ko-info-item">
 
             <p class="section-label">GETTING AROUND</p>
-
             <h3>Take it at your own pace</h3>
 
             <p>
@@ -1052,7 +1157,6 @@
         <div class="ko-info-item">
 
             <p class="section-label">WHO WILL LOVE IT</p>
-
             <h3>Families and couples</h3>
 
             <p>
@@ -1072,16 +1176,13 @@
 
 </section>
 
-<!-- =====================================================
-     OUR RECOMMENDATIONS
-====================================================== -->
+<!-- OUR RECOMMENDATIONS -->
 
 <section class="ko-recommendations">
 
     <div class="ko-recommendations-heading">
 
         <p class="section-label">OUR RECOMMENDATIONS</p>
-
         <h2>Places &amp; experiences we loved.</h2>
 
     </div>
@@ -1092,7 +1193,7 @@
 
             <span class="ko-rec-number">01</span>
 
-            <h3>Pimalai Resort &amp; Spa</h3>
+            <h3><a href="partners.html#partner-pimalai-koh-lanta">Pimalai Resort &amp; Spa</a></h3>
 
             <p>
                 Our choice of hotel on Koh Lanta.
@@ -1182,9 +1283,7 @@
 
 </section>
 
-<!-- =====================================================
-     OUR EDIT
-====================================================== -->
+<!-- OUR EDIT -->
 
 <section class="ko-journal">
 
@@ -1246,7 +1345,6 @@
     <div class="ko-map-inner">
 
         <p class="section-label">OUR MAP</p>
-
         <h2>Koh Lanta.</h2>
 
         <p>
@@ -1263,8 +1361,7 @@
 
 <section class="ko-end">
 
-    <a href="/" class="text-link">← Back to Home</a>
-
+    <a href="index.html" class="text-link">← Back to Home</a>
     <a href="editions.html" class="text-link">View All Editions →</a>
 
 </section>
@@ -1285,7 +1382,6 @@
     <div class="edition-hero-overlay">
 
         <p class="eyebrow">OUR KOH LANTA</p>
-
         <h1>Koh Lanta</h1>
 
         <p class="edition-hero-subtitle">
@@ -1311,28 +1407,25 @@
             <div class="edition-intro-text">
 
                 <p>
-                    Koh Lanta was exactly the sort of family
-                    escape we were looking for. We stayed at
-                    Pimalai Resort &amp; Spa in a wonderful
-                    three-storey private pool villa, with
-                    enough space for everyone to enjoy
+                    Koh Lanta was exactly the sort of family escape
+                    we were looking for. We stayed at Pimalai Resort
+                    &amp; Spa in a wonderful three-storey private pool
+                    villa, with enough space for everyone to enjoy
                     their own little corner of the holiday.
                 </p>
 
                 <p>
-                    The villa quickly became the centre
-                    of everything. There were mornings
-                    spent at Muay Thai, afternoons around
-                    the pool, long walks along the beach
-                    and evenings enjoying fresh seafood
-                    cooked for us at home.
+                    The villa quickly became the centre of everything.
+                    There were mornings spent at Muay Thai, afternoons
+                    around the pool, long walks along the beach and
+                    evenings enjoying fresh seafood cooked for us
+                    at home.
                 </p>
 
                 <p>
                     We weren't looking for a packed itinerary.
-                    Koh Lanta gave us somewhere beautiful
-                    to settle in, spend time together and
-                    enjoy doing very little.
+                    Koh Lanta gave us somewhere beautiful to settle
+                    in, spend time together and enjoy doing very little.
                 </p>
 
             </div>
@@ -1345,7 +1438,7 @@
 
 <!-- PIMALAI HOTEL -->
 
-<section class="ko-mobile-hotel section">
+<section class="ko-mobile-hotel section" id="partner-pimalai-koh-lanta-mobile">
 
     <div class="container">
 
@@ -1354,9 +1447,9 @@
         <h2>Pimalai Resort &amp; Spa.</h2>
 
         <p>
-            An exceptional family villa, beautiful views
-            across the Andaman Sea and the sort of space
-            that makes it very easy to stay a little longer.
+            An exceptional family villa, beautiful views across
+            the Andaman Sea and the sort of space that makes
+            it very easy to stay a little longer.
         </p>
 
         <img src="lanta5.jpeg"
@@ -1374,10 +1467,10 @@
             <h3>A villa with room for everyone.</h3>
 
             <p>
-                Pimalai offered us a fantastic villa spread
-                over three levels. It was an outstanding
-                room product and, importantly for a family
-                holiday, gave everyone plenty of space.
+                Pimalai offered us a fantastic villa spread over
+                three levels. It was an outstanding room product
+                and, importantly for a family holiday, gave
+                everyone plenty of space.
             </p>
 
             <p>
@@ -1389,10 +1482,9 @@
 
             <p>
                 At the top of the villa was a private swimming
-                pool with amazing views across the sea.
-                On the other side of the pool was a separate
-                building, providing an independent lounge
-                area and kitchen.
+                pool with amazing views across the sea. On the
+                other side of the pool was a separate building,
+                providing an independent lounge area and kitchen.
             </p>
 
             <p>
@@ -1451,8 +1543,8 @@
         <h2>Good food, family time and nowhere else to be.</h2>
 
         <p>
-            Some of our favourite moments happened
-            without leaving the villa.
+            Some of our favourite moments happened without
+            leaving the villa.
         </p>
 
         <img src="lanta2.jpeg"
@@ -1483,6 +1575,11 @@
             and one of the highlights of the stay.
         </p>
 
+        <p>
+            The best part was not having to think about
+            getting everyone ready to go out afterwards.
+        </p>
+
         <img src="lanta12.jpeg"
              alt="A quiet moment relaxing at the resort"
              loading="lazy">
@@ -1498,11 +1595,8 @@
     <div class="container">
 
         <div class="section-heading">
-
             <p>BEYOND THE VILLA</p>
-
             <h2>Discovering Koh Lanta.</h2>
-
         </div>
 
         <!-- MUAY THAI -->
@@ -1514,9 +1608,9 @@
             <h3>A little Muay Thai before the day began.</h3>
 
             <p>
-                One of my favourite parts of the holiday
-                was getting up each morning with my son
-                to enjoy Muay Thai classes.
+                One of my favourite parts of the holiday was
+                getting up each morning with my son to enjoy
+                Muay Thai classes.
             </p>
 
             <p>
@@ -1533,7 +1627,7 @@
         </div>
 
         <img src="lanta10.jpeg"
-             alt="The beautiful coastline and water around Koh Lanta"
+             alt="Starting the day with our morning routine on Koh Lanta"
              loading="lazy">
 
         <img src="lanta7.jpeg"
@@ -1550,15 +1644,14 @@
 
             <p>
                 The beach was vast, which was one of the
-                things we particularly enjoyed about
-                Koh Lanta.
+                things we particularly enjoyed about Koh Lanta.
             </p>
 
             <p>
                 We had some lovely walks along the sand,
                 with plenty of room to enjoy the coastline
-                without feeling that we needed to be
-                anywhere in particular.
+                without feeling that we needed to be anywhere
+                in particular.
             </p>
 
             <p>
@@ -1585,10 +1678,10 @@
             <h3>Sunsets and the slower side of island life.</h3>
 
             <p>
-                The evenings were often as memorable as
-                the days. Watching the light change across
-                the sea and enjoying the colours of the
-                sunset became part of the experience.
+                The evenings were often as memorable as the
+                days. Watching the light change across the sea
+                and enjoying the colours of the sunset became
+                part of the experience.
             </p>
 
             <p>
@@ -1603,10 +1696,10 @@
              loading="lazy">
 
         <img src="lanta1.jpeg"
-             alt="An evening view across the sea"
+             alt="An evening view across the Andaman Sea"
              loading="lazy">
 
-        <!-- MONKEYS -->
+        <!-- THE UNEXPECTED MOMENTS -->
 
         <div class="ko-mobile-story-copy">
 
@@ -1621,9 +1714,13 @@
 
             <p>
                 One evening we were robbed by monkeys!
-                It was certainly an unexpected part of
-                the experience and gave us a story
-                to take home.
+                It was certainly an unexpected part of the
+                experience and gave us a story to take home.
+            </p>
+
+            <p>
+                We didn't really need to go anywhere.
+                That was rather the point.
             </p>
 
         </div>
@@ -1645,13 +1742,13 @@
         <p>
             Koh Lanta is a destination where the right
             accommodation and a little flexibility can
-            make a real difference.
+            make a real difference. Here are a few things
+            worth considering before you book.
         </p>
 
         <div class="ko-mobile-info-item">
 
             <p class="section-label">BEST TIME TO VISIT</p>
-
             <h3>November – April</h3>
 
             <p>
@@ -1670,7 +1767,6 @@
         <div class="ko-mobile-info-item">
 
             <p class="section-label">THE EXPERIENCE</p>
-
             <h3>Slow and relaxed</h3>
 
             <p>
@@ -1690,7 +1786,6 @@
         <div class="ko-mobile-info-item">
 
             <p class="section-label">HOW LONG TO STAY</p>
-
             <h3>Five to seven days</h3>
 
             <p>
@@ -1710,7 +1805,6 @@
         <div class="ko-mobile-info-item">
 
             <p class="section-label">GETTING THERE</p>
-
             <h3>Thailand's Andaman coast</h3>
 
             <p>
@@ -1720,12 +1814,16 @@
                 on your arrival point.
             </p>
 
+            <p>
+                Allow some time for the final transfer
+                when planning your journey.
+            </p>
+
         </div>
 
         <div class="ko-mobile-info-item">
 
             <p class="section-label">GETTING AROUND</p>
-
             <h3>Take it at your own pace</h3>
 
             <p>
@@ -1740,7 +1838,6 @@
         <div class="ko-mobile-info-item">
 
             <p class="section-label">WHO WILL LOVE IT</p>
-
             <h3>Families and couples</h3>
 
             <p>
@@ -1767,18 +1864,15 @@
     <div class="container">
 
         <div class="section-heading">
-
             <p>OUR RECOMMENDATIONS</p>
-
             <h2>Places &amp; experiences we loved.</h2>
-
         </div>
 
         <article class="ko-mobile-recommendation">
 
             <p class="story-number">01</p>
 
-            <h3>Pimalai Resort &amp; Spa</h3>
+            <h3><a href="partners.html#partner-pimalai-koh-lanta">Pimalai Resort &amp; Spa</a></h3>
 
             <p>
                 Our choice of hotel on Koh Lanta.
@@ -1928,7 +2022,6 @@
         <div class="edition-map-inner">
 
             <p class="section-label">OUR MAP</p>
-
             <h2>Koh Lanta.</h2>
 
             <p>
@@ -1947,55 +2040,97 @@
 
 <section class="edition-end">
 
-    <a href="/" class="text-link">← Back to Home</a>
-
+    <a href="index.html" class="text-link">← Back to Home</a>
     <a href="editions.html" class="text-link">View All Editions →</a>
 
 </section>
 
 </main>
 
-<!-- =====================================================
-     FOOTER
-====================================================== -->
+<!-- FOOTER — MATCHES KOMODO / JAVA -->
 
 <footer class="site-footer">
 
-<div class="site-footer-inner">
+    <div class="site-footer-inner">
 
-    <div>
+        <div>
 
-        <div class="footer-logo">
-            THE EXPAT EDITS
+            <a href="index.html" class="footer-logo">THE EXPAT EDITS</a>
+
+            <p class="footer-description">
+                Travel, places &amp; observations from life abroad.
+            </p>
+
         </div>
 
-        <p class="footer-description">
-            Travel, places &amp; observations from life abroad.
+        <nav class="footer-nav" aria-label="Footer navigation">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="editions.html">Editions</a>
+            <a href="journal.html">Journal</a>
+            <a href="partners.html">Partners</a>
+        </nav>
+
+        <a href="https://www.instagram.com/theexpatedits/"
+           class="footer-social"
+           target="_blank"
+           rel="noopener">
+            Instagram
+        </a>
+
+        <p class="footer-copyright">
+            © The Expat Edits
         </p>
 
     </div>
 
-    <nav class="footer-nav">
-        <a href="editions.html">Editions</a>
-        <a href="index-new.html#journal">Journal</a>
-        <a href="index-new.html#map">Map</a>
-        <a href="index-new.html#about">About</a>
-    </nav>
-
-    <a href="https://www.instagram.com/theexpatedits/"
-       class="footer-social"
-       target="_blank"
-       rel="noopener">
-        Instagram
-    </a>
-
-    <p class="footer-copyright">
-        © The Expat Edits
-    </p>
-
-</div>
-
 </footer>
+
+<!-- MOBILE NAVIGATION — JAVA SCRIPT -->
+
+<script>
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const menuToggle = document.querySelector(".menu-toggle");
+    const mobileNav = document.querySelector("#mobile-navigation");
+
+    if (!menuToggle || !mobileNav) return;
+
+    function closeMenu() {
+        mobileNav.classList.remove("is-open");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.setAttribute("aria-label", "Open navigation");
+    }
+
+    menuToggle.addEventListener("click", function () {
+
+        const isOpen = mobileNav.classList.toggle("is-open");
+
+        menuToggle.setAttribute("aria-expanded", String(isOpen));
+
+        menuToggle.setAttribute(
+            "aria-label",
+            isOpen ? "Close navigation" : "Open navigation"
+        );
+
+    });
+
+    mobileNav.querySelectorAll("a").forEach(function (link) {
+        link.addEventListener("click", closeMenu);
+    });
+
+    document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape") closeMenu();
+    });
+
+    window.addEventListener("resize", function () {
+        if (window.innerWidth > 768) closeMenu();
+    });
+
+});
+
+</script>
 
 </body>
 </html>

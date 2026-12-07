@@ -1,23 +1,45 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ho Chi Minh City | The Expat Edits</title>
-<meta name="description" content="Discover Ho Chi Minh City with The Expat Edits. Our first-hand guide to Fusion Suites Saigon, District 1, The Cafe Apartments, local pho, historic landmarks and the energy of Saigon.">
+
+<title>Ho Chi Minh City Travel Guide | Fusion Suites Saigon | The Expat Edits</title>
+
+<meta name="description" content="Explore Ho Chi Minh City with The Expat Edits. Our first-hand guide to Fusion Suites Saigon, District 1, The Cafe Apartments, historic landmarks, Vietnamese pho and the energy of Saigon.">
+
+<meta name="author" content="The Expat Edits">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#242320">
+
+<meta property="og:type" content="article">
+<meta property="og:title" content="Ho Chi Minh City | The Expat Edits">
+<meta property="og:description" content="A weekend in the heart of Saigon. Discover our experience of Fusion Suites, District 1, independent cafés and the streets of Ho Chi Minh City.">
+<meta property="og:image" content="hochiminh-hero.jpeg">
+<meta property="og:image:alt" content="Ho Chi Minh City Hall and the statue in the heart of Saigon">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ho Chi Minh City | The Expat Edits">
+<meta name="twitter:description" content="Our first-hand guide to Ho Chi Minh City, Fusion Suites Saigon and discovering the city on foot.">
+<meta name="twitter:image" content="hochiminh-hero.jpeg">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
 
 <link rel="stylesheet" href="style-new.css">
 <link rel="stylesheet" href="style-editions-new.css">
 
 <style>
+
 /* =========================================================
    HO CHI MINH CITY
-   KOMODO EDITORIAL MASTER
+   HOTEL-LED EDITORIAL EDITION
+   KOMODO MASTER ARCHITECTURE
 ========================================================= */
 
 .hochiminh-desktop { display:block; }
@@ -25,13 +47,13 @@
 
 .hi-opening,
 .hi-editorial,
-.hi-hotel,
-.hi-story,
 .hi-info,
 .hi-recommendations,
 .hi-journal,
 .hi-map,
-.hi-end { box-sizing:border-box; }
+.hi-end {
+    box-sizing:border-box;
+}
 
 .hi-editorial img,
 .hi-story img {
@@ -39,6 +61,13 @@
     width:100%;
     height:auto;
 }
+
+.hi-editorial-section { padding:70px 0; }
+
+.hi-text p { margin-top:0; }
+
+.hi-text h2,
+.hi-text h3 { margin-top:0; }
 
 .hi-rule {
     width:42px;
@@ -48,7 +77,10 @@
     opacity:.65;
 }
 
-.hi-text p { margin-top:0; }
+.hi-section-intro {
+    max-width:720px;
+    margin:0 0 55px;
+}
 
 .hi-kicker {
     font-size:.7rem;
@@ -134,7 +166,13 @@
 
 .hi-opening-intro-copy { max-width:560px; }
 
-.hi-opening-intro-copy p { margin:0 0 20px; }
+.hi-opening-intro-copy p {
+    margin:0 0 20px;
+}
+
+.hi-opening-intro-copy p:last-child {
+    margin-bottom:0;
+}
 
 /* EDITORIAL CANVAS */
 
@@ -143,7 +181,23 @@
     margin:0 auto;
 }
 
-/* HOTEL FEATURE */
+.hi-grid {
+    display:grid;
+    grid-template-columns:repeat(12,minmax(0,1fr));
+    column-gap:var(--hi-gap);
+    row-gap:55px;
+    align-items:start;
+}
+
+.hi-grid img {
+    display:block;
+    width:100%;
+    height:auto;
+}
+
+/* =====================================================
+   FUSION SUITES HOTEL FEATURE
+===================================================== */
 
 .hi-hotel {
     padding:90px 0 100px;
@@ -152,39 +206,53 @@
 
 .hi-hotel-heading {
     max-width:750px;
-    margin-bottom:55px;
+    margin-bottom:60px;
 }
 
-.hi-hotel-heading h2 { margin-bottom:20px; }
+.hi-hotel-heading h2 {
+    margin-bottom:20px;
+}
 
 .hi-hotel-layout {
     display:grid;
-    grid-template-columns:.85fr 1.15fr;
-    gap:90px;
+    grid-template-columns:1.05fr .95fr;
+    gap:75px;
     align-items:center;
 }
 
 .hi-hotel-intro {
-    max-width:460px;
+    max-width:560px;
 }
 
-.hi-hotel-intro h3 { margin-top:0; }
+.hi-hotel-intro h3 {
+    margin-top:0;
+}
+
+.hi-hotel-intro p {
+    margin-top:0;
+}
 
 .hi-hotel-copy {
-    max-width:620px;
+    max-width:550px;
 }
 
-.hi-hotel-copy p { margin-top:0; }
+.hi-hotel-copy p {
+    margin-top:0;
+}
+
+.hi-hotel-copy .hi-rule {
+    margin:24px 0;
+}
 
 .hi-hotel-note {
-    margin-top:28px;
+    margin-top:30px;
     padding-top:22px;
     border-top:1px solid var(--hi-line);
 }
 
 /* HOTEL SETTING */
 
-.hi-setting {
+.hi-hotel-setting {
     display:grid;
     grid-template-columns:repeat(12,minmax(0,1fr));
     gap:22px;
@@ -193,18 +261,18 @@
 }
 
 .hi-setting-text {
-    grid-column:2 / span 4;
-    padding-top:25px;
+    grid-column:2 / span 5;
+    padding-top:30px;
 }
-
-.hi-setting-text p { max-width:440px; }
 
 .hi-setting-note {
     grid-column:7 / span 5;
-    padding:55px 30px 0;
+    padding:65px 25px 0;
 }
 
-/* CITY STORY */
+/* =====================================================
+   DESTINATION STORY
+===================================================== */
 
 .hi-story {
     padding:90px 0;
@@ -230,25 +298,31 @@
     height:auto;
 }
 
-.hi-text { align-self:center; }
+.hi-text {
+    align-self:center;
+}
 
-.hi-text .section-label { margin-bottom:12px; }
+.hi-text .section-label {
+    margin-bottom:12px;
+}
 
-/* ROW 1 — THE CAFE APARTMENTS */
+/* CAFE APARTMENTS */
 
 .hi-r1-text {
     grid-column:1 / span 3;
     padding-top:20px;
 }
 
-.hi-r1-img1 { grid-column:4 / span 5; }
+.hi-r1-img1 {
+    grid-column:4 / span 5;
+}
 
 .hi-r1-img2 {
     grid-column:9 / span 4;
     padding-top:65px;
 }
 
-/* ROW 2 — THE HISTORIC CITY */
+/* HISTORIC CITY */
 
 .hi-r2-img1 {
     grid-column:1 / span 4;
@@ -265,7 +339,7 @@
     padding-top:45px;
 }
 
-/* ROW 3 — THE CAFE CULTURE */
+/* CAFE CULTURE */
 
 .hi-r3-text {
     grid-column:1 / span 3;
@@ -281,7 +355,7 @@
     padding-top:55px;
 }
 
-/* ROW 4 — STREET LIFE AND FOOD */
+/* STREET LIFE AND FOOD */
 
 .hi-r4-img1 {
     grid-column:1 / span 4;
@@ -297,7 +371,25 @@
     padding-top:45px;
 }
 
-/* TRAVEL INFORMATION */
+/* ADDITIONAL CITY PHOTOGRAPHY */
+
+.hi-r5-text {
+    grid-column:1 / span 3;
+    padding-top:25px;
+}
+
+.hi-r5-img1 {
+    grid-column:4 / span 4;
+}
+
+.hi-r5-img2 {
+    grid-column:8 / span 5;
+    padding-top:45px;
+}
+
+/* =====================================================
+   INFORMATION
+===================================================== */
 
 .hi-info {
     margin:30px 0 70px;
@@ -317,17 +409,29 @@
     gap:65px;
 }
 
-.hi-info-item h3 { margin:10px 0 12px; }
+.hi-info-item h3 {
+    margin:10px 0 12px;
+}
 
-.hi-info-item p { max-width:370px; }
+.hi-info-item p {
+    max-width:370px;
+}
 
-/* RECOMMENDATIONS */
+.hi-info-item .section-label {
+    margin-bottom:10px;
+}
+
+/* =====================================================
+   RECOMMENDATIONS
+===================================================== */
 
 .hi-recommendations {
     padding:30px 0 100px;
 }
 
-.hi-recommendations-heading { margin-bottom:50px; }
+.hi-recommendations-heading {
+    margin-bottom:50px;
+}
 
 .hi-recommendation-list {
     max-width:1000px;
@@ -360,7 +464,9 @@
     max-width:550px;
 }
 
-/* OUR EDIT */
+/* =====================================================
+   OUR EDIT
+===================================================== */
 
 .hi-journal {
     display:grid;
@@ -371,13 +477,19 @@
     border-top:1px solid var(--hi-line);
 }
 
-.hi-journal-copy p { margin-top:0; }
+.hi-journal-copy p {
+    margin-top:0;
+}
 
 /* MAP */
 
-.hi-map { padding:80px 0 70px; }
+.hi-map {
+    padding:80px 0 70px;
+}
 
-.hi-map-inner { max-width:650px; }
+.hi-map-inner {
+    max-width:650px;
+}
 
 /* END */
 
@@ -390,25 +502,48 @@
 }
 
 /* =========================================================
+   MOBILE NAVIGATION — JAVA / KOMODO BASE
+========================================================= */
+
+.mobile-nav {
+    display:none;
+}
+
+/* =========================================================
    MOBILE
 ========================================================= */
 
 @media (max-width:768px) {
 
-.hochiminh-desktop { display:none; }
-.hochiminh-mobile { display:block; }
+.hochiminh-desktop {
+    display:none;
+}
 
-.hi-mobile-hotel { padding:55px 0; }
+.hochiminh-mobile {
+    display:block;
+}
 
-.hi-mobile-hotel-copy { padding:20px 0; }
+/* HOTEL */
+
+.hi-mobile-hotel {
+    padding:55px 0;
+}
+
+.hi-mobile-hotel-copy {
+    padding:25px 0 0;
+}
 
 .hi-mobile-hotel-note {
     margin-top:25px;
-    padding-top:20px;
+    padding-top:22px;
     border-top:1px solid rgba(255,255,255,.16);
 }
 
-.hi-mobile-story { padding:55px 0; }
+/* DESTINATION STORY */
+
+.hi-mobile-story {
+    padding:55px 0;
+}
 
 .hi-mobile-story img {
     display:block;
@@ -417,24 +552,111 @@
     margin-bottom:22px;
 }
 
-.hi-mobile-story-copy { padding:20px 0 30px; }
+.hi-mobile-story-copy {
+    padding:20px 0 30px;
+}
 
-.hi-mobile-info { padding:55px 0; }
+/* INFORMATION */
 
-.hi-mobile-info-item { margin-bottom:35px; }
+.hi-mobile-info {
+    padding:55px 0;
+}
 
-.hi-mobile-info-item:last-child { margin-bottom:0; }
+.hi-mobile-info-item {
+    margin-bottom:35px;
+}
 
-.hi-mobile-recommendations { padding:55px 0; }
+.hi-mobile-info-item:last-child {
+    margin-bottom:0;
+}
+
+/* RECOMMENDATIONS */
+
+.hi-mobile-recommendations {
+    padding:55px 0;
+}
 
 .hi-mobile-recommendation {
     padding:25px 0;
     border-bottom:1px solid rgba(255,255,255,.16);
 }
 
-.hi-mobile-recommendation h3 { margin:8px 0 12px; }
+.hi-mobile-recommendation h3 {
+    margin:8px 0 12px;
+}
 
-.hi-mobile-journal { padding:55px 0; }
+/* JOURNAL */
+
+.hi-mobile-journal {
+    padding:55px 0;
+}
+
+/* MOBILE NAVIGATION */
+
+.mobile-nav {
+    display:none;
+    position:absolute;
+    top:100%;
+    left:0;
+    right:0;
+    z-index:1000;
+    padding:25px 30px 30px;
+    background:#111;
+    border-top:1px solid rgba(255,255,255,.12);
+    border-bottom:1px solid rgba(255,255,255,.12);
+    flex-direction:column;
+    gap:22px;
+}
+
+.mobile-nav.is-open {
+    display:flex;
+}
+
+.mobile-nav a {
+    display:block;
+    text-decoration:none;
+}
+
+}
+
+/* =====================================================
+   EXPLICIT JAVA-STYLE MOBILE MENU OVERRIDE
+===================================================== */
+
+@media (max-width:768px) {
+
+header.site-header .mobile-nav {
+    display:none !important;
+    position:absolute !important;
+    top:100% !important;
+    left:0 !important;
+    right:0 !important;
+    width:100% !important;
+    box-sizing:border-box !important;
+    z-index:10000 !important;
+
+    padding:25px 30px 30px !important;
+
+    background:#111111 !important;
+    border-top:1px solid rgba(255,255,255,.12) !important;
+    border-bottom:1px solid rgba(255,255,255,.12) !important;
+
+    flex-direction:column !important;
+    gap:22px !important;
+}
+
+header.site-header .mobile-nav.is-open {
+    display:flex !important;
+}
+
+header.site-header .mobile-nav a {
+    display:block !important;
+    color:#eeeeee !important;
+    text-decoration:none !important;
+    padding:0 !important;
+    margin:0 !important;
+    font-size:1rem !important;
+}
 
 }
 
@@ -443,33 +665,58 @@
 
 <body class="edition-page">
 
-<!-- HEADER -->
+<!-- =====================================================
+     HEADER — JAVA / KOMODO MASTER
+===================================================== -->
 
 <header class="site-header">
-<div class="site-header-inner">
 
-    <a href="/" class="site-logo">THE EXPAT EDITS</a>
+    <div class="site-header-inner">
 
-    <nav class="site-nav">
+        <a href="index.html" class="site-logo">THE EXPAT EDITS</a>
+
+        <nav class="site-nav" aria-label="Main navigation">
+
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="editions.html">Editions</a>
+            <a href="journal.html">Journal</a>
+            <a href="partners.html">Partners</a>
+
+        </nav>
+
+        <button class="menu-toggle"
+                type="button"
+                aria-label="Open navigation"
+                aria-expanded="false"
+                aria-controls="mobile-navigation">
+
+            <span></span>
+            <span></span>
+            <span></span>
+
+        </button>
+
+    </div>
+
+    <nav class="mobile-nav"
+         id="mobile-navigation"
+         aria-label="Mobile navigation">
+
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
         <a href="editions.html">Editions</a>
-        <a href="index-new.html#journal">Journal</a>
-        <a href="index-new.html#map">Map</a>
-        <a href="index-new.html#about">About</a>
+        <a href="journal.html">Journal</a>
+        <a href="partners.html">Partners</a>
+
     </nav>
 
-    <button class="menu-toggle" type="button" aria-label="Open navigation">
-        <span></span>
-        <span></span>
-        <span></span>
-    </button>
-
-</div>
 </header>
 
 
 <!-- =====================================================
      DESKTOP EDITION
-====================================================== -->
+===================================================== -->
 
 <main class="hochiminh-desktop">
 
@@ -478,26 +725,30 @@
 <section class="hi-opening">
 
     <div class="hi-opening-hero">
+
         <img src="hochiminh-hero.jpeg"
              alt="Ho Chi Minh City Hall and the statue in the heart of Saigon"
              loading="eager">
 
         <div class="edition-hero-overlay">
+
             <p class="eyebrow">OUR VIETNAM</p>
+
             <h1>Ho Chi Minh City</h1>
+
             <p class="edition-hero-subtitle">
                 A weekend in the heart of Saigon.
             </p>
+
         </div>
+
     </div>
 
     <div class="hi-opening-intro">
 
         <p class="section-label">OUR HO CHI MINH CITY</p>
 
-        <h2>
-            A city best discovered on foot.
-        </h2>
+        <h2>A city best discovered on foot.</h2>
 
         <div class="hi-opening-intro-copy">
 
@@ -523,6 +774,7 @@
             </p>
 
         </div>
+
     </div>
 
 </section>
@@ -532,9 +784,9 @@
 
 <!-- =====================================================
      THE STAY — FUSION SUITES
-====================================================== -->
+===================================================== -->
 
-<section class="hi-hotel">
+<section class="hi-hotel" id="partner-fusion-suites-saigon">
 
     <div class="hi-hotel-heading">
 
@@ -555,9 +807,7 @@
 
             <p class="section-label">OUR EXPERIENCE</p>
 
-            <h3>
-                A good room makes all the difference.
-            </h3>
+            <h3>A good room makes all the difference.</h3>
 
             <div class="hi-rule"></div>
 
@@ -568,17 +818,23 @@
                 particularly good.
             </p>
 
-        </div>
-
-        <div class="hi-hotel-copy">
-
             <p>
                 Travelling as a family, one of the things
                 we appreciated most was the room arrangement.
                 Having a separate room for the children
-                worked really well and gave everyone a
-                little more space.
+                worked really well and gave everyone
+                a little more space.
             </p>
+
+        </div>
+
+        <div class="hi-hotel-copy">
+
+            <p class="section-label">A COMFORTABLE CITY BASE</p>
+
+            <h3>Space to relax after a day exploring.</h3>
+
+            <div class="hi-rule"></div>
 
             <p>
                 The accommodation was well appointed and
@@ -591,8 +847,15 @@
                 For a short city break, we thought it
                 worked particularly well. We could head
                 out into District 1, enjoy the cafés,
-                shops and restaurants, and return somewhere
-                comfortable at the end of the day.
+                shops and restaurants, and return
+                somewhere comfortable at the end of the day.
+            </p>
+
+            <p>
+                It was a good fit for the way we like
+                to travel as a family, with enough
+                space for everyone without making
+                the hotel the focus of the trip.
             </p>
 
             <div class="hi-hotel-note">
@@ -616,17 +879,15 @@
 </section>
 
 
-<!-- THE SETTING -->
+<!-- HOTEL SETTING -->
 
-<section class="hi-setting">
+<section class="hi-hotel-setting">
 
     <div class="hi-text hi-setting-text">
 
         <p class="section-label">THE SETTING</p>
 
-        <h3>
-            District 1 is where we'd start.
-        </h3>
+        <h3>District 1 is where we'd start.</h3>
 
         <div class="hi-rule"></div>
 
@@ -651,9 +912,9 @@
 
         <p class="section-label">THE WAY TO EXPLORE</p>
 
-        <h3>
-            No complicated itinerary required.
-        </h3>
+        <h3>No complicated itinerary required.</h3>
+
+        <div class="hi-rule"></div>
 
         <p>
             Our favourite approach was to head out on foot,
@@ -663,7 +924,9 @@
 
         <p>
             The best discoveries were often the places
-            we hadn't planned to visit.
+            we hadn't planned to visit. Cafés, little
+            shops and interesting streets all made
+            their own contribution to the weekend.
         </p>
 
     </div>
@@ -673,7 +936,7 @@
 
 <!-- =====================================================
      DESTINATION STORY
-====================================================== -->
+===================================================== -->
 
 <section class="hi-story">
 
@@ -698,9 +961,7 @@
 
             <p class="section-label">THE CAFE APARTMENTS</p>
 
-            <h3>
-                A building full of little discoveries.
-            </h3>
+            <h3>A building full of little discoveries.</h3>
 
             <div class="hi-rule"></div>
 
@@ -712,10 +973,10 @@
 
             <p>
                 The building is filled with independent
-                cafés, little shops and interesting
-                spaces. It's exactly the sort of place
-                we love wandering around, taking our
-                time and seeing what we find.
+                cafés, little shops and interesting spaces.
+                It's exactly the sort of place we love
+                wandering around, taking our time and
+                seeing what we find.
             </p>
 
         </div>
@@ -734,17 +995,15 @@
         <!-- THE HISTORIC CITY -->
 
         <img class="hi-r2-img1"
-             src="hochiminh-hero.jpeg"
-             alt="Ho Chi Minh City Hall and the statue"
+             src="hochiminh5.jpeg"
+             alt="Historic architecture and flowers in Ho Chi Minh City"
              loading="lazy">
 
         <div class="hi-text hi-r2-text">
 
             <p class="section-label">THE OLD SAIGON</p>
 
-            <h3>
-                History around every corner.
-            </h3>
+            <h3>History around every corner.</h3>
 
             <div class="hi-rule"></div>
 
@@ -764,8 +1023,8 @@
         </div>
 
         <img class="hi-r2-img2"
-             src="hochiminh5.jpeg"
-             alt="The historic city centre surrounded by flowers"
+             src="hochiminh6.jpeg"
+             alt="Historic streets and everyday life in Ho Chi Minh City"
              loading="lazy">
 
 
@@ -775,9 +1034,7 @@
 
             <p class="section-label">CAFE CULTURE</p>
 
-            <h3>
-                Time to slow down.
-            </h3>
+            <h3>Time to slow down.</h3>
 
             <div class="hi-rule"></div>
 
@@ -819,9 +1076,7 @@
 
             <p class="section-label">THE LOCAL EXPERIENCE</p>
 
-            <h3>
-                A city best enjoyed at street level.
-            </h3>
+            <h3>A city best enjoyed at street level.</h3>
 
             <div class="hi-rule"></div>
 
@@ -854,7 +1109,7 @@
 
 <!-- =====================================================
      PLANNING YOUR VISIT
-====================================================== -->
+===================================================== -->
 
 <section class="hi-info">
 
@@ -862,9 +1117,7 @@
 
         <p class="section-label">PLANNING YOUR VISIT</p>
 
-        <h2>
-            Making the most of a city break.
-        </h2>
+        <h2>Making the most of a city break.</h2>
 
         <p>
             Ho Chi Minh City is a destination where
@@ -936,8 +1189,7 @@
                 our highlights. There are also
                 plenty of opportunities to
                 discover cafés, street food
-                and local restaurants as you
-                explore.
+                and local restaurants as you explore.
             </p>
 
         </div>
@@ -980,7 +1232,7 @@
 
 <!-- =====================================================
      OUR RECOMMENDATIONS
-====================================================== -->
+===================================================== -->
 
 <section class="hi-recommendations">
 
@@ -998,7 +1250,11 @@
 
             <span class="hi-rec-number">01</span>
 
-            <h3>Fusion Suites Saigon</h3>
+            <h3>
+                <a href="partners.html#partner-fusion-suites-saigon">
+                    Fusion Suites Saigon
+                </a>
+            </h3>
 
             <p>
                 Our hotel choice. Smart, clean and
@@ -1090,7 +1346,7 @@
 
 <!-- =====================================================
      OUR EDIT
-====================================================== -->
+===================================================== -->
 
 <section class="hi-journal">
 
@@ -1098,9 +1354,7 @@
 
         <p class="section-label">OUR EDIT</p>
 
-        <h2>
-            A weekend best spent wandering.
-        </h2>
+        <h2>A weekend best spent wandering.</h2>
 
     </div>
 
@@ -1170,6 +1424,8 @@
             cafés, historic landmarks and
             experiences from a weekend
             in the heart of Saigon.
+            We'll continue building out our
+            wider travel map as The Expat Edits grows.
         </p>
 
     </div>
@@ -1181,7 +1437,7 @@
 
 <section class="hi-end">
 
-    <a href="/" class="text-link">← Back to Home</a>
+    <a href="index.html" class="text-link">← Back to Home</a>
 
     <a href="editions.html" class="text-link">View All Editions →</a>
 
@@ -1193,7 +1449,7 @@
 
 <!-- =====================================================
      MOBILE EDITION
-====================================================== -->
+===================================================== -->
 
 <main class="hochiminh-mobile">
 
@@ -1232,26 +1488,24 @@
             <div class="edition-intro-text">
 
                 <p>
-                    We spent a weekend exploring Ho Chi Minh
-                    City, wandering through District 1,
-                    stopping for coffee, discovering little
-                    shops and finding somewhere to eat
-                    whenever something caught our attention.
+                    We spent a weekend exploring Ho Chi Minh City,
+                    wandering through District 1, stopping for
+                    coffee, discovering little shops and finding
+                    somewhere to eat whenever something caught
+                    our attention.
                 </p>
 
                 <p>
-                    From the historic architecture around
-                    the Central Post Office to the independent
-                    cafés inside The Cafe Apartments,
-                    the city offered something interesting
-                    at almost every turn.
+                    From the historic architecture around the
+                    Central Post Office to the independent cafés
+                    inside The Cafe Apartments, the city offered
+                    something interesting at almost every turn.
                 </p>
 
                 <p>
-                    Add a walk along the river, a bowl
-                    of local pho and the extraordinary
-                    energy of the streets, and it made
-                    for a wonderfully full weekend.
+                    Add a walk along the river, a bowl of local pho
+                    and the extraordinary energy of the streets,
+                    and it made for a wonderfully full weekend.
                 </p>
 
             </div>
@@ -1263,9 +1517,12 @@
 </section>
 
 
-<!-- HOTEL -->
+<!-- =====================================================
+     FUSION SUITES HOTEL
+===================================================== -->
 
-<section class="hi-mobile-hotel section">
+<section class="hi-mobile-hotel section"
+         id="partner-fusion-suites-saigon-mobile">
 
     <div class="container">
 
@@ -1332,39 +1589,54 @@
 
         </div>
 
-        <p class="section-label">THE SETTING</p>
+        <div class="hi-mobile-story-copy">
 
-        <h3>District 1 is where we'd start.</h3>
+            <p class="section-label">THE SETTING</p>
 
-        <p>
-            Much of what we enjoyed about Ho Chi Minh
-            City came from simply getting out and
-            exploring. District 1 gave us plenty
-            to discover, with shops, independent
-            cafés, restaurants and historic
-            landmarks all part of the mix.
-        </p>
+            <h3>District 1 is where we'd start.</h3>
 
-        <p>
-            We also really enjoyed walking along
-            the river. It was a lovely change
-            of pace from the busy streets and
-            gave us another perspective on the city.
-        </p>
+            <p>
+                Much of what we enjoyed about Ho Chi Minh
+                City came from simply getting out and
+                exploring. District 1 gave us plenty
+                to discover, with shops, independent
+                cafés, restaurants and historic
+                landmarks all part of the mix.
+            </p>
 
-        <p>
-            Our favourite approach was to head
-            out on foot, take our time and let
-            the neighbourhood decide where
-            we went next.
-        </p>
+            <p>
+                We also really enjoyed walking along
+                the river. It was a lovely change
+                of pace from the busy streets and
+                gave us another perspective on the city.
+            </p>
+
+            <p class="section-label">THE WAY TO EXPLORE</p>
+
+            <h3>No complicated itinerary required.</h3>
+
+            <p>
+                Our favourite approach was to head
+                out on foot, take our time and let
+                the neighbourhood decide where
+                we went next.
+            </p>
+
+            <p>
+                The best discoveries were often
+                the places we hadn't planned to visit.
+            </p>
+
+        </div>
 
     </div>
 
 </section>
 
 
-<!-- DESTINATION STORY -->
+<!-- =====================================================
+     DESTINATION STORY
+===================================================== -->
 
 <section class="hi-mobile-story section">
 
@@ -1440,11 +1712,11 @@
         </div>
 
         <img src="hochiminh5.jpeg"
-             alt="The historic city centre surrounded by flowers"
+             alt="Historic architecture and flowers in Ho Chi Minh City"
              loading="lazy">
 
-        <img src="hochiminh-hero.jpeg"
-             alt="Ho Chi Minh City Hall and the statue"
+        <img src="hochiminh6.jpeg"
+             alt="Historic streets and everyday life in Ho Chi Minh City"
              loading="lazy">
 
 
@@ -1521,7 +1793,9 @@
 </section>
 
 
-<!-- PLANNING YOUR VISIT -->
+<!-- =====================================================
+     PLANNING YOUR VISIT
+===================================================== -->
 
 <section class="hi-mobile-info section">
 
@@ -1648,7 +1922,9 @@
 </section>
 
 
-<!-- RECOMMENDATIONS -->
+<!-- =====================================================
+     OUR RECOMMENDATIONS
+===================================================== -->
 
 <section class="hi-mobile-recommendations section">
 
@@ -1667,7 +1943,11 @@
 
             <p class="story-number">01</p>
 
-            <h3>Fusion Suites Saigon</h3>
+            <h3>
+                <a href="partners.html#partner-fusion-suites-saigon">
+                    Fusion Suites Saigon
+                </a>
+            </h3>
 
             <p>
                 Our hotel choice. Smart, clean
@@ -1762,7 +2042,9 @@
 </section>
 
 
-<!-- OUR EDIT -->
+<!-- =====================================================
+     OUR EDIT
+===================================================== -->
 
 <section class="hi-mobile-journal section">
 
@@ -1844,6 +2126,8 @@
                 cafés, historic landmarks and
                 experiences from a weekend
                 in the heart of Saigon.
+                We'll continue building out our
+                wider travel map as The Expat Edits grows.
             </p>
 
         </div>
@@ -1857,7 +2141,7 @@
 
 <section class="edition-end">
 
-    <a href="/" class="text-link">← Back to Home</a>
+    <a href="index.html" class="text-link">← Back to Home</a>
 
     <a href="editions.html" class="text-link">View All Editions →</a>
 
@@ -1867,51 +2151,110 @@
 
 
 <!-- =====================================================
-     FOOTER
-====================================================== -->
+     FOOTER — JAVA / KOMODO MASTER
+===================================================== -->
 
 <footer class="site-footer">
 
-<div class="site-footer-inner">
+    <div class="site-footer-inner">
 
-    <div>
+        <div>
 
-        <div class="footer-logo">
-            THE EXPAT EDITS
+            <a href="index.html" class="footer-logo">
+                THE EXPAT EDITS
+            </a>
+
+            <p class="footer-description">
+                Travel, places &amp; observations from life abroad.
+            </p>
+
         </div>
 
-        <p class="footer-description">
-            Travel, places &amp; observations from life abroad.
+        <nav class="footer-nav" aria-label="Footer navigation">
+
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="editions.html">Editions</a>
+            <a href="journal.html">Journal</a>
+            <a href="partners.html">Partners</a>
+
+        </nav>
+
+        <a href="https://www.instagram.com/theexpatedits/"
+           class="footer-social"
+           target="_blank"
+           rel="noopener">
+
+            Instagram
+
+        </a>
+
+        <p class="footer-copyright">
+            © The Expat Edits
         </p>
 
     </div>
 
-    <nav class="footer-nav">
-
-        <a href="editions.html">Editions</a>
-
-        <a href="index-new.html#journal">Journal</a>
-
-        <a href="index-new.html#map">Map</a>
-
-        <a href="index-new.html#about">About</a>
-
-    </nav>
-
-    <a href="https://www.instagram.com/theexpatedits/"
-       class="footer-social"
-       target="_blank"
-       rel="noopener">
-        Instagram
-    </a>
-
-    <p class="footer-copyright">
-        © The Expat Edits
-    </p>
-
-</div>
-
 </footer>
+
+
+<!-- =====================================================
+     MOBILE NAVIGATION — JAVA / KOMODO SCRIPT
+===================================================== -->
+
+<script>
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const menuToggle = document.querySelector(".menu-toggle");
+    const mobileNav = document.querySelector("#mobile-navigation");
+
+    if (!menuToggle || !mobileNav) return;
+
+    function closeMenu() {
+
+        mobileNav.classList.remove("is-open");
+
+        menuToggle.setAttribute("aria-expanded", "false");
+
+        menuToggle.setAttribute("aria-label", "Open navigation");
+
+    }
+
+    menuToggle.addEventListener("click", function () {
+
+        const isOpen = mobileNav.classList.toggle("is-open");
+
+        menuToggle.setAttribute("aria-expanded", String(isOpen));
+
+        menuToggle.setAttribute(
+            "aria-label",
+            isOpen ? "Close navigation" : "Open navigation"
+        );
+
+    });
+
+    mobileNav.querySelectorAll("a").forEach(function (link) {
+
+        link.addEventListener("click", closeMenu);
+
+    });
+
+    document.addEventListener("keydown", function (event) {
+
+        if (event.key === "Escape") closeMenu();
+
+    });
+
+    window.addEventListener("resize", function () {
+
+        if (window.innerWidth > 768) closeMenu();
+
+    });
+
+});
+
+</script>
 
 </body>
 </html>

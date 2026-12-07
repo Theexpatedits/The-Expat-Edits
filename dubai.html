@@ -5,8 +5,22 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Dubai & Ras Al Khaimah | The Expat Edits</title>
-<meta name="description" content="From the elegance of One&Only Royal Mirage to the desert at Al Wadi in Ras Al Khaimah — our family experiences of Dubai and the UAE.">
+<title>Dubai & Ras Al Khaimah — The Expat Edits</title>
+<meta name="description" content="Beyond the skyline: our family experience of Dubai and Ras Al Khaimah, from One&Only Royal Mirage to a private-pool desert villa at Al Wadi.">
+<meta name="author" content="The Expat Edits">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#111111">
+
+<meta property="og:type" content="article">
+<meta property="og:title" content="Dubai & Ras Al Khaimah — The Expat Edits">
+<meta property="og:description" content="From the elegance of One&Only Royal Mirage to the desert landscapes and family adventures of Al Wadi.">
+<meta property="og:image" content="dubaihero.png">
+<meta property="og:site_name" content="The Expat Edits">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Dubai & Ras Al Khaimah — The Expat Edits">
+<meta name="twitter:description" content="Beyond the skyline: a city arrival and a desert escape.">
+<meta name="twitter:image" content="dubaihero.png">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -16,7 +30,9 @@
 <link rel="stylesheet" href="style-editions-new.css">
 
 <style>
-/* DUBAI EDITION — PAGE-SPECIFIC STYLING */
+/* =====================================================
+   DUBAI EDITION — KOMODO STANDARD
+===================================================== */
 
 .dubai-desktop { display:block; }
 .dubai-mobile { display:none; }
@@ -36,13 +52,73 @@
     letter-spacing:.16em;
 }
 
-.dubai-page .dubai-rule {
+.dubai-rule {
     width:42px;
     height:1px;
     background:currentColor;
     opacity:.65;
     margin:20px 0;
 }
+
+.dubai-page a {
+    transition:opacity .25s ease;
+}
+
+.dubai-page a:hover {
+    opacity:.72;
+}
+
+/* =====================================================
+   MOBILE NAVIGATION
+===================================================== */
+
+@media (max-width:768px) {
+
+    header.site-header {
+        position:relative;
+        z-index:1000;
+    }
+
+    header.site-header .mobile-nav {
+        display:none;
+        position:absolute;
+        top:100%;
+        left:0;
+        right:0;
+        background:#111;
+        padding:22px 25px 28px;
+        border-top:1px solid rgba(255,255,255,.12);
+        box-shadow:0 14px 24px rgba(0,0,0,.25);
+    }
+
+    header.site-header .mobile-nav.is-open {
+        display:flex;
+        flex-direction:column;
+        gap:0;
+    }
+
+    header.site-header .mobile-nav a {
+        display:block;
+        color:#fff;
+        text-decoration:none;
+        padding:14px 0;
+        border-bottom:1px solid rgba(255,255,255,.12);
+        font-size:.9rem;
+        letter-spacing:.04em;
+    }
+
+    header.site-header .mobile-nav a:last-child {
+        border-bottom:0;
+    }
+
+    header.site-header .menu-toggle {
+        cursor:pointer;
+    }
+}
+
+/* =====================================================
+   DESKTOP
+===================================================== */
 
 @media (min-width:769px) {
 
@@ -55,6 +131,8 @@
         width:min(1400px,calc(100% - 80px));
         margin:0 auto;
     }
+
+    /* OPENING */
 
     .dubai-opening {
         display:grid;
@@ -106,8 +184,12 @@
         max-width:560px;
     }
 
-    .dubai-section {
-        padding:75px 0;
+    /* HOTEL STORY */
+
+    .dubai-hotels {
+        padding:75px 0 95px;
+        border-top:1px solid var(--dubai-line);
+        border-bottom:1px solid var(--dubai-line);
     }
 
     .dubai-section-heading {
@@ -116,14 +198,6 @@
 
     .dubai-section-heading h2 {
         margin-top:8px;
-    }
-
-    /* HOTEL FEATURES */
-
-    .dubai-hotels {
-        padding:75px 0 95px;
-        border-top:1px solid var(--dubai-line);
-        border-bottom:1px solid var(--dubai-line);
     }
 
     .dubai-hotel-grid {
@@ -161,6 +235,19 @@
         color:var(--dubai-muted);
     }
 
+    .dubai-hotel-caption a {
+        display:inline-block;
+        margin-top:12px;
+        font-size:.78rem;
+        letter-spacing:.08em;
+        text-transform:uppercase;
+        text-decoration:none;
+        border-bottom:1px solid currentColor;
+        padding-bottom:4px;
+    }
+
+    /* DESERT VILLA FEATURE */
+
     .dubai-villa-feature {
         display:grid;
         grid-template-columns:1fr 1fr;
@@ -182,7 +269,11 @@
         width:100%;
     }
 
-    /* DESERT STORY */
+    /* PHOTO STORIES */
+
+    .dubai-section {
+        padding:75px 0;
+    }
 
     .dubai-story-grid {
         display:grid;
@@ -315,6 +406,12 @@
         max-width:550px;
     }
 
+    .dubai-rec a {
+        color:inherit;
+        text-decoration:none;
+        border-bottom:1px solid rgba(255,255,255,.35);
+    }
+
     /* OUR EDIT */
 
     .dubai-edit {
@@ -329,6 +426,8 @@
     .dubai-edit-copy p:first-child {
         margin-top:0;
     }
+
+    /* MAP AND END */
 
     .dubai-map {
         padding:75px 0;
@@ -345,6 +444,10 @@
         padding:35px 0 75px;
     }
 }
+
+/* =====================================================
+   MOBILE
+===================================================== */
 
 @media (max-width:768px) {
 
@@ -387,18 +490,6 @@
         margin:8px 0 20px;
     }
 
-    .dubai-mobile .dubai-mobile-section {
-        padding:45px 0;
-    }
-
-    .dubai-mobile .dubai-mobile-heading {
-        margin-bottom:28px;
-    }
-
-    .dubai-mobile .dubai-mobile-heading h2 {
-        margin-top:8px;
-    }
-
     .dubai-mobile .dubai-mobile-hotel {
         padding:45px 0;
         border-top:1px solid var(--dubai-line);
@@ -414,6 +505,17 @@
 
     .dubai-mobile .dubai-mobile-hotel-image {
         margin-top:25px;
+    }
+
+    .dubai-mobile .dubai-mobile-hotel a {
+        display:inline-block;
+        margin-top:8px;
+        font-size:.78rem;
+        letter-spacing:.08em;
+        text-transform:uppercase;
+        text-decoration:none;
+        border-bottom:1px solid currentColor;
+        padding-bottom:4px;
     }
 
     .dubai-mobile .dubai-mobile-story img {
@@ -455,6 +557,12 @@
         margin:0;
     }
 
+    .dubai-mobile .dubai-mobile-rec a {
+        color:inherit;
+        text-decoration:none;
+        border-bottom:1px solid rgba(255,255,255,.35);
+    }
+
     .dubai-mobile .dubai-mobile-edit {
         padding:50px 0;
         border-top:1px solid var(--dubai-line);
@@ -479,6 +587,7 @@
 
 <header class="site-header">
     <div class="site-header-inner">
+
         <a href="/" class="site-logo">THE EXPAT EDITS</a>
 
         <nav class="site-nav">
@@ -488,18 +597,29 @@
             <a href="about.html">About</a>
         </nav>
 
-        <button class="menu-toggle" type="button" aria-label="Open navigation">
+        <button class="menu-toggle" type="button"
+            aria-label="Open navigation"
+            aria-expanded="false"
+            aria-controls="mobile-navigation">
             <span></span>
             <span></span>
             <span></span>
         </button>
+
     </div>
+
+    <nav class="mobile-nav" id="mobile-navigation">
+        <a href="editions.html">Editions</a>
+        <a href="index-new.html#journal">Journal</a>
+        <a href="index-new.html#map">Map</a>
+        <a href="about.html">About</a>
+    </nav>
 </header>
 
 
-<!-- ===================================================== -->
-<!-- DESKTOP EDITION                                       -->
-<!-- ===================================================== -->
+<!-- =====================================================
+     DESKTOP EDITION
+===================================================== -->
 
 <main class="dubai-desktop">
 
@@ -508,7 +628,9 @@
     <section class="dubai-opening dubai-wide">
 
         <div class="dubai-hero">
-            <img src="dubaihero.png" alt="Wildlife in the desert at Ras Al Khaimah" loading="eager">
+            <img src="dubaihero.png"
+                 alt="Wildlife in the desert at Ras Al Khaimah"
+                 loading="eager">
 
             <div class="edition-hero-overlay">
                 <p class="eyebrow">DUBAI &amp; RAS AL KHAIMAH</p>
@@ -532,8 +654,7 @@
                 From there, we travelled north to Ras Al Khaimah
                 and the desert at Al Wadi. It was a complete change
                 of pace: a private-pool villa, a huge landscape to
-                explore by bicycle, camels and wildlife along the
-                way, and activities that kept the whole family busy.
+                explore by bicycle, camels and wildlife along the way.
             </p>
 
             <p>
@@ -555,7 +676,7 @@
 
     <div class="dubai-content">
 
-        <!-- HOTEL EDIT -->
+        <!-- WHERE WE STAYED -->
 
         <section class="dubai-hotels">
 
@@ -587,21 +708,31 @@
                     </p>
 
                     <p>
-                        We also have a photograph from the Marriott
-                        that deserves a place in our Dubai story.
+                        We have also included a hotel detail from
+                        the Marriott, another part of our time
+                        in Dubai.
                     </p>
                 </div>
 
-                <div>
-                    <img src="dubai5.jpeg" alt="The landscaped gardens and pool at One&Only Royal Mirage" loading="lazy">
+                <div class="dubai-hotel-image-one">
+                    <img src="dubai5.jpeg"
+                         alt="The landscaped gardens and pool at One&Only Royal Mirage"
+                         loading="lazy">
+
                     <div class="dubai-hotel-caption">
                         <h3>One&amp;Only Royal Mirage</h3>
                         <p>A lovely place to begin our time in Dubai.</p>
+                        <a href="partners.html#one-only-royal-mirage">
+                            Discover the hotel
+                        </a>
                     </div>
                 </div>
 
                 <div class="dubai-hotel-image-two">
-                    <img src="dubai17.jpeg" alt="The elegant interior of the Marriott in Dubai" loading="lazy">
+                    <img src="dubai17.jpeg"
+                         alt="The elegant interior of the Marriott in Dubai"
+                         loading="lazy">
+
                     <div class="dubai-hotel-caption">
                         <h3>Marriott</h3>
                         <p>Another hotel detail from our time in Dubai.</p>
@@ -635,16 +766,24 @@
                     from a conventional hotel stay. There was
                     space, privacy and the desert all around us.
                 </p>
+
+                <p>
+                    <a href="partners.html#al-wadi-desert" class="text-link">
+                        Discover Al Wadi →
+                    </a>
+                </p>
             </div>
 
             <div class="dubai-villa-image">
-                <img src="dubai16.jpeg" alt="The private swimming pool at our Al Wadi desert villa" loading="lazy">
+                <img src="dubai16.jpeg"
+                     alt="The private swimming pool at our Al Wadi desert villa"
+                     loading="lazy">
             </div>
 
         </section>
 
 
-        <!-- DESERT STORY -->
+        <!-- THE DESERT -->
 
         <section class="dubai-section">
 
@@ -667,11 +806,21 @@
                     </p>
                 </div>
 
-                <img class="dubai-story-one-image" src="dubai1.jpeg" alt="Driving a buggy through the desert" loading="lazy">
-                <img class="dubai-story-one-image-two" src="dubai2.jpeg" alt="A camel in the desert landscape" loading="lazy">
+                <img class="dubai-story-one-image"
+                     src="dubai1.jpeg"
+                     alt="Driving a buggy through the desert"
+                     loading="lazy">
+
+                <img class="dubai-story-one-image-two"
+                     src="dubai2.jpeg"
+                     alt="A camel in the desert landscape"
+                     loading="lazy">
 
 
-                <img class="dubai-story-two-image" src="dubai3.jpeg" alt="A buggy adventure across the dunes" loading="lazy">
+                <img class="dubai-story-two-image"
+                     src="dubai3.jpeg"
+                     alt="A buggy adventure across the dunes"
+                     loading="lazy">
 
                 <div class="dubai-story-text dubai-story-two-text">
                     <p class="section-label">DESERT ADVENTURE</p>
@@ -685,7 +834,10 @@
                     </p>
                 </div>
 
-                <img class="dubai-story-two-image-two" src="dubai11.jpeg" alt="A bird of prey in the desert at Al Wadi" loading="lazy">
+                <img class="dubai-story-two-image-two"
+                     src="dubai11.jpeg"
+                     alt="A bird of prey in the desert at Al Wadi"
+                     loading="lazy">
 
 
                 <div class="dubai-story-text dubai-story-three-text">
@@ -701,11 +853,21 @@
                     </p>
                 </div>
 
-                <img class="dubai-story-three-image" src="dubai13.jpeg" alt="A camel resting among the trees at Al Wadi" loading="lazy">
-                <img class="dubai-story-three-image-two" src="dubai14.jpeg" alt="Wildlife in the desert surroundings" loading="lazy">
+                <img class="dubai-story-three-image"
+                     src="dubai13.jpeg"
+                     alt="A camel resting among the trees at Al Wadi"
+                     loading="lazy">
+
+                <img class="dubai-story-three-image-two"
+                     src="dubai14.jpeg"
+                     alt="Wildlife in the desert surroundings"
+                     loading="lazy">
 
 
-                <img class="dubai-story-four-image" src="dubai15.jpeg" alt="An owl from the birds of prey experience" loading="lazy">
+                <img class="dubai-story-four-image"
+                     src="dubai15.jpeg"
+                     alt="An owl from the birds of prey experience"
+                     loading="lazy">
 
                 <div class="dubai-story-text dubai-story-four-text">
                     <p class="section-label">BIRDS OF PREY</p>
@@ -720,7 +882,10 @@
                     </p>
                 </div>
 
-                <img class="dubai-story-four-image-two" src="dubai18.jpeg" alt="Camels together in the desert at Al Wadi" loading="lazy">
+                <img class="dubai-story-four-image-two"
+                     src="dubai18.jpeg"
+                     alt="Camels together in the desert at Al Wadi"
+                     loading="lazy">
 
 
                 <div class="dubai-story-text dubai-story-five-text">
@@ -737,9 +902,15 @@
                     </p>
                 </div>
 
-                <img class="dubai-story-five-image" src="dubai12.jpeg" alt="A peaceful setting among the trees at the desert resort" loading="lazy">
+                <img class="dubai-story-five-image"
+                     src="dubai12.jpeg"
+                     alt="A peaceful setting among the trees at the desert resort"
+                     loading="lazy">
 
-                <img class="dubai-story-five-image-two" src="dubai9.jpeg" alt="A close encounter with a camel" loading="lazy">
+                <img class="dubai-story-five-image-two"
+                     src="dubai9.jpeg"
+                     alt="A close encounter with a camel"
+                     loading="lazy">
 
             </div>
 
@@ -770,12 +941,21 @@
                     </p>
                 </div>
 
-                <img class="dubai-story-one-image" src="dubai4.jpeg" alt="Diving in the aquarium at Atlantis" loading="lazy">
+                <img class="dubai-story-one-image"
+                     src="dubai4.jpeg"
+                     alt="Diving in the aquarium at Atlantis"
+                     loading="lazy">
 
-                <img class="dubai-story-one-image-two" src="dubai6.jpeg" alt="The Burj Khalifa rising above Dubai" loading="lazy">
+                <img class="dubai-story-one-image-two"
+                     src="dubai6.jpeg"
+                     alt="The Burj Khalifa rising above Dubai"
+                     loading="lazy">
 
 
-                <img class="dubai-story-two-image" src="dubai7.jpeg" alt="The Burj Al Arab in Dubai" loading="lazy">
+                <img class="dubai-story-two-image"
+                     src="dubai7.jpeg"
+                     alt="The Burj Al Arab in Dubai"
+                     loading="lazy">
 
                 <div class="dubai-story-text dubai-story-two-text">
                     <p class="section-label">THE SKYLINE</p>
@@ -790,7 +970,10 @@
                     </p>
                 </div>
 
-                <img class="dubai-story-two-image-two" src="dubai8.jpeg" alt="A mosque in Dubai" loading="lazy">
+                <img class="dubai-story-two-image-two"
+                     src="dubai8.jpeg"
+                     alt="A mosque in Dubai"
+                     loading="lazy">
 
             </div>
 
@@ -821,7 +1004,9 @@
             </div>
 
             <div class="dubai-villa-image">
-                <img src="dubai10.jpeg" alt="Dubai skyline and the Burj Khalifa after dark" loading="lazy">
+                <img src="dubai10.jpeg"
+                     alt="Dubai skyline and the Burj Khalifa after dark"
+                     loading="lazy">
             </div>
 
         </section>
@@ -886,7 +1071,11 @@
 
                 <article class="dubai-rec">
                     <span class="dubai-rec-number">01</span>
-                    <h3>One&amp;Only Royal Mirage</h3>
+                    <h3>
+                        <a href="partners.html#one-only-royal-mirage">
+                            One&amp;Only Royal Mirage
+                        </a>
+                    </h3>
                     <p>
                         A lovely place to arrive in Dubai.
                         Its gardens and relaxed atmosphere
@@ -897,7 +1086,11 @@
 
                 <article class="dubai-rec">
                     <span class="dubai-rec-number">02</span>
-                    <h3>Al Wadi Desert</h3>
+                    <h3>
+                        <a href="partners.html#al-wadi-desert">
+                            Al Wadi Desert
+                        </a>
+                    </h3>
                     <p>
                         Our desert escape in Ras Al Khaimah.
                         The scale of the resort, the wildlife
@@ -1062,9 +1255,9 @@
 </main>
 
 
-<!-- ===================================================== -->
-<!-- MOBILE EDITION                                        -->
-<!-- ===================================================== -->
+<!-- =====================================================
+     MOBILE EDITION
+===================================================== -->
 
 <main class="dubai-mobile">
 
@@ -1130,7 +1323,10 @@
             <p class="section-label">WHERE WE STAYED</p>
             <h2>A city arrival, then a desert escape.</h2>
 
-            <img class="dubai-mobile-hotel-image" src="dubai5.jpeg" alt="One&Only Royal Mirage gardens and pool" loading="lazy">
+            <img class="dubai-mobile-hotel-image"
+                 src="dubai5.jpeg"
+                 alt="One&Only Royal Mirage gardens and pool"
+                 loading="lazy">
 
             <h3>One&amp;Only Royal Mirage</h3>
             <p>
@@ -1139,8 +1335,14 @@
                 made it a memorable introduction
                 to the city.
             </p>
+            <a href="partners.html#one-only-royal-mirage">
+                Discover the hotel →
+            </a>
 
-            <img class="dubai-mobile-hotel-image" src="dubai17.jpeg" alt="The Marriott hotel interior in Dubai" loading="lazy">
+            <img class="dubai-mobile-hotel-image"
+                 src="dubai17.jpeg"
+                 alt="The Marriott hotel interior in Dubai"
+                 loading="lazy">
 
             <h3>Marriott</h3>
             <p>
@@ -1148,7 +1350,10 @@
                 in Dubai.
             </p>
 
-            <img class="dubai-mobile-hotel-image" src="dubai16.jpeg" alt="Private pool at our Al Wadi desert villa" loading="lazy">
+            <img class="dubai-mobile-hotel-image"
+                 src="dubai16.jpeg"
+                 alt="Private pool at our Al Wadi desert villa"
+                 loading="lazy">
 
             <h3>Our desert villa</h3>
             <p>
@@ -1158,6 +1363,9 @@
                 between exploring the resort and
                 heading out into the desert.
             </p>
+            <a href="partners.html#al-wadi-desert">
+                Discover Al Wadi →
+            </a>
 
         </div>
     </section>
@@ -1182,8 +1390,12 @@
                     The desert opened up around us, with
                     its own pace, wildlife and sense of space.
                 </p>
-                <img src="dubai1.jpeg" alt="Driving a buggy through the desert" loading="lazy">
-                <img src="dubai2.jpeg" alt="A camel in the desert landscape" loading="lazy">
+                <img src="dubai1.jpeg"
+                     alt="Driving a buggy through the desert"
+                     loading="lazy">
+                <img src="dubai2.jpeg"
+                     alt="A camel in the desert landscape"
+                     loading="lazy">
             </div>
 
             <div class="dubai-mobile-story-block">
@@ -1195,7 +1407,9 @@
                     get out beyond the resort and
                     experience the landscape properly.
                 </p>
-                <img src="dubai3.jpeg" alt="A buggy adventure across the dunes" loading="lazy">
+                <img src="dubai3.jpeg"
+                     alt="A buggy adventure across the dunes"
+                     loading="lazy">
             </div>
 
             <div class="dubai-mobile-story-block">
@@ -1207,9 +1421,15 @@
                     in itself. We saw camels and plenty
                     of other wildlife along the way.
                 </p>
-                <img src="dubai13.jpeg" alt="A camel resting among the trees at Al Wadi" loading="lazy">
-                <img src="dubai14.jpeg" alt="Wildlife in the desert surroundings" loading="lazy">
-                <img src="dubai18.jpeg" alt="Camels together in the desert at Al Wadi" loading="lazy">
+                <img src="dubai13.jpeg"
+                     alt="A camel resting among the trees at Al Wadi"
+                     loading="lazy">
+                <img src="dubai14.jpeg"
+                     alt="Wildlife in the desert surroundings"
+                     loading="lazy">
+                <img src="dubai18.jpeg"
+                     alt="Camels together in the desert at Al Wadi"
+                     loading="lazy">
             </div>
 
             <div class="dubai-mobile-story-block">
@@ -1222,8 +1442,12 @@
                     and one of the activities that made
                     the desert visit so distinctive.
                 </p>
-                <img src="dubai11.jpeg" alt="A bird of prey in the desert at Al Wadi" loading="lazy">
-                <img src="dubai15.jpeg" alt="An owl from the birds of prey experience" loading="lazy">
+                <img src="dubai11.jpeg"
+                     alt="A bird of prey in the desert at Al Wadi"
+                     loading="lazy">
+                <img src="dubai15.jpeg"
+                     alt="An owl from the birds of prey experience"
+                     loading="lazy">
             </div>
 
             <div class="dubai-mobile-story-block">
@@ -1237,8 +1461,12 @@
                     wonderful way to experience a
                     different side of the region.
                 </p>
-                <img src="dubai12.jpeg" alt="A peaceful setting among the trees at the desert resort" loading="lazy">
-                <img src="dubai9.jpeg" alt="A close encounter with a camel" loading="lazy">
+                <img src="dubai12.jpeg"
+                     alt="A peaceful setting among the trees at the desert resort"
+                     loading="lazy">
+                <img src="dubai9.jpeg"
+                     alt="A close encounter with a camel"
+                     loading="lazy">
             </div>
 
         </div>
@@ -1265,7 +1493,9 @@
                     we did in the city, with the chance
                     to dive among the marine life.
                 </p>
-                <img src="dubai4.jpeg" alt="Diving in the aquarium at Atlantis" loading="lazy">
+                <img src="dubai4.jpeg"
+                     alt="Diving in the aquarium at Atlantis"
+                     loading="lazy">
             </div>
 
             <div class="dubai-mobile-story-block">
@@ -1278,10 +1508,18 @@
                     the city is full of landmarks
                     that are instantly recognisable.
                 </p>
-                <img src="dubai6.jpeg" alt="The Burj Khalifa rising above Dubai" loading="lazy">
-                <img src="dubai7.jpeg" alt="The Burj Al Arab in Dubai" loading="lazy">
-                <img src="dubai8.jpeg" alt="A mosque in Dubai" loading="lazy">
-                <img src="dubai10.jpeg" alt="Dubai skyline and the Burj Khalifa after dark" loading="lazy">
+                <img src="dubai6.jpeg"
+                     alt="The Burj Khalifa rising above Dubai"
+                     loading="lazy">
+                <img src="dubai7.jpeg"
+                     alt="The Burj Al Arab in Dubai"
+                     loading="lazy">
+                <img src="dubai8.jpeg"
+                     alt="A mosque in Dubai"
+                     loading="lazy">
+                <img src="dubai10.jpeg"
+                     alt="Dubai skyline and the Burj Khalifa after dark"
+                     loading="lazy">
             </div>
 
         </div>
@@ -1340,7 +1578,11 @@
 
             <div class="dubai-mobile-rec">
                 <p class="story-number">01</p>
-                <h3>One&amp;Only Royal Mirage</h3>
+                <h3>
+                    <a href="partners.html#one-only-royal-mirage">
+                        One&amp;Only Royal Mirage
+                    </a>
+                </h3>
                 <p>
                     A lovely place to arrive in Dubai.
                     Its gardens and relaxed atmosphere
@@ -1351,7 +1593,11 @@
 
             <div class="dubai-mobile-rec">
                 <p class="story-number">02</p>
-                <h3>Al Wadi Desert</h3>
+                <h3>
+                    <a href="partners.html#al-wadi-desert">
+                        Al Wadi Desert
+                    </a>
+                </h3>
                 <p>
                     Our desert escape in Ras Al Khaimah.
                     The scale of the resort, the wildlife
@@ -1539,6 +1785,50 @@
 
     </div>
 </footer>
+
+
+<!-- MOBILE MENU SCRIPT -->
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const menuButton = document.querySelector(".menu-toggle");
+    const mobileNav = document.querySelector(".mobile-nav");
+
+    if (!menuButton || !mobileNav) return;
+
+    function closeMenu() {
+        mobileNav.classList.remove("is-open");
+        menuButton.setAttribute("aria-expanded", "false");
+        menuButton.setAttribute("aria-label", "Open navigation");
+    }
+
+    function toggleMenu() {
+        const isOpen = mobileNav.classList.toggle("is-open");
+
+        menuButton.setAttribute("aria-expanded", String(isOpen));
+        menuButton.setAttribute(
+            "aria-label",
+            isOpen ? "Close navigation" : "Open navigation"
+        );
+    }
+
+    menuButton.addEventListener("click", toggleMenu);
+
+    mobileNav.querySelectorAll("a").forEach(function (link) {
+        link.addEventListener("click", closeMenu);
+    });
+
+    document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape") closeMenu();
+    });
+
+    window.addEventListener("resize", function () {
+        if (window.innerWidth > 768) closeMenu();
+    });
+
+});
+</script>
 
 </body>
 </html>

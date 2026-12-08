@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -104,24 +105,7 @@
             line-height: 1.1;
         }
 
-        /* FEATURE IMAGES */
-
-        .partner-images {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 14px;
-            margin: 0 0 28px;
-            align-items: start;
-        }
-
-        .partner-images img {
-            display: block;
-            width: 100%;
-            height: auto;
-            object-fit: contain;
-        }
-
-        /* COUNTRY LIST */
+        /* DESTINATION SEPARATORS */
 
         .partner-country {
             padding: 0 0 28px;
@@ -134,9 +118,12 @@
         }
 
         .partner-country h2 {
-            margin: 0 0 10px;
+            display: table;
+            margin: 0 0 13px;
+            padding-bottom: 7px;
+            border-bottom: 1px solid #d6b43c;
             font-family: "Cormorant Garamond", serif;
-            font-size: 30px;
+            font-size: 32px;
             font-weight: 400;
             line-height: 1.1;
         }
@@ -261,33 +248,49 @@
             opacity: 0.5;
         }
 
+        /* REGION SEPARATION */
+
+        .partners-future {
+            max-width: 900px;
+            margin: 75px auto 0;
+            padding: 55px 24px 0;
+            border-top: 2px solid #d6b43c;
+        }
+
+        .partners-future > p {
+            max-width: 560px;
+            margin: 0 0 35px;
+            font-size: 14px;
+            line-height: 1.75;
+            opacity: 0.65;
+        }
+
         /* BOATS & EXPERIENCES */
 
         .partners-boats {
-            margin-top: 58px;
-            padding-top: 48px;
-            border-top: 1px solid rgba(0, 0, 0, 0.12);
+            max-width: 900px;
+            margin: 75px auto 0;
+            padding: 55px 24px 0;
+            border-top: 2px solid #d6b43c;
         }
 
         .partners-boats .partner-images {
             margin-bottom: 22px;
         }
 
-        /* FUTURE REGION */
-
-        .partners-future {
-            max-width: 900px;
-            margin: 65px auto 0;
-            padding: 48px 24px 0;
-            border-top: 1px solid rgba(0, 0, 0, 0.12);
+        .partner-images {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 14px;
+            margin: 0 0 28px;
+            align-items: start;
         }
 
-        .partners-future p {
-            max-width: 560px;
-            margin: 0;
-            font-size: 14px;
-            line-height: 1.75;
-            opacity: 0.65;
+        .partner-images img {
+            display: block;
+            width: 100%;
+            height: auto;
+            object-fit: contain;
         }
 
         /* WORK WITH US */
@@ -442,7 +445,7 @@
             }
 
             .partner-country h2 {
-                font-size: 28px;
+                font-size: 29px;
             }
 
             .partner-property {
@@ -484,13 +487,13 @@
             }
 
             .partners-boats {
-                margin-top: 45px;
-                padding-top: 38px;
+                margin-top: 55px;
+                padding: 40px 20px 0;
             }
 
             .partners-future {
-                margin-top: 50px;
-                padding: 38px 20px 0;
+                margin-top: 55px;
+                padding: 40px 20px 0;
             }
 
             .partners-work {
@@ -635,7 +638,7 @@
 
 
     <!-- =================================================
-         ASIA
+         ASIA — HOTELS & STAYS
     ================================================== -->
 
     <section class="partners-region">
@@ -644,19 +647,9 @@
             Asia
         </h2>
 
-
         <h3 class="partners-subheading">
             Hotels &amp; Stays
         </h3>
-
-
-        <div class="partner-images">
-
-            <img src="maldives5.jpeg" alt="Maldives">
-
-            <img src="java31.jpeg" alt="Java">
-
-        </div>
 
 
         <!-- =================================================
@@ -684,13 +677,9 @@
         </div>
 
 
-        <!-- HONG KONG HOTEL PROFILES -->
-
         <section class="java-hotel-profiles" id="hong-kong-hotels">
 
-            <h3 class="partners-subheading">
-                A Closer Look
-            </h3>
+            <h3 class="partners-subheading">A Closer Look</h3>
 
             <p class="java-profiles-intro">
                 Two hotels we have enjoyed staying at on our
@@ -700,14 +689,11 @@
                 well-positioned base in the heart of Central.
             </p>
 
-
             <article class="java-hotel-profile" id="the-pottinger-hong-kong">
 
                 <h3>The Pottinger Hong Kong</h3>
 
-                <div class="java-hotel-location">
-                    Central · Hong Kong
-                </div>
+                <div class="java-hotel-location">Central · Hong Kong</div>
 
                 <p>
                     The Pottinger is another Hong Kong hotel
@@ -738,9 +724,7 @@
                 <a class="java-hotel-link"
                    href="https://www.sino-hotels.com/en/hk/the-pottinger-hong-kong"
                    target="_blank"
-                   rel="noopener">
-                    Hotel Website
-                </a>
+                   rel="noopener">Hotel Website</a>
 
                 <a class="java-hotel-link" href="hongkong.html">
                     Read the Hong Kong Edition
@@ -748,14 +732,11 @@
 
             </article>
 
-
             <article class="java-hotel-profile" id="the-hari-hong-kong">
 
                 <h3>The Hari Hong Kong</h3>
 
-                <div class="java-hotel-location">
-                    Wan Chai · Hong Kong
-                </div>
+                <div class="java-hotel-location">Wan Chai · Hong Kong</div>
 
                 <p>
                     The Hari is a hotel we really enjoy staying at.
@@ -782,9 +763,7 @@
                 <a class="java-hotel-link"
                    href="https://www.thehari.com/hong-kong/"
                    target="_blank"
-                   rel="noopener">
-                    Hotel Website
-                </a>
+                   rel="noopener">Hotel Website</a>
 
                 <a class="java-hotel-link" href="hongkong.html">
                     Read the Hong Kong Edition
@@ -834,13 +813,9 @@
         </div>
 
 
-        <!-- JAVA HOTEL PROFILES -->
-
         <section class="java-hotel-profiles" id="java-hotels">
 
-            <h3 class="partners-subheading">
-                A Closer Look
-            </h3>
+            <h3 class="partners-subheading">A Closer Look</h3>
 
             <p class="java-profiles-intro">
                 Four properties that shaped our time in Central Java.
@@ -849,7 +824,6 @@
                 each offers a different way to experience this part
                 of the island.
             </p>
-
 
             <article class="java-hotel-profile" id="le-temple">
 
@@ -879,16 +853,13 @@
                 <a class="java-hotel-link"
                    href="https://hotel-le-temple.com/"
                    target="_blank"
-                   rel="noopener">
-                    Hotel Website
-                </a>
+                   rel="noopener">Hotel Website</a>
 
                 <a class="java-hotel-link" href="java.html">
                     Read the Java Edition
                 </a>
 
             </article>
-
 
             <article class="java-hotel-profile" id="mesastila">
 
@@ -919,16 +890,13 @@
                 <a class="java-hotel-link"
                    href="https://www.mesahotelsandresorts.com/mesastila/"
                    target="_blank"
-                   rel="noopener">
-                    Hotel Website
-                </a>
+                   rel="noopener">Hotel Website</a>
 
                 <a class="java-hotel-link" href="java.html">
                     Read the Java Edition
                 </a>
 
             </article>
-
 
             <article class="java-hotel-profile" id="amanjiwo">
 
@@ -959,16 +927,13 @@
                 <a class="java-hotel-link"
                    href="https://www.aman.com/resorts/amanjiwo"
                    target="_blank"
-                   rel="noopener">
-                    Hotel Website
-                </a>
+                   rel="noopener">Hotel Website</a>
 
                 <a class="java-hotel-link" href="java.html">
                     Read the Java Edition
                 </a>
 
             </article>
-
 
             <article class="java-hotel-profile" id="plataran-borobudur">
 
@@ -996,9 +961,7 @@
                 <a class="java-hotel-link"
                    href="https://plataran.com/property/plataran-borobudur/"
                    target="_blank"
-                   rel="noopener">
-                    Hotel Website
-                </a>
+                   rel="noopener">Hotel Website</a>
 
                 <a class="java-hotel-link" href="java.html">
                     Read the Java Edition
@@ -1026,14 +989,9 @@
 
         </div>
 
-
-        <!-- KOMODO HOTEL PROFILE -->
-
         <section class="java-hotel-profiles" id="komodo-hotels">
 
-            <h3 class="partners-subheading">
-                A Closer Look
-            </h3>
+            <h3 class="partners-subheading">A Closer Look</h3>
 
             <p class="java-profiles-intro">
                 Labuan Bajo was our starting point for exploring
@@ -1041,7 +999,6 @@
                 base before heading out to experience the islands
                 from the water.
             </p>
-
 
             <article class="java-hotel-profile" id="ayana-komodo">
 
@@ -1107,14 +1064,9 @@
 
         </div>
 
-
-        <!-- CAMBODIA HOTEL PROFILES -->
-
         <section class="java-hotel-profiles" id="cambodia-hotels">
 
-            <h3 class="partners-subheading">
-                A Closer Look
-            </h3>
+            <h3 class="partners-subheading">A Closer Look</h3>
 
             <p class="java-profiles-intro">
                 We stayed at two very different hotels in Siem Reap.
@@ -1125,14 +1077,11 @@
                 particularly enjoyable.
             </p>
 
-
             <article class="java-hotel-profile" id="navutu-dreams-cambodia">
 
                 <h3>Navutu Dreams</h3>
 
-                <div class="java-hotel-location">
-                    Siem Reap · Cambodia
-                </div>
+                <div class="java-hotel-location">Siem Reap · Cambodia</div>
 
                 <p>
                     Navutu Dreams was our bargain pick in Siem Reap,
@@ -1164,9 +1113,7 @@
                 <a class="java-hotel-link"
                    href="https://www.navutudreams.com/"
                    target="_blank"
-                   rel="noopener">
-                    Hotel Website
-                </a>
+                   rel="noopener">Hotel Website</a>
 
                 <a class="java-hotel-link" href="cambodia.html">
                     Read the Cambodia Edition
@@ -1174,14 +1121,11 @@
 
             </article>
 
-
             <article class="java-hotel-profile" id="raffles-grand-hotel-cambodia">
 
                 <h3>Raffles Grand Hotel d'Angkor</h3>
 
-                <div class="java-hotel-location">
-                    Siem Reap · Cambodia
-                </div>
+                <div class="java-hotel-location">Siem Reap · Cambodia</div>
 
                 <p>
                     We chose Raffles partly because we know
@@ -1217,9 +1161,7 @@
                 <a class="java-hotel-link"
                    href="https://www.raffles.com/siem-reap/"
                    target="_blank"
-                   rel="noopener">
-                    Hotel Website
-                </a>
+                   rel="noopener">Hotel Website</a>
 
                 <a class="java-hotel-link" href="cambodia.html">
                     Read the Cambodia Edition
@@ -1261,14 +1203,9 @@
 
         </div>
 
-
-        <!-- VIETNAM HOTEL PROFILES -->
-
         <section class="java-hotel-profiles" id="vietnam-hotels">
 
-            <h3 class="partners-subheading">
-                A Closer Look
-            </h3>
+            <h3 class="partners-subheading">A Closer Look</h3>
 
             <p class="java-profiles-intro">
                 Our time in Vietnam took us from Hanoi and the
@@ -1281,7 +1218,6 @@
                 Sai Gon offered a practical and comfortable
                 base for exploring the city.
             </p>
-
 
             <article class="java-hotel-profile" id="la-sinfonia-del-rey">
 
@@ -1331,9 +1267,7 @@
                 <a class="java-hotel-link"
                    href="https://lasinfoniadelrey.com/"
                    target="_blank"
-                   rel="noopener">
-                    Hotel Website
-                </a>
+                   rel="noopener">Hotel Website</a>
 
                 <a class="java-hotel-link" href="hanoi.html">
                     Read the Hanoi &amp; Bai Tu Long Bay Edition
@@ -1341,14 +1275,11 @@
 
             </article>
 
-
             <article class="java-hotel-profile" id="grand-signature-hoi-an">
 
                 <h3>Grand Signature Resort by M Village</h3>
 
-                <div class="java-hotel-location">
-                    Hoi An · Vietnam
-                </div>
+                <div class="java-hotel-location">Hoi An · Vietnam</div>
 
                 <p>
                     Grand Signature was a real highlight of our
@@ -1396,18 +1327,13 @@
                 <a class="java-hotel-link"
                    href="https://www.m village.com/"
                    target="_blank"
-                   rel="noopener">
-                    Hotel Website
-                </a>
+                   rel="noopener">Hotel Website</a>
 
                 <a class="java-hotel-link" href="vietnam.html">
                     Read the Vietnam Edition
                 </a>
 
             </article>
-
-
-            <!-- HO CHI MINH CITY HOTEL PROFILE -->
 
             <article class="java-hotel-profile" id="partner-fusion-suites-saigon">
 
@@ -1475,14 +1401,9 @@
 
         </div>
 
-
-        <!-- JAPAN HOTEL PROFILES -->
-
         <section class="java-hotel-profiles" id="japan-hotels">
 
-            <h3 class="partners-subheading">
-                A Closer Look
-            </h3>
+            <h3 class="partners-subheading">A Closer Look</h3>
 
             <p class="java-profiles-intro">
                 Our time in Japan took us from the energy and
@@ -1492,14 +1413,11 @@
                 stays helped shape the experience.
             </p>
 
-
             <article class="java-hotel-profile" id="park-hyatt-tokyo">
 
                 <h3>Park Hyatt Tokyo</h3>
 
-                <div class="java-hotel-location">
-                    Shinjuku · Tokyo · Japan
-                </div>
+                <div class="java-hotel-location">Shinjuku · Tokyo · Japan</div>
 
                 <p>
                     We stayed at Park Hyatt Tokyo and thoroughly
@@ -1526,16 +1444,13 @@
                 <a class="java-hotel-link"
                    href="https://www.parkhyatttokyo.com/"
                    target="_blank"
-                   rel="noopener">
-                    Hotel Website
-                </a>
+                   rel="noopener">Hotel Website</a>
 
                 <a class="java-hotel-link" href="japan.html">
                     Read the Japan Edition
                 </a>
 
             </article>
-
 
             <article class="java-hotel-profile" id="fuji-marriott-lake-yamanaka">
 
@@ -1574,9 +1489,7 @@
                 <a class="java-hotel-link"
                    href="https://www.marriott.com/en-us/hotels/mmjfj-fuji-marriott-hotel-lake-yamanaka/overview/"
                    target="_blank"
-                   rel="noopener">
-                    Hotel Website
-                </a>
+                   rel="noopener">Hotel Website</a>
 
                 <a class="java-hotel-link" href="japan.html">
                     Read the Japan Edition
@@ -1625,14 +1538,9 @@
 
         </div>
 
-
-        <!-- LOMBOK HOTEL PROFILES -->
-
         <section class="java-hotel-profiles" id="lombok-hotels">
 
-            <h3 class="partners-subheading">
-                A Closer Look
-            </h3>
+            <h3 class="partners-subheading">A Closer Look</h3>
 
             <p class="java-profiles-intro">
                 Lombok gave us some of our favourite stays of the
@@ -1643,14 +1551,11 @@
                 such a memorable part of our time in Indonesia.
             </p>
 
-
             <article class="java-hotel-profile" id="lobster-bay">
 
                 <h3>Lobster Bay</h3>
 
-                <div class="java-hotel-location">
-                    Lombok · Indonesia
-                </div>
+                <div class="java-hotel-location">Lombok · Indonesia</div>
 
                 <p>
                     Lobster Bay was one of those places that
@@ -1685,14 +1590,11 @@
 
             </article>
 
-
             <article class="java-hotel-profile" id="segara-lombok">
 
                 <h3>Segara</h3>
 
-                <div class="java-hotel-location">
-                    Lombok · Indonesia
-                </div>
+                <div class="java-hotel-location">Lombok · Indonesia</div>
 
                 <p>
                     Segara is a small bungalow property that
@@ -1722,14 +1624,11 @@
 
             </article>
 
-
             <article class="java-hotel-profile" id="the-oberoi-lombok">
 
                 <h3>The Oberoi</h3>
 
-                <div class="java-hotel-location">
-                    Lombok · Indonesia
-                </div>
+                <div class="java-hotel-location">Lombok · Indonesia</div>
 
                 <p>
                     We used The Oberoi as our base for exploring
@@ -1755,7 +1654,6 @@
                 </a>
 
             </article>
-
 
             <article class="java-hotel-profile" id="pondok-santi">
 
@@ -1821,14 +1719,9 @@
 
         </div>
 
-
-        <!-- KOH LANTA HOTEL PROFILE -->
-
         <section class="java-hotel-profiles" id="koh-lanta-hotels">
 
-            <h3 class="partners-subheading">
-                A Closer Look
-            </h3>
+            <h3 class="partners-subheading">A Closer Look</h3>
 
             <p class="java-profiles-intro">
                 Koh Lanta gave us a memorable family stay at
@@ -1838,14 +1731,11 @@
                 Andaman Sea providing a beautiful backdrop.
             </p>
 
-
             <article class="java-hotel-profile" id="partner-pimalai-koh-lanta">
 
                 <h3>Pimalai Resort &amp; Spa</h3>
 
-                <div class="java-hotel-location">
-                    Koh Lanta · Thailand
-                </div>
+                <div class="java-hotel-location">Koh Lanta · Thailand</div>
 
                 <p>
                     Pimalai was a wonderful family stay on
@@ -1917,14 +1807,9 @@
 
         </div>
 
-
-        <!-- PHUKET HOTEL PROFILES -->
-
         <section class="java-hotel-profiles" id="phuket-hotels">
 
-            <h3 class="partners-subheading">
-                A Closer Look
-            </h3>
+            <h3 class="partners-subheading">A Closer Look</h3>
 
             <p class="java-profiles-intro">
                 Phuket is an easy escape from Singapore and somewhere
@@ -1934,7 +1819,6 @@
                 Kamala is one of our favourite bases, with the beach
                 and its surrounding beach bars close at hand.
             </p>
-
 
             <article class="java-hotel-profile" id="intercontinental-phuket">
 
@@ -1975,7 +1859,6 @@
 
             </article>
 
-
             <article class="java-hotel-profile" id="cape-sienna-phuket">
 
                 <h3>Cape Sienna</h3>
@@ -1998,7 +1881,6 @@
                 </a>
 
             </article>
-
 
             <article class="java-hotel-profile" id="rosewood-phuket">
 
@@ -2055,14 +1937,9 @@
 
         </div>
 
-
-        <!-- BANGKOK HOTEL PROFILES -->
-
         <section class="java-hotel-profiles" id="bangkok-hotels">
 
-            <h3 class="partners-subheading">
-                A Closer Look
-            </h3>
+            <h3 class="partners-subheading">A Closer Look</h3>
 
             <p class="java-profiles-intro">
                 Bangkok was a brilliant family city break for us.
@@ -2071,14 +1948,11 @@
                 Pullman provided a comfortable base for our stay.
             </p>
 
-
             <article class="java-hotel-profile" id="pullman-bangkok">
 
                 <h3>Pullman Bangkok</h3>
 
-                <div class="java-hotel-location">
-                    Bangkok · Thailand
-                </div>
+                <div class="java-hotel-location">Bangkok · Thailand</div>
 
                 <p>
                     We stayed at the Pullman and were very happy
@@ -2141,14 +2015,9 @@
 
         </div>
 
-
-        <!-- PENANG HOTEL PROFILES -->
-
         <section class="java-hotel-profiles" id="penang-hotels">
 
-            <h3 class="partners-subheading">
-                A Closer Look
-            </h3>
+            <h3 class="partners-subheading">A Closer Look</h3>
 
             <p class="java-profiles-intro">
                 George Town is a wonderful city to explore on foot,
@@ -2156,7 +2025,6 @@
                 experience all the more enjoyable. The Blue Mansion
                 gave us a memorable base in the heart of the old town.
             </p>
-
 
             <article class="java-hotel-profile" id="cheong-fatt-tze-blue-mansion">
 
@@ -2229,14 +2097,9 @@
 
         </div>
 
-
-        <!-- KOH SAMUI HOTEL PROFILE -->
-
         <section class="java-hotel-profiles" id="koh-samui-hotels">
 
-            <h3 class="partners-subheading">
-                A Closer Look
-            </h3>
+            <h3 class="partners-subheading">A Closer Look</h3>
 
             <p class="java-profiles-intro">
                 Our time on Koh Samui was centred around the quieter
@@ -2245,14 +2108,11 @@
                 it easy to enjoy some slower days between exploring.
             </p>
 
-
             <article class="java-hotel-profile" id="sarei-samui">
 
                 <h3>Sarei Samui</h3>
 
-                <div class="java-hotel-location">
-                    Koh Samui · Thailand
-                </div>
+                <div class="java-hotel-location">Koh Samui · Thailand</div>
 
                 <p>
                     We enjoyed our stay at Sarei Samui, particularly
@@ -2303,14 +2163,9 @@
 
         </div>
 
-
-        <!-- KOH PHANGAN HOTEL PROFILE -->
-
         <section class="java-hotel-profiles" id="koh-phangan-hotels">
 
-            <h3 class="partners-subheading">
-                A Closer Look
-            </h3>
+            <h3 class="partners-subheading">A Closer Look</h3>
 
             <p class="java-profiles-intro">
                 Koh Phangan formed the next part of our island
@@ -2319,14 +2174,11 @@
                 and discover more of the island by boat and road.
             </p>
 
-
             <article class="java-hotel-profile" id="varivana">
 
                 <h3>Varivana</h3>
 
-                <div class="java-hotel-location">
-                    Koh Phangan · Thailand
-                </div>
+                <div class="java-hotel-location">Koh Phangan · Thailand</div>
 
                 <p>
                     Varivana was our base on Koh Phangan. The island
@@ -2377,14 +2229,9 @@
 
         </div>
 
-
-        <!-- KOH TAO HOTEL PROFILE -->
-
         <section class="java-hotel-profiles" id="koh-tao-hotels">
 
-            <h3 class="partners-subheading">
-                A Closer Look
-            </h3>
+            <h3 class="partners-subheading">A Closer Look</h3>
 
             <p class="java-profiles-intro">
                 Koh Tao brought our Gulf Islands journey to a
@@ -2393,14 +2240,11 @@
                 moving on from the coast.
             </p>
 
-
             <article class="java-hotel-profile" id="heritage-hideaway">
 
                 <h3>The Heritage Hideaway</h3>
 
-                <div class="java-hotel-location">
-                    Koh Tao · Thailand
-                </div>
+                <div class="java-hotel-location">Koh Tao · Thailand</div>
 
                 <p>
                     The Heritage Hideaway was our base on Koh Tao,
@@ -2451,14 +2295,9 @@
 
         </div>
 
-
-        <!-- MALDIVES HOTEL PROFILE -->
-
         <section class="java-hotel-profiles" id="maldives-hotels">
 
-            <h3 class="partners-subheading">
-                A Closer Look
-            </h3>
+            <h3 class="partners-subheading">A Closer Look</h3>
 
             <p class="java-profiles-intro">
                 Our Maldives stay was centred around One&amp;Only
@@ -2466,7 +2305,6 @@
                 beach villa, attentive service and the surrounding
                 Indian Ocean made for a memorable island escape.
             </p>
-
 
             <article class="java-hotel-profile" id="one-only-reethi-rah">
 
@@ -2523,337 +2361,11 @@
 
         </section>
 
-
-        <!-- =================================================
-             BOATS & EXPERIENCES
-        ================================================== -->
-
-        <div class="partners-boats">
-
-            <h3 class="partners-subheading">
-                Boats &amp; Experiences
-            </h3>
-
-            <div class="partner-images">
-
-                <img src="komodohero.jpeg" alt="Komodo">
-
-                <img src="phuket2.jpeg" alt="Phuket">
-
-            </div>
-
-
-            <div class="partner-country">
-
-                <h2>Komodo</h2>
-
-                <div class="partner-property">
-                    <div class="partner-property-name">
-                        <a href="#samara-liveaboard">Samara Liveaboard</a>
-                    </div>
-                    <div class="partner-property-location">Komodo</div>
-                </div>
-
-            </div>
-
-
-            <!-- SAMARA LIVEABOARD PROFILE -->
-
-            <section class="java-hotel-profiles" id="komodo-experiences">
-
-                <h3 class="partners-subheading">
-                    A Closer Look
-                </h3>
-
-                <p class="java-profiles-intro">
-                    For us, the best way to experience Komodo was
-                    to get out on the water. Our three days aboard
-                    Samara became the real highlight of the trip.
-                </p>
-
-                <article class="java-hotel-profile" id="samara-liveaboard">
-
-                    <h3>Samara Liveaboard</h3>
-
-                    <div class="java-hotel-location">
-                        Komodo National Park · Indonesia
-                    </div>
-
-                    <p>
-                        We can't speak highly enough of our time
-                        aboard Samara. The food was excellent,
-                        the staff were fantastic and the whole
-                        operation was exceptionally well looked
-                        after. From the moment we stepped aboard,
-                        everything was taken care of.
-                    </p>
-
-                    <p>
-                        Over three days we explored the islands
-                        and bays, waking up in a different setting
-                        each morning. We saw Komodo dragons,
-                        walked along Pink Beach and climbed
-                        Padar Island. Experiencing the region
-                        from the water gave us a perspective
-                        that would have been difficult to match
-                        on a land-based visit.
-                    </p>
-
-                    <p>
-                        The easy collection directly from AYANA's
-                        own pier also made the change from hotel
-                        to liveaboard completely seamless.
-                    </p>
-
-                    <p>
-                        If we were recommending one experience
-                        for a visit to Komodo, it would be to
-                        spend time out on the water. For us,
-                        Samara was the real highlight.
-                    </p>
-
-                    <a class="java-hotel-link" href="komodo.html">
-                        Read the Komodo Edition
-                    </a>
-
-                </article>
-
-            </section>
-
-
-            <!-- =================================================
-                 BAI TU LONG BAY — VIETNAM
-            ================================================== -->
-
-            <div class="partner-country">
-
-                <h2>Vietnam</h2>
-
-                <div class="partner-property">
-                    <div class="partner-property-name">
-                        <a href="#prince-indochina-boats">Prince by Indochina Boats</a>
-                    </div>
-                    <div class="partner-property-location">Bai Tu Long Bay · Vietnam</div>
-                </div>
-
-            </div>
-
-
-            <!-- PRINCE BY INDOCHINA BOATS PROFILE -->
-
-            <section class="java-hotel-profiles" id="vietnam-experiences">
-
-                <h3 class="partners-subheading">
-                    A Closer Look
-                </h3>
-
-                <p class="java-profiles-intro">
-                    Beyond Hanoi, we spent two days exploring
-                    Bai Tu Long Bay aboard the Prince. It was
-                    a memorable way to experience a quieter
-                    stretch of this extraordinary coastline.
-                </p>
-
-                <article class="java-hotel-profile" id="prince-indochina-boats">
-
-                    <h3>Prince by Indochina Boats</h3>
-
-                    <div class="java-hotel-location">
-                        Bai Tu Long Bay · Vietnam
-                    </div>
-
-                    <p>
-                        Our two days aboard the Prince were
-                        a highlight of our time in Vietnam.
-                        Bai Tu Long Bay offered a quieter
-                        experience than the better-known
-                        parts of the region, with limestone
-                        cliffs rising out of emerald water
-                        and a real sense of space as we
-                        travelled through the bay.
-                    </p>
-
-                    <p>
-                        We enjoyed time on a quiet beach,
-                        went canoeing and made the most
-                        of the scenery from the boat.
-                        There was plenty of food throughout
-                        the trip, and the whole experience
-                        gave us the chance to slow down
-                        and enjoy the landscape.
-                    </p>
-
-                    <p>
-                        I even attempted to sleep out on
-                        deck under the stars. Unfortunately,
-                        the rain had other ideas and I
-                        retreated to the cabin. It was
-                        still a lovely part of the experience
-                        and one of those small travel
-                        moments that stays with you.
-                    </p>
-
-                    <p>
-                        For anyone visiting northern Vietnam,
-                        we would recommend looking beyond
-                        the busiest parts of the bay.
-                        Bai Tu Long was a beautiful place
-                        to explore, and experiencing it
-                        aboard the Prince made the trip
-                        particularly memorable.
-                    </p>
-
-                    <a class="java-hotel-link" href="hanoi.html">
-                        Read the Hanoi &amp; Bai Tu Long Bay Edition
-                    </a>
-
-                </article>
-
-            </section>
-
-
-            <!-- =================================================
-                 PHUKET EXPERIENCES
-            ================================================== -->
-
-            <div class="partner-country">
-
-                <h2>Phuket</h2>
-
-                <div class="partner-property">
-                    <div class="partner-property-name">
-                        <a href="phuket.html">Tiger Marine</a>
-                    </div>
-                    <div class="partner-property-location">Phuket · Thailand</div>
-                </div>
-
-                <div class="partner-property">
-                    <div class="partner-property-name">
-                        <a href="phuket.html">Café del Mar</a>
-                    </div>
-                    <div class="partner-property-location">Kamala Beach · Phuket</div>
-                </div>
-
-                <div class="partner-property">
-                    <div class="partner-property-name">
-                        <a href="phuket.html">Baan Rim Pa</a>
-                    </div>
-                    <div class="partner-property-location">Patong · Phuket</div>
-                </div>
-
-            </div>
-
-
-            <!-- PHUKET EXPERIENCES PROFILE -->
-
-            <section class="java-hotel-profiles" id="phuket-experiences">
-
-                <h3 class="partners-subheading">
-                    A Closer Look
-                </h3>
-
-                <p class="java-profiles-intro">
-                    Phuket is as much about what happens beyond
-                    the hotel as where you stay. For us, the
-                    island's appeal lies in its beach life,
-                    food, music and the opportunity to explore
-                    the coastline and nearby islands by boat.
-                </p>
-
-                <article class="java-hotel-profile" id="phuket-boat-days">
-
-                    <h3>Out on the Water</h3>
-
-                    <div class="java-hotel-location">
-                        Phuket · Thailand
-                    </div>
-
-                    <p>
-                        One of the highlights of our time in
-                        Phuket was getting out on a day boat
-                        to explore the nearby national park.
-                        We spent time discovering the caves
-                        and coastline, with opportunities
-                        to swim in beautifully clear water.
-                    </p>
-
-                    <p>
-                        It is an entirely different way to
-                        experience Phuket and a welcome change
-                        from spending all your time on the beach.
-                        For us, getting out on the water is
-                        an essential part of a visit.
-                    </p>
-
-                    <a class="java-hotel-link" href="phuket.html">
-                        Read the Phuket Edition
-                    </a>
-
-                </article>
-
-
-                <article class="java-hotel-profile" id="cafe-del-mar-phuket">
-
-                    <h3>Café del Mar</h3>
-
-                    <div class="java-hotel-location">
-                        Kamala Beach · Phuket · Thailand
-                    </div>
-
-                    <p>
-                        Café del Mar is one of the places that
-                        gives this part of Phuket its atmosphere.
-                        We enjoy the DJs and the music, particularly
-                        as the day moves towards evening.
-                    </p>
-
-                    <p>
-                        It has become part of the appeal of
-                        staying around Kamala for us: beach
-                        days, good food and somewhere nearby
-                        to enjoy music and a lively evening
-                        without having to travel far.
-                    </p>
-
-                    <a class="java-hotel-link" href="phuket.html">
-                        Read the Phuket Edition
-                    </a>
-
-                </article>
-
-
-                <article class="java-hotel-profile" id="baan-rim-pa-phuket">
-
-                    <h3>Baan Rim Pa</h3>
-
-                    <div class="java-hotel-location">
-                        Phuket · Thailand
-                    </div>
-
-                    <p>
-                        Baan Rim Pa is one of the restaurants
-                        we associate with Phuket. Its Thai food
-                        and position overlooking the sea make
-                        it a memorable dining setting and
-                        a good reason to make time for an
-                        evening away from the beach.
-                    </p>
-
-                    <a class="java-hotel-link" href="phuket.html">
-                        Read the Phuket Edition
-                    </a>
-
-                </article>
-
-            </section>
-
-        </div>
-
     </section>
 
 
     <!-- =================================================
-         EUROPE & MIDDLE EAST
+         EUROPE & MIDDLE EAST — HOTELS & STAYS
     ================================================== -->
 
     <section class="partners-future">
@@ -2866,11 +2378,6 @@
             A growing collection of hotels, villas, boats and
             experiences from further afield.
         </p>
-
-
-        <!-- =================================================
-             DUBAI & RAS AL KHAIMAH
-        ================================================== -->
 
         <div class="partner-country">
 
@@ -2892,14 +2399,9 @@
 
         </div>
 
-
-        <!-- DUBAI & RAS AL KHAIMAH HOTEL PROFILES -->
-
         <section class="java-hotel-profiles" id="dubai-hotels">
 
-            <h3 class="partners-subheading">
-                A Closer Look
-            </h3>
+            <h3 class="partners-subheading">A Closer Look</h3>
 
             <p class="java-profiles-intro">
                 Our time in the Emirates brought together two
@@ -2908,7 +2410,6 @@
                 by a change of pace in the desert landscape
                 of Ras Al Khaimah.
             </p>
-
 
             <article class="java-hotel-profile" id="one-only-royal-mirage">
 
@@ -2940,7 +2441,6 @@
                 </a>
 
             </article>
-
 
             <article class="java-hotel-profile" id="al-wadi-desert">
 
@@ -2988,6 +2488,315 @@
 
                 <a class="java-hotel-link" href="dubai.html">
                     Read the Dubai Edition
+                </a>
+
+            </article>
+
+        </section>
+
+    </section>
+
+
+    <!-- =================================================
+         BOATS & EXPERIENCES — FINAL COLLECTION
+    ================================================== -->
+
+    <section class="partners-boats" id="boats-experiences">
+
+        <h2 class="region-heading">
+            Boats &amp; Experiences
+        </h2>
+
+        <div class="partner-images">
+
+            <img src="komodohero.jpeg" alt="Komodo">
+
+            <img src="phuket2.jpeg" alt="Phuket">
+
+        </div>
+
+
+        <!-- =================================================
+             KOMODO
+        ================================================== -->
+
+        <div class="partner-country">
+
+            <h2>Komodo</h2>
+
+            <div class="partner-property">
+                <div class="partner-property-name">
+                    <a href="#samara-liveaboard">Samara Liveaboard</a>
+                </div>
+                <div class="partner-property-location">Komodo</div>
+            </div>
+
+        </div>
+
+        <section class="java-hotel-profiles" id="komodo-experiences">
+
+            <h3 class="partners-subheading">A Closer Look</h3>
+
+            <p class="java-profiles-intro">
+                For us, the best way to experience Komodo was
+                to get out on the water. Our three days aboard
+                Samara became the real highlight of the trip.
+            </p>
+
+            <article class="java-hotel-profile" id="samara-liveaboard">
+
+                <h3>Samara Liveaboard</h3>
+
+                <div class="java-hotel-location">
+                    Komodo National Park · Indonesia
+                </div>
+
+                <p>
+                    We can't speak highly enough of our time
+                    aboard Samara. The food was excellent,
+                    the staff were fantastic and the whole
+                    operation was exceptionally well looked
+                    after. From the moment we stepped aboard,
+                    everything was taken care of.
+                </p>
+
+                <p>
+                    Over three days we explored the islands
+                    and bays, waking up in a different setting
+                    each morning. We saw Komodo dragons,
+                    walked along Pink Beach and climbed
+                    Padar Island. Experiencing the region
+                    from the water gave us a perspective
+                    that would have been difficult to match
+                    on a land-based visit.
+                </p>
+
+                <p>
+                    The easy collection directly from AYANA's
+                    own pier also made the change from hotel
+                    to liveaboard completely seamless.
+                </p>
+
+                <p>
+                    If we were recommending one experience
+                    for a visit to Komodo, it would be to
+                    spend time out on the water. For us,
+                    Samara was the real highlight.
+                </p>
+
+                <a class="java-hotel-link" href="komodo.html">
+                    Read the Komodo Edition
+                </a>
+
+            </article>
+
+        </section>
+
+
+        <!-- =================================================
+             BAI TU LONG BAY — VIETNAM
+        ================================================== -->
+
+        <div class="partner-country">
+
+            <h2>Vietnam</h2>
+
+            <div class="partner-property">
+                <div class="partner-property-name">
+                    <a href="#prince-indochina-boats">Prince by Indochina Boats</a>
+                </div>
+                <div class="partner-property-location">Bai Tu Long Bay · Vietnam</div>
+            </div>
+
+        </div>
+
+        <section class="java-hotel-profiles" id="vietnam-experiences">
+
+            <h3 class="partners-subheading">A Closer Look</h3>
+
+            <p class="java-profiles-intro">
+                Beyond Hanoi, we spent two days exploring
+                Bai Tu Long Bay aboard the Prince. It was
+                a memorable way to experience a quieter
+                stretch of this extraordinary coastline.
+            </p>
+
+            <article class="java-hotel-profile" id="prince-indochina-boats">
+
+                <h3>Prince by Indochina Boats</h3>
+
+                <div class="java-hotel-location">
+                    Bai Tu Long Bay · Vietnam
+                </div>
+
+                <p>
+                    Our two days aboard the Prince were
+                    a highlight of our time in Vietnam.
+                    Bai Tu Long Bay offered a quieter
+                    experience than the better-known
+                    parts of the region, with limestone
+                    cliffs rising out of emerald water
+                    and a real sense of space as we
+                    travelled through the bay.
+                </p>
+
+                <p>
+                    We enjoyed time on a quiet beach,
+                    went canoeing and made the most
+                    of the scenery from the boat.
+                    There was plenty of food throughout
+                    the trip, and the whole experience
+                    gave us the chance to slow down
+                    and enjoy the landscape.
+                </p>
+
+                <p>
+                    I even attempted to sleep out on
+                    deck under the stars. Unfortunately,
+                    the rain had other ideas and I
+                    retreated to the cabin. It was
+                    still a lovely part of the experience
+                    and one of those small travel
+                    moments that stays with you.
+                </p>
+
+                <p>
+                    For anyone visiting northern Vietnam,
+                    we would recommend looking beyond
+                    the busiest parts of the bay.
+                    Bai Tu Long was a beautiful place
+                    to explore, and experiencing it
+                    aboard the Prince made the trip
+                    particularly memorable.
+                </p>
+
+                <a class="java-hotel-link" href="hanoi.html">
+                    Read the Hanoi &amp; Bai Tu Long Bay Edition
+                </a>
+
+            </article>
+
+        </section>
+
+
+        <!-- =================================================
+             PHUKET EXPERIENCES
+        ================================================== -->
+
+        <div class="partner-country">
+
+            <h2>Phuket</h2>
+
+            <div class="partner-property">
+                <div class="partner-property-name">
+                    <a href="phuket.html">Tiger Marine</a>
+                </div>
+                <div class="partner-property-location">Phuket · Thailand</div>
+            </div>
+
+            <div class="partner-property">
+                <div class="partner-property-name">
+                    <a href="phuket.html">Café del Mar</a>
+                </div>
+                <div class="partner-property-location">Kamala Beach · Phuket</div>
+            </div>
+
+            <div class="partner-property">
+                <div class="partner-property-name">
+                    <a href="phuket.html">Baan Rim Pa</a>
+                </div>
+                <div class="partner-property-location">Patong · Phuket</div>
+            </div>
+
+        </div>
+
+        <section class="java-hotel-profiles" id="phuket-experiences">
+
+            <h3 class="partners-subheading">A Closer Look</h3>
+
+            <p class="java-profiles-intro">
+                Phuket is as much about what happens beyond
+                the hotel as where you stay. For us, the
+                island's appeal lies in its beach life,
+                food, music and the opportunity to explore
+                the coastline and nearby islands by boat.
+            </p>
+
+            <article class="java-hotel-profile" id="phuket-boat-days">
+
+                <h3>Out on the Water</h3>
+
+                <div class="java-hotel-location">Phuket · Thailand</div>
+
+                <p>
+                    One of the highlights of our time in
+                    Phuket was getting out on a day boat
+                    to explore the nearby national park.
+                    We spent time discovering the caves
+                    and coastline, with opportunities
+                    to swim in beautifully clear water.
+                </p>
+
+                <p>
+                    It is an entirely different way to
+                    experience Phuket and a welcome change
+                    from spending all your time on the beach.
+                    For us, getting out on the water is
+                    an essential part of a visit.
+                </p>
+
+                <a class="java-hotel-link" href="phuket.html">
+                    Read the Phuket Edition
+                </a>
+
+            </article>
+
+            <article class="java-hotel-profile" id="cafe-del-mar-phuket">
+
+                <h3>Café del Mar</h3>
+
+                <div class="java-hotel-location">
+                    Kamala Beach · Phuket · Thailand
+                </div>
+
+                <p>
+                    Café del Mar is one of the places that
+                    gives this part of Phuket its atmosphere.
+                    We enjoy the DJs and the music, particularly
+                    as the day moves towards evening.
+                </p>
+
+                <p>
+                    It has become part of the appeal of
+                    staying around Kamala for us: beach
+                    days, good food and somewhere nearby
+                    to enjoy music and a lively evening
+                    without having to travel far.
+                </p>
+
+                <a class="java-hotel-link" href="phuket.html">
+                    Read the Phuket Edition
+                </a>
+
+            </article>
+
+            <article class="java-hotel-profile" id="baan-rim-pa-phuket">
+
+                <h3>Baan Rim Pa</h3>
+
+                <div class="java-hotel-location">Phuket · Thailand</div>
+
+                <p>
+                    Baan Rim Pa is one of the restaurants
+                    we associate with Phuket. Its Thai food
+                    and position overlooking the sea make
+                    it a memorable dining setting and
+                    a good reason to make time for an
+                    evening away from the beach.
+                </p>
+
+                <a class="java-hotel-link" href="phuket.html">
+                    Read the Phuket Edition
                 </a>
 
             </article>

@@ -673,8 +673,17 @@
         object-position:center;
     }
 
+    /* MOBILE HERO GRADIENT — MATCHES KOMODO / JAVA */
     .ca-opening-hero::after {
-        height:45%;
+        height:100%;
+        background:linear-gradient(
+            to bottom,
+            rgba(17,16,15,0.10) 0%,
+            transparent 25%,
+            rgba(17,16,15,0.18) 65%,
+            rgba(17,16,15,0.78) 88%,
+            var(--bg) 100%
+        );
     }
 
     .ca-opening-hero .edition-hero-overlay {

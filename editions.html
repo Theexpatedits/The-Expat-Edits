@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -65,7 +66,7 @@
 
 
 <!-- =====================================================
-     FIXED HEADER
+     STANDARD SITE HEADER
 ====================================================== -->
 
 <header class="site-header">
@@ -73,7 +74,7 @@
     <div class="site-header-inner">
 
         <a
-            href="./index.html"
+            href="index.html"
             class="site-logo"
         >
             THE EXPAT EDITS
@@ -82,20 +83,24 @@
 
         <nav class="site-nav">
 
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="about.html">
+                About
+            </a>
+
             <a href="editions.html">
                 Editions
             </a>
 
-            <a href="#journal">
+            <a href="journal.html">
                 Journal
             </a>
 
-            <a href="#map">
-                Map
-            </a>
-
-            <a href="#about">
-                About
+            <a href="partners.html">
+                Partners
             </a>
 
         </nav>
@@ -105,6 +110,8 @@
             class="menu-toggle"
             type="button"
             aria-label="Open navigation"
+            aria-expanded="false"
+            aria-controls="mobile-navigation"
         >
 
             <span></span>
@@ -114,6 +121,37 @@
         </button>
 
     </div>
+
+
+    <!-- MOBILE NAVIGATION -->
+
+    <nav
+        class="mobile-nav"
+        id="mobile-navigation"
+        aria-label="Mobile navigation"
+    >
+
+        <a href="index.html">
+            Home
+        </a>
+
+        <a href="about.html">
+            About
+        </a>
+
+        <a href="editions.html">
+            Editions
+        </a>
+
+        <a href="journal.html">
+            Journal
+        </a>
+
+        <a href="partners.html">
+            Partners
+        </a>
+
+    </nav>
 
 </header>
 
@@ -722,136 +760,132 @@
                 </a>
 
 
-<!-- =====================================
 
-     HANOI & BAI TU LONG BAY
-
-====================================== -->
-
-<a
-
-    href="hanoi.html"
-
-    class="edition-archive-card"
-
->
-
-    <div class="edition-archive-image">
-
-        <img
-
-            src="hanoihero.jpeg"
-
-            alt="Hanoi, Vietnam"
-
-        >
-
-    </div>
-
-    <div class="edition-archive-content">
-
-        <p class="edition-archive-country">
-
-            VIETNAM
-
-        </p>
-
-        <h3>
-
-            Hanoi &amp; Bai Tu Long Bay
-
-        </h3>
-
-        <p class="edition-archive-description">
-
-            Rooftop dining, Vietnamese street life and a quieter journey through limestone karsts and emerald waters.
-
-        </p>
-
-        <span class="edition-archive-link">
-
-            Explore Edition →
-
-        </span>
-
-    </div>
-
-</a>
                 <!-- =====================================
-     MALDIVES
-====================================== -->
+                     HANOI & BAI TU LONG BAY
+                ====================================== -->
 
-<a
-    href="maldives.html"
-    class="edition-archive-card"
->
+                <a
+                    href="hanoi.html"
+                    class="edition-archive-card"
+                >
 
-    <div class="edition-archive-image">
+                    <div class="edition-archive-image">
 
-        <img
-            src="maldiveshero.jpeg"
-            alt="Maldives"
-        >
+                        <img
+                            src="hanoihero.jpeg"
+                            alt="Hanoi, Vietnam"
+                        >
 
-    </div>
+                    </div>
 
-    <div class="edition-archive-content">
+                    <div class="edition-archive-content">
 
-        <p class="edition-archive-country">
-            MALDIVES
-        </p>
+                        <p class="edition-archive-country">
+                            VIETNAM
+                        </p>
 
-        <h3>
-            Maldives
-        </h3>
+                        <h3>
+                            Hanoi &amp; Bai Tu Long Bay
+                        </h3>
 
-        <p class="edition-archive-description">
-            Island life, wildlife and the Indian Ocean.
-        </p>
+                        <p class="edition-archive-description">
+                            Rooftop dining, Vietnamese street life and a quieter journey through limestone karsts and emerald waters.
+                        </p>
 
-        <span class="edition-archive-link">
-            Explore Edition →
-        </span>
+                        <span class="edition-archive-link">
+                            Explore Edition →
+                        </span>
 
-    </div>
+                    </div>
 
-</a>
-<a
-    href="dubai.html"
-    class="edition-archive-card"
->
-
-    <div class="edition-archive-image">
-
-        <img
-            src="dubaihero.png"
-            alt="Dubai"
-        >
-
-    </div>
+                </a>
 
 
-    <div class="edition-archive-content">
 
-        <p class="edition-archive-country">
-            UNITED ARAB EMIRATES
-        </p>
+                <!-- =====================================
+                     MALDIVES
+                ====================================== -->
 
-        <h3>
-            Dubai
-        </h3>
+                <a
+                    href="maldives.html"
+                    class="edition-archive-card"
+                >
 
-        <p class="edition-archive-description">
-            Beyond the skyline — desert adventures, wildlife and family experiences.
-        </p>
+                    <div class="edition-archive-image">
 
-        <span class="edition-archive-link">
-            Explore Edition →
-        </span>
+                        <img
+                            src="maldiveshero.jpeg"
+                            alt="Maldives"
+                        >
 
-    </div>
+                    </div>
 
-</a>
+                    <div class="edition-archive-content">
+
+                        <p class="edition-archive-country">
+                            MALDIVES
+                        </p>
+
+                        <h3>
+                            Maldives
+                        </h3>
+
+                        <p class="edition-archive-description">
+                            Island life, wildlife and the Indian Ocean.
+                        </p>
+
+                        <span class="edition-archive-link">
+                            Explore Edition →
+                        </span>
+
+                    </div>
+
+                </a>
+
+
+
+                <!-- =====================================
+                     DUBAI
+                ====================================== -->
+
+                <a
+                    href="dubai.html"
+                    class="edition-archive-card"
+                >
+
+                    <div class="edition-archive-image">
+
+                        <img
+                            src="dubaihero.png"
+                            alt="Dubai"
+                        >
+
+                    </div>
+
+                    <div class="edition-archive-content">
+
+                        <p class="edition-archive-country">
+                            UNITED ARAB EMIRATES
+                        </p>
+
+                        <h3>
+                            Dubai
+                        </h3>
+
+                        <p class="edition-archive-description">
+                            Beyond the skyline — desert adventures, wildlife and family experiences.
+                        </p>
+
+                        <span class="edition-archive-link">
+                            Explore Edition →
+                        </span>
+
+                    </div>
+
+                </a>
+
+
             </div>
 
         </div>
@@ -864,7 +898,7 @@
 
 
 <!-- =====================================================
-     FIXED FOOTER
+     STANDARD SITE FOOTER
 ====================================================== -->
 
 <footer class="site-footer">
@@ -872,9 +906,12 @@
     <div class="site-footer-inner">
 
 
-        <div class="footer-logo">
+        <a
+            href="index.html"
+            class="footer-logo"
+        >
             THE EXPAT EDITS
-        </div>
+        </a>
 
 
         <p class="footer-description">
@@ -884,28 +921,34 @@
 
         <nav class="footer-nav">
 
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="about.html">
+                About
+            </a>
+
             <a href="editions.html">
                 Editions
             </a>
 
-            <a href="#journal">
+            <a href="journal.html">
                 Journal
             </a>
 
-            <a href="#map">
-                Map
-            </a>
-
-            <a href="#about">
-                About
+            <a href="partners.html">
+                Partners
             </a>
 
         </nav>
 
 
         <a
-            href="#"
+            href="https://www.instagram.com/theexpatedits/"
             class="footer-social"
+            target="_blank"
+            rel="noopener noreferrer"
         >
             Instagram
         </a>
@@ -918,6 +961,85 @@
     </div>
 
 </footer>
+
+
+
+<!-- =====================================================
+     STANDARD MOBILE NAVIGATION SCRIPT
+====================================================== -->
+
+<script>
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const menuToggle = document.querySelector(".menu-toggle");
+    const mobileNavigation = document.querySelector("#mobile-navigation");
+
+    if (!menuToggle || !mobileNavigation) return;
+
+
+    function closeMenu() {
+
+        menuToggle.classList.remove("active");
+        mobileNavigation.classList.remove("is-open");
+
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.setAttribute("aria-label", "Open navigation");
+
+    }
+
+
+    function openMenu() {
+
+        menuToggle.classList.add("active");
+        mobileNavigation.classList.add("is-open");
+
+        menuToggle.setAttribute("aria-expanded", "true");
+        menuToggle.setAttribute("aria-label", "Close navigation");
+
+    }
+
+
+    menuToggle.addEventListener("click", function () {
+
+        const isOpen = mobileNavigation.classList.contains("is-open");
+
+        if (isOpen) {
+            closeMenu();
+        } else {
+            openMenu();
+        }
+
+    });
+
+
+    mobileNavigation.querySelectorAll("a").forEach(function (link) {
+
+        link.addEventListener("click", closeMenu);
+
+    });
+
+
+    document.addEventListener("keydown", function (event) {
+
+        if (event.key === "Escape") {
+            closeMenu();
+        }
+
+    });
+
+
+    window.addEventListener("resize", function () {
+
+        if (window.innerWidth > 768) {
+            closeMenu();
+        }
+
+    });
+
+});
+
+</script>
 
 
 </body>

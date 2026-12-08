@@ -1,10 +1,15 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
 
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
 
     <title>About — The Expat Edits</title>
 
@@ -13,16 +18,492 @@
         content="The story behind The Expat Edits — a family travel journal documenting the places we visit, the experiences we have and the moments that make us want to keep travelling."
     >
 
+    <meta
+        property="og:title"
+        content="About — The Expat Edits"
+    >
+
+    <meta
+        property="og:description"
+        content="A personal collection of places, experiences and moments from life abroad."
+    >
+
+    <meta
+        property="og:type"
+        content="website"
+    >
+
+
+    <!-- =====================================================
+         GOOGLE FONTS
+    ====================================================== -->
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
 
     <link
         href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap"
         rel="stylesheet"
     >
 
-    <!-- CURRENT SITE MASTER CSS -->
-    <link rel="stylesheet" href="style-new.css">
+
+    <!-- =====================================================
+         MASTER GLOBAL CSS
+    ====================================================== -->
+
+    <link
+        rel="stylesheet"
+        href="style-new.css"
+    >
+
+
+    <!-- =====================================================
+         ABOUT PAGE STYLING
+    ====================================================== -->
+
+    <style>
+
+
+    /* =====================================================
+       PAGE FOUNDATION
+    ====================================================== */
+
+    .about-page {
+        background: #11100F;
+        color: #F1EDE4;
+    }
+
+    .about-page main {
+        overflow: hidden;
+    }
+
+    .about-page .about-label {
+        margin: 0 0 24px;
+
+        font-family: "Inter", sans-serif;
+        font-size: 11px;
+        font-weight: 500;
+        letter-spacing: 0.28em;
+        line-height: 1.6;
+        text-transform: uppercase;
+
+        color: #D6B43C;
+    }
+
+
+    /* =====================================================
+       INTRODUCTION
+    ====================================================== */
+
+    .about-intro {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 155px 50px 125px;
+        text-align: center;
+    }
+
+    .about-intro h1 {
+        max-width: 1050px;
+        margin: 0 auto 45px;
+
+        font-family: "Cormorant Garamond", serif;
+        font-size: clamp(66px, 9vw, 118px);
+        font-weight: 400;
+        line-height: 0.88;
+        letter-spacing: -0.035em;
+
+        color: #F1EDE4;
+    }
+
+    .about-intro h1 span {
+        color: #D6B43C;
+    }
+
+    .about-lead {
+        max-width: 760px;
+        margin: 0 auto;
+
+        font-family: "Cormorant Garamond", serif;
+        font-size: clamp(25px, 2.7vw, 34px);
+        font-weight: 400;
+        line-height: 1.4;
+
+        color: #BDB8AF;
+    }
+
+
+    /* =====================================================
+       INTRO ACCENT
+    ====================================================== */
+
+    .about-intro-rule {
+        width: 42px;
+        height: 2px;
+        margin: 55px auto 0;
+
+        background: #D6B43C;
+    }
+
+
+    /* =====================================================
+       STORY SECTION
+    ====================================================== */
+
+    .about-story-section {
+        max-width: 1120px;
+        margin: 0 auto;
+        padding: 55px 50px 115px;
+
+        display: grid;
+        grid-template-columns: 0.75fr 1.5fr;
+        column-gap: 100px;
+        align-items: start;
+    }
+
+    .about-story-heading {
+        position: sticky;
+        top: 120px;
+    }
+
+    .about-story-heading h2 {
+        margin: 0;
+
+        font-family: "Cormorant Garamond", serif;
+        font-size: clamp(43px, 5vw, 62px);
+        font-weight: 400;
+        line-height: 0.98;
+        letter-spacing: -0.02em;
+
+        color: #F1EDE4;
+    }
+
+    .about-story-copy p {
+        margin: 0 0 29px;
+
+        font-family: "Cormorant Garamond", serif;
+        font-size: 23px;
+        font-weight: 400;
+        line-height: 1.58;
+
+        color: #D0CBC2;
+    }
+
+    .about-story-copy p:last-child {
+        margin-bottom: 0;
+    }
+
+    .about-story-copy .about-emphasis {
+        margin-top: 42px;
+        margin-bottom: 42px;
+
+        font-size: 31px;
+        line-height: 1.35;
+
+        color: #D6B43C;
+    }
+
+
+    /* =====================================================
+       EDITORIAL DIVIDER
+    ====================================================== */
+
+    .about-divider {
+        width: calc(100% - 100px);
+        max-width: 1120px;
+        height: 1px;
+        margin: 0 auto;
+
+        background: rgba(214, 180, 60, 0.3);
+    }
+
+
+    /* =====================================================
+       THE IDEA
+    ====================================================== */
+
+    .about-closing {
+        max-width: 1050px;
+        margin: 0 auto;
+        padding: 125px 40px 115px;
+        text-align: center;
+    }
+
+    .about-closing h2 {
+        margin: 0;
+
+        font-family: "Cormorant Garamond", serif;
+        font-size: clamp(57px, 8vw, 96px);
+        font-weight: 400;
+        line-height: 0.94;
+        letter-spacing: -0.025em;
+
+        color: #F1EDE4;
+    }
+
+    .about-closing h2 span {
+        color: #D6B43C;
+    }
+
+    .about-closing-note {
+        max-width: 540px;
+        margin: 35px auto 0;
+
+        font-family: "Inter", sans-serif;
+        font-size: 13px;
+        font-weight: 300;
+        line-height: 1.9;
+        letter-spacing: 0.04em;
+
+        color: #A9A39A;
+    }
+
+
+    /* =====================================================
+       FAMILY PHOTOGRAPH
+    ====================================================== */
+
+    .about-family {
+        width: 100%;
+        padding: 0 40px 125px;
+    }
+
+    .about-family-image {
+        position: relative;
+        width: 100%;
+        max-width: 1200px;
+        margin: 0 auto;
+        overflow: hidden;
+    }
+
+    .about-family-image img {
+        display: block;
+        width: 100%;
+        height: auto;
+        max-height: 760px;
+        object-fit: contain;
+    }
+
+    .about-family-caption {
+        max-width: 1200px;
+        margin: 17px auto 0;
+
+        font-family: "Inter", sans-serif;
+        font-size: 10px;
+        font-weight: 400;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+
+        color: #89847C;
+    }
+
+
+    /* =====================================================
+       MOBILE HEADER NAVIGATION
+    ====================================================== */
+
+    .site-header .mobile-nav {
+        display: none;
+    }
+
+
+    /* =====================================================
+       MOBILE LAYOUT
+    ====================================================== */
+
+    @media (max-width: 768px) {
+
+        /* HEADER */
+
+        .site-header .site-nav {
+            display: none !important;
+        }
+
+        .site-header .menu-toggle {
+            display: flex !important;
+        }
+
+        .site-header {
+            position: relative;
+            z-index: 1000;
+        }
+
+        .site-header-inner {
+            position: relative;
+            z-index: 2;
+        }
+
+        .site-header .mobile-nav {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            right: 0;
+            width: 100%;
+            box-sizing: border-box;
+
+            flex-direction: column;
+            gap: 0;
+
+            padding: 12px 24px 20px;
+
+            background: #11100F;
+            border-top: 1px solid rgba(214, 180, 60, 0.35);
+
+            z-index: 1001;
+        }
+
+        .site-header .mobile-nav.is-open {
+            display: flex;
+        }
+
+        .site-header .mobile-nav a {
+            display: block;
+            padding: 13px 0;
+
+            color: #F1EDE4;
+            text-decoration: none;
+
+            border-bottom: 1px solid rgba(214, 180, 60, 0.18);
+        }
+
+        .site-header .mobile-nav a:last-child {
+            border-bottom: none;
+        }
+
+
+        /* INTRO */
+
+        .about-intro {
+            padding: 100px 25px 80px;
+        }
+
+        .about-intro .about-label {
+            margin-bottom: 35px;
+        }
+
+        .about-intro h1 {
+            font-size: clamp(57px, 14vw, 76px);
+            line-height: 0.91;
+            margin-bottom: 38px;
+        }
+
+        .about-lead {
+            font-size: 24px;
+            line-height: 1.42;
+        }
+
+        .about-intro-rule {
+            margin-top: 42px;
+        }
+
+
+        /* STORY */
+
+        .about-story-section {
+            display: block;
+            padding: 55px 25px 80px;
+        }
+
+        .about-story-heading {
+            position: static;
+            margin-bottom: 40px;
+        }
+
+        .about-story-heading h2 {
+            font-size: 49px;
+            line-height: 0.98;
+        }
+
+        .about-story-copy p {
+            font-size: 21px;
+            line-height: 1.53;
+            margin-bottom: 27px;
+        }
+
+        .about-story-copy .about-emphasis {
+            margin-top: 35px;
+            margin-bottom: 35px;
+            font-size: 27px;
+        }
+
+
+        /* DIVIDER */
+
+        .about-divider {
+            width: calc(100% - 50px);
+        }
+
+
+        /* CLOSING */
+
+        .about-closing {
+            padding: 85px 24px 80px;
+        }
+
+        .about-closing .about-label {
+            margin-bottom: 28px;
+        }
+
+        .about-closing h2 {
+            font-size: clamp(53px, 14vw, 72px);
+            line-height: 0.94;
+        }
+
+        .about-closing-note {
+            margin-top: 27px;
+            font-size: 12px;
+            line-height: 1.8;
+        }
+
+
+        /* FAMILY IMAGE */
+
+        .about-family {
+            padding: 0 24px 85px;
+        }
+
+        .about-family-image {
+            width: 100%;
+            max-width: 100%;
+        }
+
+        .about-family-image img {
+            width: 100%;
+            height: auto;
+            max-height: none;
+            object-fit: contain;
+        }
+
+        .about-family-caption {
+            font-size: 9px;
+            line-height: 1.7;
+        }
+
+    }
+
+
+    /* =====================================================
+       SMALLER PHONES
+    ====================================================== */
+
+    @media (max-width: 380px) {
+
+        .about-intro h1 {
+            font-size: 53px;
+        }
+
+        .about-closing h2 {
+            font-size: 51px;
+        }
+
+    }
+
+    </style>
 
 </head>
 
@@ -30,36 +511,42 @@
 <body class="about-page">
 
 
-<!-- =========================================================
-     HEADER
-     CURRENT SITE MASTER
-     ========================================================= -->
+<!-- =====================================================
+     STANDARD SITE HEADER
+====================================================== -->
 
 <header class="site-header">
 
     <div class="site-header-inner">
 
-        <a href="./index.html" class="site-logo">
+        <a
+            href="index.html"
+            class="site-logo"
+        >
             THE EXPAT EDITS
         </a>
 
 
         <nav class="site-nav">
 
-            <a href="editions.html">
-                Editions
-            </a>
-
-            <a href="index-new.html#journal">
-                Journal
-            </a>
-
-            <a href="index-new.html#map">
-                Map
+            <a href="index.html">
+                Home
             </a>
 
             <a href="about.html" class="active">
                 About
+            </a>
+
+            <a href="editions.html">
+                Editions
+            </a>
+
+            <a href="journal.html">
+                Journal
+            </a>
+
+            <a href="partners.html">
+                Partners
             </a>
 
         </nav>
@@ -70,6 +557,7 @@
             type="button"
             aria-label="Open navigation"
             aria-expanded="false"
+            aria-controls="mobile-navigation"
         >
 
             <span></span>
@@ -80,109 +568,185 @@
 
     </div>
 
+
+    <!-- MOBILE NAVIGATION -->
+
+    <nav
+        class="mobile-nav"
+        id="mobile-navigation"
+        aria-label="Mobile navigation"
+    >
+
+        <a href="index.html">
+            Home
+        </a>
+
+        <a href="about.html">
+            About
+        </a>
+
+        <a href="editions.html">
+            Editions
+        </a>
+
+        <a href="journal.html">
+            Journal
+        </a>
+
+        <a href="partners.html">
+            Partners
+        </a>
+
+    </nav>
+
 </header>
 
 
 
-<!-- =========================================================
-     ABOUT CONTENT
-     ========================================================= -->
+<!-- =====================================================
+     ABOUT PAGE
+====================================================== -->
 
 <main>
 
 
-    <!-- INTRO -->
+    <!-- =================================================
+         INTRODUCTION
+    ================================================== -->
 
     <section class="about-intro">
 
-        <p class="section-label">
-            ABOUT THE EXPAT EDITS
+        <p class="about-label">
+            A LITTLE ABOUT US
         </p>
 
         <h1>
             A personal collection<br>
-            of places and moments.
+            of places <span>&amp;</span> moments.
         </h1>
 
         <p class="about-lead">
-            We’re a family of four from the U.K., now fortunate enough
+            We're a family of four from the U.K., now fortunate enough
             to call Singapore home. Ever since making the move to Asia,
             it has reignited our love of travel.
         </p>
 
-    </section>
-
-
-
-    <!-- STORY -->
-
-    <section class="about-story">
-
-        <p>
-            Having spent much of our lives travelling, relocating to this
-            part of the world gave us a new sense of curiosity and an
-            opportunity to explore places we already knew and loved,
-            as well as discovering many more along the way.
-        </p>
-
-        <p>
-            The Expat Edits grew from that renewed enthusiasm — a personal
-            collection of the places we visit, the experiences we have
-            and, perhaps most importantly, the moments that make us want
-            to keep travelling.
-        </p>
-
-        <p>
-            This isn’t a professional travel magazine, and we’re certainly
-            not professional photographers. Every photograph on The Expat
-            Edits is simply taken as we go, almost entirely on our iPhones.
-            There are no elaborate shoots, professional cameras or carefully
-            staged photoshoots — just the images we happen to capture
-            along the way.
-        </p>
-
-        <p>
-            We hope that’s part of the charm.
-        </p>
-
-        <p>
-            The photographs may not always have the technical quality of
-            a professional travel publication, but they are real. They
-            capture places as we actually experienced them, often in the
-            moment, and hopefully give the site a little more personality
-            and reality.
-        </p>
-
-        <p>
-            The Expat Edits is simply our way of documenting the places
-            we’ve been fortunate enough to visit — and sharing the
-            experiences, photographs and stories that have made us want
-            to see what lies around the next corner.
-        </p>
+        <div class="about-intro-rule"></div>
 
     </section>
 
 
 
-    <!-- CLOSING -->
+    <!-- =================================================
+         OUR STORY
+    ================================================== -->
+
+    <section class="about-story-section">
+
+
+        <div class="about-story-heading">
+
+            <p class="about-label">
+                THE STORY SO FAR
+            </p>
+
+            <h2>
+                A new home.<br>
+                A wider world.
+            </h2>
+
+        </div>
+
+
+        <div class="about-story-copy">
+
+            <p>
+                Having spent much of our lives travelling, relocating
+                to this part of the world gave us a new sense of
+                curiosity and an opportunity to explore places we
+                already knew and loved, as well as discovering many
+                more along the way.
+            </p>
+
+            <p>
+                The Expat Edits grew from that renewed enthusiasm —
+                a personal collection of the places we visit, the
+                experiences we have and, perhaps most importantly,
+                the moments that make us want to keep travelling.
+            </p>
+
+            <p>
+                This isn't a professional travel magazine, and we're
+                certainly not professional photographers. Every
+                photograph on The Expat Edits is simply taken as we
+                go, almost entirely on our iPhones.
+            </p>
+
+            <p>
+                There are no elaborate shoots, professional cameras
+                or carefully staged photoshoots — just the images
+                we happen to capture along the way.
+            </p>
+
+            <p class="about-emphasis">
+                We hope that's part of the charm.
+            </p>
+
+            <p>
+                The photographs may not always have the technical
+                quality of a professional travel publication, but
+                they are real. They capture places as we actually
+                experienced them, often in the moment, and hopefully
+                give the site a little more personality and reality.
+            </p>
+
+            <p>
+                The Expat Edits is simply our way of documenting the
+                places we've been fortunate enough to visit — and
+                sharing the experiences, photographs and stories
+                that have made us want to see what lies around the
+                next corner.
+            </p>
+
+        </div>
+
+    </section>
+
+
+
+    <div class="about-divider"></div>
+
+
+
+    <!-- =================================================
+         THE IDEA
+    ================================================== -->
 
     <section class="about-closing">
 
-        <p class="section-label">
+        <p class="about-label">
             THE IDEA
         </p>
 
         <h2>
             Travel slowly.<br>
             Stay longer.<br>
-            Collect moments.
+            <span>Collect moments.</span>
         </h2>
+
+        <p class="about-closing-note">
+            Not a guide to everywhere. Just a record of the places
+            we've been, the things we've discovered and the memories
+            we'd like to keep.
+        </p>
 
     </section>
 
 
 
-    <!-- FAMILY IMAGE -->
+    <!-- =================================================
+         FAMILY PHOTOGRAPH
+    ================================================== -->
 
     <section class="about-family">
 
@@ -195,6 +759,10 @@
 
         </div>
 
+        <p class="about-family-caption">
+            A moment from our travels · Komodo, Indonesia
+        </p>
+
     </section>
 
 
@@ -202,10 +770,9 @@
 
 
 
-<!-- =========================================================
-     FOOTER
-     CURRENT SITE MASTER
-     ========================================================= -->
+<!-- =====================================================
+     STANDARD SITE FOOTER
+====================================================== -->
 
 <footer class="site-footer">
 
@@ -215,7 +782,7 @@
         <div class="footer-brand">
 
             <a
-                href="index-new.html"
+                href="index.html"
                 class="footer-logo"
             >
                 THE EXPAT EDITS
@@ -230,20 +797,24 @@
 
         <nav class="footer-nav">
 
-            <a href="editions.html">
-                Editions
-            </a>
-
-            <a href="index-new.html#journal">
-                Journal
-            </a>
-
-            <a href="index-new.html#map">
-                Map
+            <a href="index.html">
+                Home
             </a>
 
             <a href="about.html">
                 About
+            </a>
+
+            <a href="editions.html">
+                Editions
+            </a>
+
+            <a href="journal.html">
+                Journal
+            </a>
+
+            <a href="partners.html">
+                Partners
             </a>
 
         </nav>
@@ -276,254 +847,80 @@
 
 
 
-<!-- =========================================================
-     ABOUT PAGE STYLING
-     CONTENT ONLY
-     HEADER + FOOTER REMAIN CONTROLLED BY MASTER CSS
-     ========================================================= -->
-
-<style>
-
-/* =========================================================
-   ABOUT PAGE
-   ========================================================= */
-
-.about-page {
-    background: #11100F;
-    color: #F1EDE4;
-}
-
-
-
-/* =========================================================
-   INTRO
-   ========================================================= */
-
-.about-intro {
-    max-width: 1100px;
-    margin: 0 auto;
-    padding: 150px 40px 115px;
-    text-align: center;
-}
-
-.about-intro .section-label {
-    margin: 0 0 55px;
-}
-
-.about-intro h1 {
-    margin: 0 auto 60px;
-    max-width: 1000px;
-
-    font-family: "Cormorant Garamond", serif;
-    font-size: clamp(62px, 7vw, 105px);
-    font-weight: 400;
-    line-height: 0.91;
-    letter-spacing: -0.025em;
-
-    color: #F1EDE4;
-}
-
-.about-lead {
-    max-width: 760px;
-    margin: 0 auto;
-
-    font-family: "Cormorant Garamond", serif;
-    font-size: clamp(24px, 2.6vw, 31px);
-    font-weight: 400;
-    line-height: 1.4;
-
-    color: #BDB8AF;
-}
-
-
-
-/* =========================================================
-   STORY
-   ========================================================= */
-
-.about-story {
-    max-width: 760px;
-    margin: 0 auto;
-    padding: 50px 40px 120px;
-}
-
-.about-story p {
-    margin: 0 0 34px;
-
-    font-family: "Cormorant Garamond", serif;
-    font-size: 23px;
-    font-weight: 400;
-    line-height: 1.58;
-
-    color: #D0CBC2;
-}
-
-.about-story p:last-child {
-    margin-bottom: 0;
-}
-
-
-
-/* =========================================================
-   CLOSING
-   ========================================================= */
-
-.about-closing {
-    max-width: 1000px;
-    margin: 0 auto;
-    padding: 60px 40px 110px;
-    text-align: center;
-}
-
-.about-closing .section-label {
-    margin: 0 0 30px;
-}
-
-.about-closing h2 {
-    margin: 0;
-
-    font-family: "Cormorant Garamond", serif;
-    font-size: clamp(55px, 7vw, 90px);
-    font-weight: 400;
-    line-height: 0.94;
-    letter-spacing: -0.025em;
-
-    color: #F1EDE4;
-}
-
-
-
-/* =========================================================
-   FAMILY IMAGE
-   ========================================================= */
-
-.about-family {
-    width: 100%;
-    padding: 0 40px 130px;
-}
-
-.about-family-image {
-    width: 100%;
-    max-width: 1200px;
-    margin: 0 auto;
-    overflow: hidden;
-}
-
-.about-family-image img {
-    display: block;
-    width: 100%;
-    height: auto;
-    max-height: 720px;
-    object-fit: cover;
-}
-
-
-
-/* =========================================================
-   MOBILE
-   ========================================================= */
-
-@media (max-width: 700px) {
-
-
-    /* INTRO */
-
-    .about-intro {
-        padding: 90px 24px 75px;
-    }
-
-    .about-intro .section-label {
-        margin-bottom: 38px;
-    }
-
-    .about-intro h1 {
-        font-size: clamp(51px, 14vw, 70px);
-        line-height: 0.91;
-        margin-bottom: 43px;
-    }
-
-    .about-lead {
-        font-size: 24px;
-        line-height: 1.4;
-    }
-
-
-    /* STORY */
-
-    .about-story {
-        padding: 25px 24px 80px;
-    }
-
-    .about-story p {
-        font-size: 21px;
-        line-height: 1.52;
-        margin-bottom: 30px;
-    }
-
-
-    /* CLOSING */
-
-    .about-closing {
-        padding: 50px 24px 75px;
-    }
-
-    .about-closing .section-label {
-        margin-bottom: 27px;
-    }
-
-    .about-closing h2 {
-        font-size: clamp(50px, 14vw, 68px);
-        line-height: 0.94;
-    }
-
-
-    /* FAMILY IMAGE */
-
-    .about-family {
-        padding: 0 24px 85px;
-    }
-
-    .about-family-image {
-        width: 100%;
-        max-width: 100%;
-    }
-
-    .about-family-image img {
-        width: 100%;
-        height: auto;
-        max-height: none;
-        object-fit: cover;
-    }
-
-}
-
-</style>
-
-
-
-<!-- =========================================================
-     MOBILE MENU
-     ========================================================= -->
+<!-- =====================================================
+     MOBILE NAVIGATION SCRIPT
+====================================================== -->
 
 <script>
 
-const menuToggle = document.querySelector('.menu-toggle');
-const siteNav = document.querySelector('.site-nav');
+document.addEventListener("DOMContentLoaded", function () {
 
-if (menuToggle && siteNav) {
+    const menuToggle = document.querySelector(".menu-toggle");
+    const mobileNavigation = document.querySelector("#mobile-navigation");
 
-    menuToggle.addEventListener('click', function () {
+    if (!menuToggle || !mobileNavigation) return;
 
-        const isOpen = siteNav.classList.toggle('open');
 
-        menuToggle.setAttribute(
-            'aria-expanded',
-            isOpen
-        );
+    function closeMenu() {
+
+        menuToggle.classList.remove("active");
+        mobileNavigation.classList.remove("is-open");
+
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.setAttribute("aria-label", "Open navigation");
+
+    }
+
+
+    function openMenu() {
+
+        menuToggle.classList.add("active");
+        mobileNavigation.classList.add("is-open");
+
+        menuToggle.setAttribute("aria-expanded", "true");
+        menuToggle.setAttribute("aria-label", "Close navigation");
+
+    }
+
+
+    menuToggle.addEventListener("click", function () {
+
+        const isOpen = mobileNavigation.classList.contains("is-open");
+
+        if (isOpen) {
+            closeMenu();
+        } else {
+            openMenu();
+        }
 
     });
 
-}
+
+    mobileNavigation.querySelectorAll("a").forEach(function (link) {
+
+        link.addEventListener("click", closeMenu);
+
+    });
+
+
+    document.addEventListener("keydown", function (event) {
+
+        if (event.key === "Escape") {
+            closeMenu();
+        }
+
+    });
+
+
+    window.addEventListener("resize", function () {
+
+        if (window.innerWidth > 768) {
+            closeMenu();
+        }
+
+    });
+
+});
 
 </script>
 

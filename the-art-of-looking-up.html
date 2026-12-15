@@ -27,8 +27,10 @@
     <!-- EDITORIAL NOTES CSS -->
     <link rel="stylesheet" href="style-notes.css">
 
-    <!-- JOURNAL-SPECIFIC IMAGE LAYOUT -->
+    <!-- JOURNAL-SPECIFIC STYLING -->
     <style>
+
+        /* DESKTOP IMAGE PRESENTATION */
 
         .art-photo {
             width: 100%;
@@ -110,7 +112,7 @@
             padding: 32px 0;
         }
 
-        /* MOBILE — PRESERVE EXISTING IMAGE PRESENTATION */
+        /* MOBILE IMAGE PRESENTATION */
 
         @media (max-width: 600px) {
 
@@ -139,6 +141,56 @@
 
             .art-country-header {
                 font-size: 15px;
+            }
+
+        }
+
+        /* =====================================================
+           MOBILE NAVIGATION — KOMODO STANDARD FIX
+        ====================================================== */
+
+        .mobile-nav {
+            display: none;
+        }
+
+        @media (max-width: 768px) {
+
+            header.site-header {
+                position: relative;
+            }
+
+            header.site-header .site-nav {
+                display: none !important;
+            }
+
+            header.site-header .mobile-nav {
+                display: none !important;
+                position: absolute !important;
+                top: 100% !important;
+                left: 0 !important;
+                right: 0 !important;
+                width: 100% !important;
+                box-sizing: border-box !important;
+                z-index: 10000 !important;
+                padding: 25px 30px 30px !important;
+                background: #111111 !important;
+                border-top: 1px solid rgba(255,255,255,.12) !important;
+                border-bottom: 1px solid rgba(255,255,255,.12) !important;
+                flex-direction: column !important;
+                gap: 22px !important;
+            }
+
+            header.site-header .mobile-nav.is-open {
+                display: flex !important;
+            }
+
+            header.site-header .mobile-nav a {
+                display: block !important;
+                color: #eeeeee !important;
+                text-decoration: none !important;
+                padding: 0 !important;
+                margin: 0 !important;
+                font-size: 1rem !important;
             }
 
         }
@@ -1054,7 +1106,7 @@
 </footer>
 
 <!-- =====================================================
-     MOBILE NAVIGATION — KOMODO FIX
+     MOBILE NAVIGATION — JAVASCRIPT
 ====================================================== -->
 
 <script>

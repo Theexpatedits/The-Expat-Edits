@@ -39,35 +39,42 @@
 
 
 <!-- =====================================================
-     HEADER — MATCHES THE JOURNAL MASTER
+     HEADER — MATCHES KOMODO
 ====================================================== -->
 
 <header class="site-header">
 
     <div class="site-header-inner">
 
-        <a href="index-new.html" class="site-logo">
-            THE EXPAT EDITS
-        </a>
+        <a href="index.html" class="site-logo">THE EXPAT EDITS</a>
 
-        <nav class="site-nav">
+        <nav class="site-nav" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
             <a href="editions.html">Editions</a>
-            <a href="index-new.html#journal">Journal</a>
-            <a href="index-new.html#map">Map</a>
-            <a href="index-new.html#about">About</a>
+            <a href="journal.html">Journal</a>
+            <a href="partners.html">Partners</a>
         </nav>
 
-        <button
-            class="menu-toggle"
-            type="button"
-            aria-label="Open navigation"
-        >
+        <button class="menu-toggle"
+                type="button"
+                aria-label="Open navigation"
+                aria-expanded="false"
+                aria-controls="mobile-navigation">
             <span></span>
             <span></span>
             <span></span>
         </button>
 
     </div>
+
+    <nav class="mobile-nav" id="mobile-navigation" aria-label="Mobile navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="editions.html">Editions</a>
+        <a href="journal.html">Journal</a>
+        <a href="partners.html">Partners</a>
+    </nav>
 
 </header>
 
@@ -547,7 +554,7 @@
 
 <section class="note-end">
 
-    <a href="index-new.html" class="text-link">
+    <a href="index.html" class="text-link">
         ← Back to Home
     </a>
 
@@ -563,7 +570,7 @@
 
 
 <!-- =====================================================
-     FOOTER — MATCHES THE JOURNAL MASTER
+     FOOTER — MATCHES KOMODO
 ====================================================== -->
 
 <footer class="site-footer">
@@ -571,32 +578,25 @@
     <div class="site-footer-inner">
 
         <div>
-
-            <div class="footer-logo">
-                THE EXPAT EDITS
-            </div>
+            <a href="index.html" class="footer-logo">THE EXPAT EDITS</a>
 
             <p class="footer-description">
                 Travel, places &amp; observations from life abroad.
             </p>
-
         </div>
 
-        <nav class="footer-nav">
-
+        <nav class="footer-nav" aria-label="Footer navigation">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
             <a href="editions.html">Editions</a>
-            <a href="index-new.html#journal">Journal</a>
-            <a href="index-new.html#map">Map</a>
-            <a href="index-new.html#about">About</a>
-
+            <a href="journal.html">Journal</a>
+            <a href="partners.html">Partners</a>
         </nav>
 
-        <a
-            href="https://www.instagram.com/theexpatedits/"
-            class="footer-social"
-            target="_blank"
-            rel="noopener"
-        >
+        <a href="https://www.instagram.com/theexpatedits/"
+           class="footer-social"
+           target="_blank"
+           rel="noopener">
             Instagram
         </a>
 
@@ -607,6 +607,48 @@
     </div>
 
 </footer>
+
+
+<!-- MOBILE NAVIGATION — MATCHES KOMODO -->
+
+<script>
+/* MOBILE NAVIGATION */
+
+document.addEventListener("DOMContentLoaded", function () {
+    const menuToggle = document.querySelector(".menu-toggle");
+    const mobileNav = document.querySelector("#mobile-navigation");
+
+    if (!menuToggle || !mobileNav) return;
+
+    function closeMenu() {
+        mobileNav.classList.remove("is-open");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.setAttribute("aria-label", "Open navigation");
+    }
+
+    menuToggle.addEventListener("click", function () {
+        const isOpen = mobileNav.classList.toggle("is-open");
+
+        menuToggle.setAttribute("aria-expanded", String(isOpen));
+        menuToggle.setAttribute(
+            "aria-label",
+            isOpen ? "Close navigation" : "Open navigation"
+        );
+    });
+
+    mobileNav.querySelectorAll("a").forEach(function (link) {
+        link.addEventListener("click", closeMenu);
+    });
+
+    document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape") closeMenu();
+    });
+
+    window.addEventListener("resize", function () {
+        if (window.innerWidth > 768) closeMenu();
+    });
+});
+</script>
 
 
 </body>

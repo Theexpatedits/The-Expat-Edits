@@ -32,6 +32,85 @@
 
     <link rel="stylesheet" href="style-notes.css">
 
+    <!-- MOBILE NAVIGATION FIX — MATCHES KOMODO -->
+
+    <style>
+
+        /* MOBILE NAVIGATION — BASE RULE */
+
+        .mobile-nav {
+            display: none;
+        }
+
+        @media (max-width:768px) {
+
+            .mobile-nav {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                z-index: 1000;
+                padding: 25px 30px 30px;
+                background: #111;
+                border-top: 1px solid rgba(255,255,255,.12);
+                border-bottom: 1px solid rgba(255,255,255,.12);
+                flex-direction: column;
+                gap: 22px;
+            }
+
+            .mobile-nav.is-open {
+                display: flex;
+            }
+
+            .mobile-nav a {
+                display: block;
+                text-decoration: none;
+            }
+
+        }
+
+        /* EXPLICIT OVERRIDE — PREVENTS SHARED CSS CONFLICT */
+
+        @media (max-width:768px) {
+
+            header.site-header .mobile-nav {
+                display: none !important;
+                position: absolute !important;
+                top: 100% !important;
+                left: 0 !important;
+                right: 0 !important;
+                width: 100% !important;
+                box-sizing: border-box !important;
+                z-index: 10000 !important;
+
+                padding: 25px 30px 30px !important;
+
+                background: #111111 !important;
+                border-top: 1px solid rgba(255,255,255,.12) !important;
+                border-bottom: 1px solid rgba(255,255,255,.12) !important;
+
+                flex-direction: column !important;
+                gap: 22px !important;
+            }
+
+            header.site-header .mobile-nav.is-open {
+                display: flex !important;
+            }
+
+            header.site-header .mobile-nav a {
+                display: block !important;
+                color: #eeeeee !important;
+                text-decoration: none !important;
+                padding: 0 !important;
+                margin: 0 !important;
+                font-size: 1rem !important;
+            }
+
+        }
+
+    </style>
+
 </head>
 
 
@@ -609,7 +688,9 @@
 </footer>
 
 
-<!-- MOBILE NAVIGATION — MATCHES KOMODO -->
+<!-- =====================================================
+     MOBILE NAVIGATION — MATCHES KOMODO
+====================================================== -->
 
 <script>
 /* MOBILE NAVIGATION */
